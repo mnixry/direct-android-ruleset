@@ -431,7 +431,6 @@ payload:
   - PROCESS-NAME,com.longyou.xxmxn.bilibili #冒险小分队
   - PROCESS-NAME,com.lovin2.bilibili #落樱2：千乐之章
   - PROCESS-NAME,com.lw.ftcs.bilibili #飞艇传说
-  - PROCESS-NAME,com.lw.ftyx.bilibili #飞艇英雄
   - PROCESS-NAME,com.lywl.xbxxz.bilibili #想不想修真
   - PROCESS-NAME,com.lzgqc.bilibili #龙之谷：启程
   - PROCESS-NAME,com.m2.xzlr.bilibili #星之旅人
@@ -502,6 +501,7 @@ payload:
   - PROCESS-NAME,com.netease.l28 #星绘友晴天（测试服）
   - PROCESS-NAME,com.netease.ldxy #乱斗西游2
   - PROCESS-NAME,com.netease.lglr #星际猎人
+  - PROCESS-NAME,com.netease.lrs #狼人杀
   - PROCESS-NAME,com.netease.lsdmx #灵兽大冒险
   - PROCESS-NAME,com.netease.ma167 #歧路旅人：大陆的霸者
   - PROCESS-NAME,com.netease.ma167.bilibili #歧路旅人：大陆的霸者（账号绑定工具）
@@ -807,7 +807,7 @@ payload:
   - PROCESS-NAME,com.unclegames.rich.bilibili #富豪闯三国
   - PROCESS-NAME,com.uniiao.zzxy.bilibili #自在逍遥：风起
   - PROCESS-NAME,com.userjoy.tcsmcn.bilibili #闪之轨迹：北方战役
-  - PROCESS-NAME,com.wanda.bxjg.bilibili #变形金刚：新纪元（测试服）
+  - PROCESS-NAME,com.wanda.bxjg.bilibili #变形金刚：新纪元
   - PROCESS-NAME,com.wanda.qqdqmmx.bilibili #乔乔的奇妙冒险：黄金赞歌（招募测试）
   - PROCESS-NAME,com.wanda.qzlrds.bilibili #全职法师：猎人大师（测试服）
   - PROCESS-NAME,com.wanda.sf3.bilibili #暗影格斗3
