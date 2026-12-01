@@ -65,7 +65,6 @@ PROCESS-NAME,com.bilibili.yjzs.bili,{{ rule }} # 悠久之树
 PROCESS-NAME,com.bilibili.zysy,{{ rule }} # 终焉誓约
 PROCESS-NAME,com.bjrmlsdk.xbdzzaz12.bilibili,{{ rule }} # 小兵大作战
 PROCESS-NAME,com.bk.lmzy.bilibili,{{ rule }} # 黎明之役（测试服）
-PROCESS-NAME,com.bl.ddyxyh.bilibili,{{ rule }} # 点点英雄
 PROCESS-NAME,com.bl.gdsgzyh.bilibili,{{ rule }} # 格斗三国志
 PROCESS-NAME,com.bl.wlsgyh.bilibili,{{ rule }} # 卧龙三国
 PROCESS-NAME,com.blobfish.brotato.bilibili,{{ rule }} # 土豆兄弟
@@ -459,6 +458,7 @@ PROCESS-NAME,com.miaorui.d7hy.bilibili,{{ rule }} # 第七幻域
 PROCESS-NAME,com.migu.mgxlzl.bilibili,{{ rule }} # 驯龙之旅
 PROCESS-NAME,com.miHoYo.HSoDv2BiliBiliRelease,{{ rule }} # 崩坏学园2
 PROCESS-NAME,com.miHoYo.Nap.bilibili,{{ rule }} # 绝区零
+PROCESS-NAME,com.miHoYo.Planet.bilibili,{{ rule }} # 星布谷地
 PROCESS-NAME,com.miHoYo.wd.bilibili,{{ rule }} # 未定事件簿
 PROCESS-NAME,com.mingchao.dgxszs.bilibili,{{ rule }} # 帝国雄师
 PROCESS-NAME,com.mingdon.wswhj.bilibili,{{ rule }} # 魏蜀吴悍将
@@ -538,7 +538,6 @@ PROCESS-NAME,com.netease.wotb.bili,{{ rule }} # 坦克世界闪击战（账号�
 PROCESS-NAME,com.netease.wowsb,{{ rule }} # 战舰世界闪击战
 PROCESS-NAME,com.netease.wyclx,{{ rule }} # 一梦江湖
 PROCESS-NAME,com.netease.yhtj.bilibili,{{ rule }} # 萤火突击
-PROCESS-NAME,com.netease.yqyn.bilibili,{{ rule }} # 一起优诺
 PROCESS-NAME,com.netease.ywzh,{{ rule }} # 遗忘之海
 PROCESS-NAME,com.netease.yyq,{{ rule }} # 妖妖棋（测试服）
 PROCESS-NAME,com.netease.yysbwp,{{ rule }} # 阴阳师：百闻牌
@@ -621,7 +620,6 @@ PROCESS-NAME,com.seasun.jx3,{{ rule }} # 剑网3无界
 PROCESS-NAME,com.seasun.jxqy0.bilibili,{{ rule }} # 剑侠情缘·零
 PROCESS-NAME,com.seasun.jxsj3.bilibili,{{ rule }} # 剑侠世界3
 PROCESS-NAME,com.seasungame.jxsj4.bilibili,{{ rule }} # 剑侠世界4：无限
-PROCESS-NAME,com.seayoo.ab2.bilibili,{{ rule }} # 愤怒的小鸟：经典归来（测试服）
 PROCESS-NAME,com.seayoo.ggd.bilibili,{{ rule }} # 鹅鸭杀
 PROCESS-NAME,com.seayoo.zero.bilibili,{{ rule }} # 不朽箴言
 PROCESS-NAME,com.senlin.wdzz.bilibili,{{ rule }} # 我的战争
@@ -717,12 +715,10 @@ PROCESS-NAME,com.tencent.czn,{{ rule }} # 卡厄思梦境
 PROCESS-NAME,com.tencent.dhhsd,{{ rule }} # 大航海时代：海上霸主（测试服）
 PROCESS-NAME,com.tencent.dontstarve,{{ rule }} # 饥困荒野
 PROCESS-NAME,com.tencent.dragoncn,{{ rule }} # 龙息：神寂
-PROCESS-NAME,com.tencent.egame,{{ rule }} # 英雄联盟电竞经理
 PROCESS-NAME,com.tencent.fiftyone.yc,{{ rule }} # 桃源深处有人家
 PROCESS-NAME,com.tencent.fs.xxsd,{{ rule }} # 修仙时代（测试服）
 PROCESS-NAME,com.tencent.game.rhythmmaster,{{ rule }} # 节奏大师
 PROCESS-NAME,com.tencent.gate,{{ rule }} # 白荆回廊
-PROCESS-NAME,com.tencent.gnyx.tqxs,{{ rule }} # 星火筑梦人
 PROCESS-NAME,com.tencent.hhw,{{ rule }} # 航海王：壮志雄心
 PROCESS-NAME,com.tencent.huajing,{{ rule }} # 画境长恨歌
 PROCESS-NAME,com.tencent.hyrzol,{{ rule }} # 火影忍者：忍者新世代

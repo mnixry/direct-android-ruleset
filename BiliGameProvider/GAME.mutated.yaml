@@ -65,7 +65,6 @@ payload:
   - PROCESS-NAME,com.bilibili.zysy #终焉誓约
   - PROCESS-NAME,com.bjrmlsdk.xbdzzaz12.bilibili #小兵大作战
   - PROCESS-NAME,com.bk.lmzy.bilibili #黎明之役（测试服）
-  - PROCESS-NAME,com.bl.ddyxyh.bilibili #点点英雄
   - PROCESS-NAME,com.bl.gdsgzyh.bilibili #格斗三国志
   - PROCESS-NAME,com.bl.wlsgyh.bilibili #卧龙三国
   - PROCESS-NAME,com.blobfish.brotato.bilibili #土豆兄弟
@@ -459,6 +458,7 @@ payload:
   - PROCESS-NAME,com.migu.mgxlzl.bilibili #驯龙之旅
   - PROCESS-NAME,com.miHoYo.HSoDv2BiliBiliRelease #崩坏学园2
   - PROCESS-NAME,com.miHoYo.Nap.bilibili #绝区零
+  - PROCESS-NAME,com.miHoYo.Planet.bilibili #星布谷地
   - PROCESS-NAME,com.miHoYo.wd.bilibili #未定事件簿
   - PROCESS-NAME,com.mingchao.dgxszs.bilibili #帝国雄师
   - PROCESS-NAME,com.mingdon.wswhj.bilibili #魏蜀吴悍将
@@ -538,7 +538,6 @@ payload:
   - PROCESS-NAME,com.netease.wowsb #战舰世界闪击战
   - PROCESS-NAME,com.netease.wyclx #一梦江湖
   - PROCESS-NAME,com.netease.yhtj.bilibili #萤火突击
-  - PROCESS-NAME,com.netease.yqyn.bilibili #一起优诺
   - PROCESS-NAME,com.netease.ywzh #遗忘之海
   - PROCESS-NAME,com.netease.yyq #妖妖棋（测试服）
   - PROCESS-NAME,com.netease.yysbwp #阴阳师：百闻牌
@@ -621,7 +620,6 @@ payload:
   - PROCESS-NAME,com.seasun.jxqy0.bilibili #剑侠情缘·零
   - PROCESS-NAME,com.seasun.jxsj3.bilibili #剑侠世界3
   - PROCESS-NAME,com.seasungame.jxsj4.bilibili #剑侠世界4：无限
-  - PROCESS-NAME,com.seayoo.ab2.bilibili #愤怒的小鸟：经典归来（测试服）
   - PROCESS-NAME,com.seayoo.ggd.bilibili #鹅鸭杀
   - PROCESS-NAME,com.seayoo.zero.bilibili #不朽箴言
   - PROCESS-NAME,com.senlin.wdzz.bilibili #我的战争
@@ -717,12 +715,10 @@ payload:
   - PROCESS-NAME,com.tencent.dhhsd #大航海时代：海上霸主（测试服）
   - PROCESS-NAME,com.tencent.dontstarve #饥困荒野
   - PROCESS-NAME,com.tencent.dragoncn #龙息：神寂
-  - PROCESS-NAME,com.tencent.egame #英雄联盟电竞经理
   - PROCESS-NAME,com.tencent.fiftyone.yc #桃源深处有人家
   - PROCESS-NAME,com.tencent.fs.xxsd #修仙时代（测试服）
   - PROCESS-NAME,com.tencent.game.rhythmmaster #节奏大师
   - PROCESS-NAME,com.tencent.gate #白荆回廊
-  - PROCESS-NAME,com.tencent.gnyx.tqxs #星火筑梦人
   - PROCESS-NAME,com.tencent.hhw #航海王：壮志雄心
   - PROCESS-NAME,com.tencent.huajing #画境长恨歌
   - PROCESS-NAME,com.tencent.hyrzol #火影忍者：忍者新世代
