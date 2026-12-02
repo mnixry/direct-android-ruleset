@@ -11,7 +11,6 @@ payload:
   - PROCESS-NAME,com.ahlh.dhdp.bilibili #斗破：莫欺少年穷
   - PROCESS-NAME,com.ahlh.frxxzrjp.bilibili #凡人修仙传：人界篇
   - PROCESS-NAME,com.ahlh.lqsxy.bilibili #龙骑士学园
-  - PROCESS-NAME,com.ahlh.sgzhd.bilibili #时光杂货店
   - PROCESS-NAME,com.ahlh.xzmsl.bilibili #织梦森林
   - PROCESS-NAME,com.ahlh.zxr.bilibili #镇邪人
   - PROCESS-NAME,com.ahsq.dhzq.bilibili #足球大人物
@@ -46,6 +45,7 @@ payload:
   - PROCESS-NAME,com.bantus.styjz.bilibili #隋唐英杰传
   - PROCESS-NAME,com.baplay.st.bilibili #时间秩序
   - PROCESS-NAME,com.bekko.lszjz.bilibili #乱世终结战
+  - PROCESS-NAME,com.bf.sgs.hdexp.bilibili #三国杀移动版
   - PROCESS-NAME,com.bfyx.hldmj.bilibili #欢乐斗萌将
   - PROCESS-NAME,com.biguo.xblr.bilibili #新不良人
   - PROCESS-NAME,com.bilibili.fatego #命运-冠位指定
@@ -76,7 +76,6 @@ payload:
   - PROCESS-NAME,com.caohua.dgqzywm.bilibili #帝国：权杖与文明
   - PROCESS-NAME,com.caohua.hymc.bilibili #荒野迷城
   - PROCESS-NAME,com.caohua.tfzhs.bilibili #塔防镇魂师
-  - PROCESS-NAME,com.catseye.catmix.bilibili #快乐魔法（测试服）
   - PROCESS-NAME,com.cbdzz.bilibili #纯白大作战（测试服）
   - PROCESS-NAME,com.chengzhu.zcydt.bilibili #这城有良田
   - PROCESS-NAME,com.chenz.dwelst.bilibili #我的休闲时光
@@ -642,7 +641,6 @@ payload:
   - PROCESS-NAME,com.shlk.dljh.bilibili #斗笠江湖
   - PROCESS-NAME,com.shsy.ymhx.bilibili #永暮幻想
   - PROCESS-NAME,com.shyl.lsfx.bilibili #乐守防线
-  - PROCESS-NAME,com.shyl.mhbyj.bilibili #梦回白玉京
   - PROCESS-NAME,com.shyw.yzy.bilibili #源战役
   - PROCESS-NAME,com.shzshx.atm.bilibili #奥特曼：超时空英雄
   - PROCESS-NAME,com.sinyuee.kingwar.bilibili #三国演义：吞噬无界
@@ -659,6 +657,7 @@ payload:
   - PROCESS-NAME,com.smdl.qy.bilibili #神魔大陆
   - PROCESS-NAME,com.songyue.yydwlxq.bilibili #永远的蔚蓝星球
   - PROCESS-NAME,com.soulgames.lunacn.bilibili #露娜：蓝色大陆
+  - PROCESS-NAME,com.sqbb.styx.bilibili #神奇波比（测试服）
   - PROCESS-NAME,com.sqfz.bilibili #神泣：纷争
   - PROCESS-NAME,com.sqw.by.bilibili #霸业
   - PROCESS-NAME,com.sqw.fzdl.dldlcc_bz #斗罗大陆：传承
@@ -719,6 +718,7 @@ payload:
   - PROCESS-NAME,com.tencent.fs.xxsd #修仙时代（测试服）
   - PROCESS-NAME,com.tencent.game.rhythmmaster #节奏大师
   - PROCESS-NAME,com.tencent.gate #白荆回廊
+  - PROCESS-NAME,com.tencent.gjyz #星际理想国（招募测试）
   - PROCESS-NAME,com.tencent.hhw #航海王：壮志雄心
   - PROCESS-NAME,com.tencent.huajing #画境长恨歌
   - PROCESS-NAME,com.tencent.hyrzol #火影忍者：忍者新世代
@@ -742,7 +742,6 @@ payload:
   - PROCESS-NAME,com.tencent.rider #追逐卡蕾多（测试服）
   - PROCESS-NAME,com.tencent.rmcn #失控进化
   - PROCESS-NAME,com.tencent.ro #仙境传说：爱如初见
-  - PROCESS-NAME,com.tencent.ryxsg #荣耀新三国
   - PROCESS-NAME,com.tencent.sgzywl #三国志异闻录
   - PROCESS-NAME,com.tencent.sqsd #石器时代：觉醒
   - PROCESS-NAME,com.tencent.supernba2024 #热血美职篮
@@ -789,6 +788,7 @@ payload:
   - PROCESS-NAME,com.tencent.zqry2018 #全民冠军足球
   - PROCESS-NAME,com.tencent.ztsj #遮天世界（测试服）
   - PROCESS-NAME,com.tesu.huanxiangshengyu.bilibili #幻想圣域
+  - PROCESS-NAME,com.th.kdcq.bilibili #口袋苍穹
   - PROCESS-NAME,com.tj.dszc.bilibili #斗兽战场
   - PROCESS-NAME,com.tjbfx.union.bilibili #天姬变
   - PROCESS-NAME,com.tomato.android.ssbhc.bilibili #时尚百货城
@@ -824,7 +824,6 @@ payload:
   - PROCESS-NAME,com.wsy.wansuiye2.bilibili #叫我万岁爷
   - PROCESS-NAME,com.wsyl.zqdwj.bilibili #足球大玩家
   - PROCESS-NAME,com.wwsg.yzx.bilibili #微微三国
-  - PROCESS-NAME,com.wxbz.lyjxx.z086 #烈焰觉醒
   - PROCESS-NAME,com.wyx.ysr.bilibili #狩猎吧！原始人
   - PROCESS-NAME,com.wz.fhwca.bilibili #烽火望长安
   - PROCESS-NAME,com.wz.qhmlr.bilibili #奇幻梦旅人
@@ -862,7 +861,6 @@ payload:
   - PROCESS-NAME,com.xmyd.zjmdx.bilibili #指尖大冒险
   - PROCESS-NAME,com.xn.xiwan.bilibili #仙逆H5
   - PROCESS-NAME,com.xqxdys.bilibili #星球小队
-  - PROCESS-NAME,com.xqxgame.st2.bilibili #灵魂潮汐：蚀月（招募测试）
   - PROCESS-NAME,com.xr.wgdzz.bilibili #王国大作战：前线
   - PROCESS-NAME,com.xtsdk.jymhd.bilibili #解忧梦幻岛
   - PROCESS-NAME,com.xtsdk.kldk.bilibili #淘金历险记：克朗代克
