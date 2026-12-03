@@ -76,6 +76,7 @@ payload:
   - PROCESS-NAME,com.caohua.dgqzywm.bilibili #帝国：权杖与文明
   - PROCESS-NAME,com.caohua.hymc.bilibili #荒野迷城
   - PROCESS-NAME,com.caohua.tfzhs.bilibili #塔防镇魂师
+  - PROCESS-NAME,com.catseye.catmix.bilibili #快乐魔法
   - PROCESS-NAME,com.cbdzz.bilibili #纯白大作战（测试服）
   - PROCESS-NAME,com.chengzhu.zcydt.bilibili #这城有良田
   - PROCESS-NAME,com.chenz.dwelst.bilibili #我的休闲时光
@@ -236,7 +237,6 @@ payload:
   - PROCESS-NAME,com.gzsy.qnxx.bilibili #千年寻仙
   - PROCESS-NAME,com.gzsy.sshuanxiang.bilibili #双生幻想
   - PROCESS-NAME,com.gzsy.wpjijia.bilibili #王牌机甲
-  - PROCESS-NAME,com.gzsy.xinghhx.bilibili #星痕幻想（测试服）
   - PROCESS-NAME,com.gzyd.zfyry.bilibili #征服与荣耀
   - PROCESS-NAME,com.h7culture.vesta.bilibili #维斯塔的餐桌
   - PROCESS-NAME,com.habby.cnarchero.bilibili #弓箭传说
@@ -276,7 +276,6 @@ payload:
   - PROCESS-NAME,com.hnrc.czmg.bilibili #铳之迷宫
   - PROCESS-NAME,com.hntw.dgzfz.bilibili #帝国征服者
   - PROCESS-NAME,com.hnxw.llxyy.bilibili #66小鸭鸭
-  - PROCESS-NAME,com.hnxy.huahufx.bilibili #画狐
   - PROCESS-NAME,com.hnym.yxkjgame.bilibili #源序空间
   - PROCESS-NAME,com.hnyx.jaws.bilibili #建安外史
   - PROCESS-NAME,com.hnzs.qmqs.bilibili #全民枪神：边境王者
@@ -398,7 +397,6 @@ payload:
   - PROCESS-NAME,com.leiting.zjcs.bilibili #杖剑传说
   - PROCESS-NAME,com.leiyan.mdjl.bilibili #锚点降临
   - PROCESS-NAME,com.leniu.dpcqln.bilibili #斗破苍穹
-  - PROCESS-NAME,com.leniu.lfcs.bilibili #猎风传说
   - PROCESS-NAME,com.leniu.lyj.bilibili #灵妖劫
   - PROCESS-NAME,com.leniu.shjx.bilibili #山海烬墟
   - PROCESS-NAME,com.leniu.yslj.bilibili #异兽灵境
@@ -509,7 +507,8 @@ payload:
   - PROCESS-NAME,com.netease.mecury #雾海之下（招募测试）
   - PROCESS-NAME,com.netease.mmm.cn #漫威秘法狂潮
   - PROCESS-NAME,com.netease.moba #决战！平安京
-  - PROCESS-NAME,com.netease.mrzh.bilibili #明日之后
+  - PROCESS-NAME,com.netease.mrzh #明日之后
+  - PROCESS-NAME,com.netease.mrzh.bilibili #明日之后（账号绑定工具）
   - PROCESS-NAME,com.netease.ms #漫威终极逆转
   - PROCESS-NAME,com.netease.my #梦幻西游
   - PROCESS-NAME,com.netease.my.bilibili #梦幻西游（账号绑定工具）
@@ -586,6 +585,7 @@ payload:
   - PROCESS-NAME,com.qidian.dldl.bilibili #新斗罗大陆
   - PROCESS-NAME,com.qika.ds.azh.bilibili #夺帅
   - PROCESS-NAME,com.qingame.moewill.bilibili #无双萌将
+  - PROCESS-NAME,com.qkyx.dhhzt.bilibili #大航海征途（测试服）
   - PROCESS-NAME,com.qlwl.shdmx.bilibili #山海大冒险（测试服）
   - PROCESS-NAME,com.qmaygame.mhxy.bilibili #梦幻仙语
   - PROCESS-NAME,com.qmzg2.bilibili #全民主公Ⅱ
@@ -745,6 +745,7 @@ payload:
   - PROCESS-NAME,com.tencent.sgzywl #三国志异闻录
   - PROCESS-NAME,com.tencent.sqsd #石器时代：觉醒
   - PROCESS-NAME,com.tencent.supernba2024 #热血美职篮
+  - PROCESS-NAME,com.tencent.tikistar #奥星热浪（招募测试）
   - PROCESS-NAME,com.tencent.tmaoe #重返帝国
   - PROCESS-NAME,com.tencent.tmgp.cf #穿越火线-枪战王者
   - PROCESS-NAME,com.tencent.tmgp.cod #使命召唤手游
@@ -864,6 +865,7 @@ payload:
   - PROCESS-NAME,com.xr.wgdzz.bilibili #王国大作战：前线
   - PROCESS-NAME,com.xtsdk.jymhd.bilibili #解忧梦幻岛
   - PROCESS-NAME,com.xtsdk.kldk.bilibili #淘金历险记：克朗代克
+  - PROCESS-NAME,com.xtyx.ltfb.bilibili #雷霆风暴（测试服）
   - PROCESS-NAME,com.xxhd.dqdg.bilibili #大秦帝国之帝国烽烟
   - PROCESS-NAME,com.xxhd.yymxj.bilibili #影业梦想家
   - PROCESS-NAME,com.xy.bwjq.bilibili #三国志霸王崛起（测试服）
@@ -944,6 +946,7 @@ payload:
   - PROCESS-NAME,com.yunshi.darklord.bilibili #长夜守卫者
   - PROCESS-NAME,com.yuwan.cqytj.bilibili #从前有条街
   - PROCESS-NAME,com.yxa.ldsgzyh.bilibili #乱弹三国志
+  - PROCESS-NAME,com.yxa.sgwgcbyzyh.bilibili #冲吧勇者
   - PROCESS-NAME,com.yxa.zzwqyh.bilibili #征战王权
   - PROCESS-NAME,com.yxmxt.hardtime.bilibili #英雄冒险团
   - PROCESS-NAME,com.yy.dwslfz.bilibili #动物：森林法则
