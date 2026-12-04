@@ -17,6 +17,7 @@ PROCESS-NAME,com.ahsq.dhzq.bilibili,{{ rule }} # 足球大人物
 PROCESS-NAME,com.ahsq.dldllhsj.bilibili,{{ rule }} # 斗罗大陆：猎魂世界
 PROCESS-NAME,com.ahsq.xxyg.bilibili,{{ rule }} # 小小蚁国
 PROCESS-NAME,com.aiyagames.mxtzy.bilibili,{{ rule }} # 马戏团之夜（测试服）
+PROCESS-NAME,com.ali.croak.bilibili,{{ rule }} # 旅行青蛙・中国之旅
 PROCESS-NAME,com.aligames.hysg.bilibili,{{ rule }} # 荒原曙光
 PROCESS-NAME,com.aligames.sgzzqb.bilibili,{{ rule }} # 三国志·战棋版
 PROCESS-NAME,com.aligames.szgd.bilibili,{{ rule }} # 森之国度
@@ -196,7 +197,6 @@ PROCESS-NAME,com.game.longhdlu.bilibili,{{ rule }} # 龙魂大陆
 PROCESS-NAME,com.game.mshou.bilibili,{{ rule }} # 不朽骑士（测试服）
 PROCESS-NAME,com.game.sgzzqtxsy.bilibili,{{ rule }} # 三国志战棋天下
 PROCESS-NAME,com.game.universeatm.bilibili,{{ rule }} # 奥特曼宇宙英雄
-PROCESS-NAME,com.game.xiydmx.bilibili,{{ rule }} # 西游大冒险
 PROCESS-NAME,com.game.yinianca.bilibili,{{ rule }} # 一念长安
 PROCESS-NAME,com.game.zhijianswz.bilibili,{{ rule }} # 指尖守卫战（测试服）
 PROCESS-NAME,com.gamebox.leagueclash.bilibili,{{ rule }} # 联盟纷争
@@ -397,6 +397,7 @@ PROCESS-NAME,com.leiting.yxhs.bilibili,{{ rule }} # 异象回声
 PROCESS-NAME,com.leiting.zjcs.bilibili,{{ rule }} # 杖剑传说
 PROCESS-NAME,com.leiyan.mdjl.bilibili,{{ rule }} # 锚点降临
 PROCESS-NAME,com.leniu.dpcqln.bilibili,{{ rule }} # 斗破苍穹
+PROCESS-NAME,com.leniu.lfcs.bilibili,{{ rule }} # 猎风传说
 PROCESS-NAME,com.leniu.lyj.bilibili,{{ rule }} # 灵妖劫
 PROCESS-NAME,com.leniu.shjx.bilibili,{{ rule }} # 山海烬墟
 PROCESS-NAME,com.leniu.yslj.bilibili,{{ rule }} # 异兽灵境
@@ -465,6 +466,7 @@ PROCESS-NAME,com.mk.qhhw.bilibili,{{ rule }} # 秦皇汉武
 PROCESS-NAME,com.mobage.g12000128.bilibili,{{ rule }} # 航海王-启航
 PROCESS-NAME,com.mobage.g13001230.bilibili,{{ rule }} # 敢达决战
 PROCESS-NAME,com.mobile.sgame.bilibili,{{ rule }} # 头号禁区（测试服）
+PROCESS-NAME,com.mocheng.jdxy.bilibili,{{ rule }} # 决斗学院
 PROCESS-NAME,com.moefantasy.clover.bilibili,{{ rule }} # 四叶草剧场
 PROCESS-NAME,com.moefantasy.cove,{{ rule }} # 苍蓝避风港（测试服）
 PROCESS-NAME,com.moonton.silverblood.cn.bilibili,{{ rule }} # 银与绯
