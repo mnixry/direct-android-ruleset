@@ -4,7 +4,6 @@ payload:
   - PROCESS-NAME,cn.com.xingame.yrsswde #三生问道：0.1折
   - PROCESS-NAME,cn.skybox.breezegirl.bilibili #神行少女
   - PROCESS-NAME,cn.ss911.android.bilibili #推理学院
-  - PROCESS-NAME,com.a10game.dmlt.bilibili #俱乐大玩家
   - PROCESS-NAME,com.A3donkeys.loveBits.bilibili #全心爱你
   - PROCESS-NAME,com.actgames.bbee.bilibili #苍翼：混沌效应
   - PROCESS-NAME,com.ahlh.dgymf.bilibili #帝国与魔法
@@ -174,7 +173,6 @@ payload:
   - PROCESS-NAME,com.ftaro.caocao.bilibili #乱世曹操传
   - PROCESS-NAME,com.ftaro.kdjj.bilibili #口袋机甲
   - PROCESS-NAME,com.ftaro.metalsoldier.bilibili #合金机兵
-  - PROCESS-NAME,com.ftaro.zhlr.bilibili #纵横旅人
   - PROCESS-NAME,com.funnygames.darknote.bilibili #黑暗笔录（试玩版）
   - PROCESS-NAME,com.funnygames.wjmj.bilibili #无间梦境
   - PROCESS-NAME,com.funnygames.yhyh.bilibili #萤火夜话
@@ -312,7 +310,6 @@ payload:
   - PROCESS-NAME,com.ilongyuan.voez.ly.bilibili #兰空
   - PROCESS-NAME,com.ilongyuan.zzq.bilibili #多多自走棋
   - PROCESS-NAME,com.ironoakgames.ftk1.bilibili #为了吾王
-  - PROCESS-NAME,com.iskywan.djzl.bilibili #搭救之路
   - PROCESS-NAME,com.iskywan.jxxy.bilibili #剑侠逍遥
   - PROCESS-NAME,com.iskywan.yyj.bilibili #阴阳劫
   - PROCESS-NAME,com.jd.dlphs.bilibili #地牢破坏神
@@ -377,7 +374,6 @@ payload:
   - PROCESS-NAME,com.kx.sgqyz.bilibili #三国群英传-争霸
   - PROCESS-NAME,com.kyruanjian.gwlm.bilibili #怪物联萌
   - PROCESS-NAME,com.lanjing.yanyu.bilibili #烟雨江湖
-  - PROCESS-NAME,com.ledou.mhhy.bilibili #梦幻花园
   - PROCESS-NAME,com.ledou.mhjy.bilibili #梦幻家园
   - PROCESS-NAME,com.ledou.templerun2.bilibili #神庙逃亡2
   - PROCESS-NAME,com.leiting.chaojinhua.bilibili #超进化物语2
@@ -397,7 +393,6 @@ payload:
   - PROCESS-NAME,com.leiting.zjcs.bilibili #杖剑传说
   - PROCESS-NAME,com.leiyan.mdjl.bilibili #锚点降临
   - PROCESS-NAME,com.leniu.dpcqln.bilibili #斗破苍穹
-  - PROCESS-NAME,com.leniu.lfcs.bilibili #猎风传说
   - PROCESS-NAME,com.leniu.lyj.bilibili #灵妖劫
   - PROCESS-NAME,com.leniu.shjx.bilibili #山海烬墟
   - PROCESS-NAME,com.leniu.yslj.bilibili #异兽灵境
@@ -474,7 +469,6 @@ payload:
   - PROCESS-NAME,com.muqiuxm.rescue.bilibili #极速营救
   - PROCESS-NAME,com.muzhiyouwan.miniddt.bilibili #斗斗堂
   - PROCESS-NAME,com.mwigame.mwiadventure.bilibili #咪哇伊奇幻冒险
-  - PROCESS-NAME,com.mxhl.blsj.bilibili #暴龙世界
   - PROCESS-NAME,com.mxhl.kxtf.bilibili #开心塔防
   - PROCESS-NAME,com.my.dzjh.bilibili #斗战江湖
   - PROCESS-NAME,com.my.mxyzt.bilibili #冒险与征途
@@ -792,6 +786,7 @@ payload:
   - PROCESS-NAME,com.tencent.ztsj #遮天世界（测试服）
   - PROCESS-NAME,com.tesu.huanxiangshengyu.bilibili #幻想圣域
   - PROCESS-NAME,com.th.kdcq.bilibili #口袋苍穹
+  - PROCESS-NAME,com.Timringcat.ChimesOfTime.bilibili #时之铃（招募测试）
   - PROCESS-NAME,com.tj.dszc.bilibili #斗兽战场
   - PROCESS-NAME,com.tjbfx.union.bilibili #天姬变
   - PROCESS-NAME,com.tomato.android.ssbhc.bilibili #时尚百货城
@@ -861,7 +856,6 @@ payload:
   - PROCESS-NAME,com.xm4399.zmws.bilibili #造梦无双
   - PROCESS-NAME,com.xm4399.zmxy6hj.bilibili #造梦西游之黎尤浩劫篇
   - PROCESS-NAME,com.xm4399.zzjs.bilibili #最终坚守
-  - PROCESS-NAME,com.xmyd.zjmdx.bilibili #指尖大冒险
   - PROCESS-NAME,com.xn.xiwan.bilibili #仙逆H5
   - PROCESS-NAME,com.xqxdys.bilibili #星球小队
   - PROCESS-NAME,com.xr.wgdzz.bilibili #王国大作战：前线
@@ -908,7 +902,6 @@ payload:
   - PROCESS-NAME,com.yodo1.tew.bilibili #变形金刚：地球之战
   - PROCESS-NAME,com.yodomi.fzdxc.bilibili #荣耀冒险王
   - PROCESS-NAME,com.yofijoy.fcdj.bilibili #方寸对决
-  - PROCESS-NAME,com.yofijoy.mlbbgl.bilibili #魔力宝贝归来
   - PROCESS-NAME,com.yofijoy.zhetian.bilibili #遮天：凡尘一叶
   - PROCESS-NAME,com.yoka.hlsgs.bilibili #欢乐三国杀
   - PROCESS-NAME,com.yoka.sgsol.bilibili #三国杀OL互通版
