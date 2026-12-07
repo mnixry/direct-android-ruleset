@@ -212,6 +212,7 @@ payload:
   - PROCESS-NAME,com.gf.cxswz.bilibili #潮汐守望者
   - PROCESS-NAME,com.gf.l1h5cncn.hwyad.bilibili #心跳陷落
   - PROCESS-NAME,com.gf.p6cncn.hwyad.bilibili #浮生忆玲珑
+  - PROCESS-NAME,com.gf.wxcncn.hwyad.bilibili #墨剑江湖
   - PROCESS-NAME,com.gfyouxi.ygqx.bilibili #远古群星
   - PROCESS-NAME,com.gg.lostword.bilibili #东方归言录
   - PROCESS-NAME,com.ginicat.sweet.bilibili #弹力果冻
@@ -774,6 +775,7 @@ payload:
   - PROCESS-NAME,com.tencent.tmgp.xymobile #轩辕传奇
   - PROCESS-NAME,com.tencent.tmgp.yxwdzzjy #魔法门之英雄无敌：战争纪元
   - PROCESS-NAME,com.tencent.toaa #黎明觉醒：生机
+  - PROCESS-NAME,com.tencent.uc #异人之下（招募测试）
   - PROCESS-NAME,com.tencent.VGame #虚环（招募测试）
   - PROCESS-NAME,com.tencent.wlfz #星痕共鸣
   - PROCESS-NAME,com.tencent.wmsj #完美世界
