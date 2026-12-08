@@ -5,6 +5,7 @@ payload:
   - PROCESS-NAME,cn.jj.chess.mi #JJ象棋
   - PROCESS-NAME,cn.jj.log.mi #曙光英雄-张角重做归来
   - PROCESS-NAME,com.ajian.starxxl.mi #星星消消乐单机游戏
+  - PROCESS-NAME,com.ali.croak.mi #旅行青蛙&middot;中国之旅
   - PROCESS-NAME,com.aligames.kuang.kybc.mi #狂野飙车9：竞速传奇
   - PROCESS-NAME,com.aligames.sgzzlb.mi #三国志&middot;战略版-下载抽手机
   - PROCESS-NAME,com.Antistress.wacky.jelly.mi #解压神器2-双人对战
@@ -182,7 +183,6 @@ payload:
   - PROCESS-NAME,com.qqgame.mic #英雄杀
   - PROCESS-NAME,com.quanmai.pmp.mi #口袋新世代
   - PROCESS-NAME,com.r2games.myhero.mi #我的勇者
-  - PROCESS-NAME,com.rinzz.projectmuse.mi #缪斯计划
   - PROCESS-NAME,com.rywl.tkzx2.mi #坦克之星2
   - PROCESS-NAME,com.shiyue.sszg.mi #闪烁之光-送万抽
   - PROCESS-NAME,com.shyw.yzy.mi #源战役-魔刃神职装备全靠打
