@@ -121,7 +121,7 @@ PROCESS-NAME,com.ks.jybh.mi,{{ rule }} # 解压宝盒
 PROCESS-NAME,com.kunpo.myhome.mi,{{ rule }} # 我的小家
 PROCESS-NAME,com.kurogame.haru.mi,{{ rule }} # 战双帕弥什
 PROCESS-NAME,com.ledo.kof97ol.az.mi,{{ rule }} # 拳皇97OL
-PROCESS-NAME,com.ledou.mhhy.mi,{{ rule }} # 梦幻花园-非遗江南
+PROCESS-NAME,com.ledou.mhhy.mi,{{ rule }} # 梦幻花园-全新宠物
 PROCESS-NAME,com.ledou.mhjy.mi,{{ rule }} # 梦幻家园-全新收藏
 PROCESS-NAME,com.leiting.daluandou.mi,{{ rule }} # 奇葩战斗家
 PROCESS-NAME,com.leiting.jm.mi,{{ rule }} # 匠木

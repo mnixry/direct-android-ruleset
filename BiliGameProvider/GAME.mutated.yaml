@@ -77,7 +77,7 @@ payload:
   - PROCESS-NAME,com.caohua.hymc.bilibili #荒野迷城
   - PROCESS-NAME,com.caohua.tfzhs.bilibili #塔防镇魂师
   - PROCESS-NAME,com.catseye.catmix.bilibili #快乐魔法
-  - PROCESS-NAME,com.cbdzz.bilibili #纯白大作战（测试服）
+  - PROCESS-NAME,com.cbdzz.bilibili #纯白大作战
   - PROCESS-NAME,com.chengzhu.zcydt.bilibili #这城有良田
   - PROCESS-NAME,com.chenz.dwelst.bilibili #我的休闲时光
   - PROCESS-NAME,com.chillyroom.hanksbar.bilibili #汉克旅店
@@ -375,6 +375,7 @@ payload:
   - PROCESS-NAME,com.kx.sgqyz.bilibili #三国群英传-争霸
   - PROCESS-NAME,com.kyruanjian.gwlm.bilibili #怪物联萌
   - PROCESS-NAME,com.lanjing.yanyu.bilibili #烟雨江湖
+  - PROCESS-NAME,com.ledou.mhhy.bilibili #梦幻花园
   - PROCESS-NAME,com.ledou.mhjy.bilibili #梦幻家园
   - PROCESS-NAME,com.ledou.templerun2.bilibili #神庙逃亡2
   - PROCESS-NAME,com.leiting.chaojinhua.bilibili #超进化物语2
@@ -605,6 +606,7 @@ payload:
   - PROCESS-NAME,com.RoamingStar.BlueArchive.bilibili #蔚蓝档案
   - PROCESS-NAME,com.RoamingStar.StellaSora.bilibili #星塔旅人
   - PROCESS-NAME,com.rsg.bhlt.bilibili #八荒旅途（测试服）
+  - PROCESS-NAME,com.ruyi.sf4.bilibili #暗影格斗传奇战场（测试服）
   - PROCESS-NAME,com.sanguosha.mjz.bilibili #三国杀名将传
   - PROCESS-NAME,com.sanguosha.nysgs2.bilibili #怒焰三国杀
   - PROCESS-NAME,com.sanligame.gongfuyx.bilibili #功夫英雄
@@ -714,6 +716,7 @@ payload:
   - PROCESS-NAME,com.tencent.fiftyone.yc #桃源深处有人家
   - PROCESS-NAME,com.tencent.fs.xxsd #修仙时代（测试服）
   - PROCESS-NAME,com.tencent.game.rhythmmaster #节奏大师
+  - PROCESS-NAME,com.tencent.gate #白荆回廊
   - PROCESS-NAME,com.tencent.gjyz #星际理想国（招募测试）
   - PROCESS-NAME,com.tencent.hhw #航海王：壮志雄心
   - PROCESS-NAME,com.tencent.huajing #画境长恨歌
@@ -721,7 +724,6 @@ payload:
   - PROCESS-NAME,com.tencent.jdm #舞力全开：派对
   - PROCESS-NAME,com.tencent.jkchess #金铲铲之战
   - PROCESS-NAME,com.tencent.lastblade #末刀
-  - PROCESS-NAME,com.tencent.letsgo #元梦之星
   - PROCESS-NAME,com.tencent.life #粒粒的小人国（招募测试）
   - PROCESS-NAME,com.tencent.lzhx #龙族幻想
   - PROCESS-NAME,com.tencent.mf.uam #暗区突围
@@ -872,7 +874,6 @@ payload:
   - PROCESS-NAME,com.xy.sh.xbdtx1844.bilibili #小兵打天下（测试服）
   - PROCESS-NAME,com.xy.txgx.bilibili #三国：天下归心
   - PROCESS-NAME,com.xy.xjqxz.bilibili #仙剑奇侠传：新的开始
-  - PROCESS-NAME,com.yby.nirvanal.bilibili #镇魂街王者归来（测试服）
   - PROCESS-NAME,com.yby.qita.bilibili #七塔
   - PROCESS-NAME,com.yby.xhglr.bilibili #星海归旅人（招募测试）
   - PROCESS-NAME,com.ycf.herosland.bilibili #英勇之地
