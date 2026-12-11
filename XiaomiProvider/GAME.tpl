@@ -7,7 +7,7 @@ PROCESS-NAME,cn.jj.log.mi,{{ rule }} # 曙光英雄-张角重做归来
 PROCESS-NAME,com.ajian.starxxl.mi,{{ rule }} # 星星消消乐单机游戏
 PROCESS-NAME,com.ali.croak.mi,{{ rule }} # 旅行青蛙&middot;中国之旅
 PROCESS-NAME,com.aligames.kuang.kybc.mi,{{ rule }} # 狂野飙车9：竞速传奇
-PROCESS-NAME,com.aligames.sgzzlb.mi,{{ rule }} # 三国志&middot;战略版
+PROCESS-NAME,com.aligames.sgzzlb.mi,{{ rule }} # 三国志&middot;战略版-新服送千抽
 PROCESS-NAME,com.Antistress.wacky.jelly.mi,{{ rule }} # 解压神器2-双人对战
 PROCESS-NAME,com.bairimeng.dmmdzz.mi,{{ rule }} # 逃跑吧！少年
 PROCESS-NAME,com.bairimeng.snake.mi,{{ rule }} # 蛇蛇争霸-十周年

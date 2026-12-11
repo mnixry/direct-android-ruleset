@@ -435,6 +435,7 @@ PROCESS-NAME,com.ibox.flashlight,{{ rule }} # 多多手电筒
 PROCESS-NAME,com.iboxpay.minicashbox,{{ rule }} # 钱盒商户通
 PROCESS-NAME,com.icbc,{{ rule }} # 中国工商银行
 PROCESS-NAME,com.icbc.emallmobile,{{ rule }} # 融e购
+PROCESS-NAME,com.iccapp.android.qnxj.acts,{{ rule }} # 青柠相机
 PROCESS-NAME,com.ichano.athome.avs,{{ rule }} # 掌上看家采集端
 PROCESS-NAME,com.ichano.athome.camera,{{ rule }} # 掌上看家观看端
 PROCESS-NAME,com.iCitySuzhou.suzhou001,{{ rule }} # 引力播
@@ -1027,7 +1028,6 @@ PROCESS-NAME,com.yougou,{{ rule }} # 优购时尚商城
 PROCESS-NAME,com.youku.crazytogether,{{ rule }} # 来疯
 PROCESS-NAME,com.youku.phone,{{ rule }} # 优酷视频
 PROCESS-NAME,com.youloft.calendar,{{ rule }} # 万年历
-PROCESS-NAME,com.yuanli.caicustommade,{{ rule }} # 彩铃定制
 PROCESS-NAME,com.yuanlue.chongwu,{{ rule }} # 互动桌面宠物
 PROCESS-NAME,com.yuewen.cooperate.reader.free,{{ rule }} # 飞读小说
 PROCESS-NAME,com.yumei.game.engine.ui.client,{{ rule }} # 玩股成金
