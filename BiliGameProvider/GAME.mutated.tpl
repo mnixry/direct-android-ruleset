@@ -514,7 +514,6 @@ PROCESS-NAME,com.netease.nshhelper.bilibili,{{ rule }} # 遇见逆水寒
 PROCESS-NAME,com.netease.nshm,{{ rule }} # 逆水寒
 PROCESS-NAME,com.netease.onmyoji.bili,{{ rule }} # 阴阳师
 PROCESS-NAME,com.netease.party,{{ rule }} # 蛋仔派对
-PROCESS-NAME,com.netease.party.bilibili,{{ rule }} # 蛋仔派对（账号绑定工具）
 PROCESS-NAME,com.netease.pes,{{ rule }} # 实况足球
 PROCESS-NAME,com.netease.pes.bilibili,{{ rule }} # 实况足球（账号绑定工具）
 PROCESS-NAME,com.netease.pm02,{{ rule }} # 天谕

@@ -439,7 +439,7 @@ PROCESS-NAME,com.icbc,{{ rule }} # 中国工商银行
 PROCESS-NAME,com.icbc.emallmobile,{{ rule }} # 融e购
 PROCESS-NAME,com.iccapp.android.qnxj.acts,{{ rule }} # 青柠相机
 PROCESS-NAME,com.ichano.athome.avs,{{ rule }} # 掌上看家采集端
-PROCESS-NAME,com.ichano.athome.camera,{{ rule }} # 掌上看家观看端
+PROCESS-NAME,com.ichano.athome.camera,{{ rule }} # 掌上看家
 PROCESS-NAME,com.iCitySuzhou.suzhou001,{{ rule }} # 引力播
 PROCESS-NAME,com.icoolme.android.weather,{{ rule }} # 最美天气
 PROCESS-NAME,com.id10000,{{ rule }} # 智企

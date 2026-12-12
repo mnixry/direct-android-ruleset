@@ -293,7 +293,7 @@ payload:
   - PROCESS-NAME,com.google.android.apps.translate #Google翻译
   - PROCESS-NAME,com.google.android.googlequicksearchbox #Google 搜索
   - PROCESS-NAME,com.gorgeous.lite #轻颜
-  - PROCESS-NAME,com.gotokeep.keep #Keep - AI 运动教练
+  - PROCESS-NAME,com.gotokeep.keep #Keep-AI运动教练
   - PROCESS-NAME,com.greenline.guahao #微医
   - PROCESS-NAME,com.greenpoint.android.mc10086.activity #中国移动
   - PROCESS-NAME,com.greentree.android #格林

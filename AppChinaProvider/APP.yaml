@@ -439,7 +439,7 @@ payload:
   - PROCESS-NAME,com.icbc.emallmobile #融e购
   - PROCESS-NAME,com.iccapp.android.qnxj.acts #青柠相机
   - PROCESS-NAME,com.ichano.athome.avs #掌上看家采集端
-  - PROCESS-NAME,com.ichano.athome.camera #掌上看家观看端
+  - PROCESS-NAME,com.ichano.athome.camera #掌上看家
   - PROCESS-NAME,com.iCitySuzhou.suzhou001 #引力播
   - PROCESS-NAME,com.icoolme.android.weather #最美天气
   - PROCESS-NAME,com.id10000 #智企

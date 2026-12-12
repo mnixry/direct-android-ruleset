@@ -514,7 +514,6 @@ payload:
   - PROCESS-NAME,com.netease.nshm #逆水寒
   - PROCESS-NAME,com.netease.onmyoji.bili #阴阳师
   - PROCESS-NAME,com.netease.party #蛋仔派对
-  - PROCESS-NAME,com.netease.party.bilibili #蛋仔派对（账号绑定工具）
   - PROCESS-NAME,com.netease.pes #实况足球
   - PROCESS-NAME,com.netease.pes.bilibili #实况足球（账号绑定工具）
   - PROCESS-NAME,com.netease.pm02 #天谕
