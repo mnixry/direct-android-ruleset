@@ -312,7 +312,6 @@ PROCESS-NAME,com.ilongyuan.zzq.bilibili,{{ rule }} # 多多自走棋
 PROCESS-NAME,com.ironoakgames.ftk1.bilibili,{{ rule }} # 为了吾王
 PROCESS-NAME,com.iskywan.djzl.bilibili,{{ rule }} # 搭救之路
 PROCESS-NAME,com.iskywan.jxxy.bilibili,{{ rule }} # 剑侠逍遥
-PROCESS-NAME,com.iskywan.yyj.bilibili,{{ rule }} # 阴阳劫
 PROCESS-NAME,com.jd.dlphs.bilibili,{{ rule }} # 地牢破坏神
 PROCESS-NAME,com.jd.xywg.bilibili,{{ rule }} # 逍遥王国
 PROCESS-NAME,com.jd.yxzd.bilibili,{{ rule }} # 异星之地
@@ -669,6 +668,7 @@ PROCESS-NAME,com.sqw.yxmys.yxmys_bz1,{{ rule }} # 英雄没有闪
 PROCESS-NAME,com.sqw.zx.bilibili,{{ rule }} # 赘婿
 PROCESS-NAME,com.ssjj.shx.bilibili,{{ rule }} # 侍魂 晓
 PROCESS-NAME,com.starlinear.hyldmly.bilibili,{{ rule }} # 欢迎来到梦乐园
+PROCESS-NAME,com.starmagic.sslm.bilibili,{{ rule }} # 深色黎明：无垠（测试服）
 PROCESS-NAME,com.starmagic.yjlrcn.bilibili,{{ rule }} # 遗迹旅人
 PROCESS-NAME,com.stone3.ig.bilibili,{{ rule }} # 新星帝国
 PROCESS-NAME,com.street.bilibili,{{ rule }} # 迷城陆区
@@ -906,7 +906,6 @@ PROCESS-NAME,com.yodo1.taptitans2.bilibili,{{ rule }} # 点击泰坦2
 PROCESS-NAME,com.yodo1.tew.bilibili,{{ rule }} # 变形金刚：地球之战
 PROCESS-NAME,com.yodomi.fzdxc.bilibili,{{ rule }} # 荣耀冒险王
 PROCESS-NAME,com.yofijoy.fcdj.bilibili,{{ rule }} # 方寸对决
-PROCESS-NAME,com.yofijoy.mlbbgl.bilibili,{{ rule }} # 魔力宝贝归来
 PROCESS-NAME,com.yofijoy.zhetian.bilibili,{{ rule }} # 遮天：凡尘一叶
 PROCESS-NAME,com.yoka.hlsgs.bilibili,{{ rule }} # 欢乐三国杀
 PROCESS-NAME,com.yoka.sgsol.bilibili,{{ rule }} # 三国杀OL互通版
