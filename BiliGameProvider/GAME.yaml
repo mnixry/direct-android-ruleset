@@ -113,6 +113,7 @@ payload:
   - PROCESS-NAME,com.crazysports.syzt.bilibili #闪耀之塔（测试服）
   - PROCESS-NAME,com.crossgate.kuaishou.bilibili #魔力宝贝：旅人
   - PROCESS-NAME,com.cultivation.zmda.bilibili #我要当老祖
+  - PROCESS-NAME,com.cy.wjbwz.bilibili #无尽保卫战
   - PROCESS-NAME,com.cyou.mtlbb.bilibili #天龙3D
   - PROCESS-NAME,com.cyou.xxy.bilibili #西游：笔绘西行
   - PROCESS-NAME,com.cytx.td.bilibili #部落命运（测试服）
@@ -470,6 +471,7 @@ payload:
   - PROCESS-NAME,com.muqiuxm.rescue.bilibili #极速营救
   - PROCESS-NAME,com.muzhiyouwan.miniddt.bilibili #斗斗堂
   - PROCESS-NAME,com.mwigame.mwiadventure.bilibili #咪哇伊奇幻冒险
+  - PROCESS-NAME,com.mxhl.blsj.bilibili #暴龙世界
   - PROCESS-NAME,com.mxhl.kxtf.bilibili #开心塔防
   - PROCESS-NAME,com.my.dzjh.bilibili #斗战江湖
   - PROCESS-NAME,com.my.mxyzt.bilibili #冒险与征途
@@ -587,7 +589,6 @@ payload:
   - PROCESS-NAME,com.qmaygame.mhxy.bilibili #梦幻仙语
   - PROCESS-NAME,com.qmzg2.bilibili #全民主公Ⅱ
   - PROCESS-NAME,com.qpyx.zyj.bilibili #作妖计
-  - PROCESS-NAME,com.qqgame.happymj #腾讯欢乐麻将全集
   - PROCESS-NAME,com.qqgame.hlddz #欢乐斗地主
   - PROCESS-NAME,com.qqgame.mic #英雄杀
   - PROCESS-NAME,com.qqyy.blzlmmm.bilibili #部落战联盟
@@ -776,7 +777,7 @@ payload:
   - PROCESS-NAME,com.tencent.tmgp.xymobile #轩辕传奇
   - PROCESS-NAME,com.tencent.tmgp.yxwdzzjy #魔法门之英雄无敌：战争纪元
   - PROCESS-NAME,com.tencent.toaa #黎明觉醒：生机
-  - PROCESS-NAME,com.tencent.uc #异人之下（招募测试）
+  - PROCESS-NAME,com.tencent.uc #异人之下
   - PROCESS-NAME,com.tencent.VGame #虚环（测试服）
   - PROCESS-NAME,com.tencent.wlfz #星痕共鸣
   - PROCESS-NAME,com.tencent.wmsj #完美世界
@@ -809,7 +810,6 @@ payload:
   - PROCESS-NAME,com.wanda.qzlrds.bilibili #全职法师：猎人大师（测试服）
   - PROCESS-NAME,com.wanda.sf3.bilibili #暗影格斗3
   - PROCESS-NAME,com.wanyu.clqx.bilibili #苍蓝前线
-  - PROCESS-NAME,com.weflycn.bilibili #发条总动员
   - PROCESS-NAME,com.wegame.gg.bilibili #坦克无敌
   - PROCESS-NAME,com.weile.jymxpd.bilibili #家园：梦想派对
   - PROCESS-NAME,com.wenxian.tqsy.bilibili #天启圣源
