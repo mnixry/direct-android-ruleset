@@ -77,7 +77,6 @@ payload:
   - PROCESS-NAME,com.appchina.yugao.2018020204 #游行！
   - PROCESS-NAME,com.appchina.yugao.2018022401 #MELOTUBE
   - PROCESS-NAME,com.appchina.yugao.2018022804 #Project FX
-  - PROCESS-NAME,com.appchina.yugao.2018041001 #凤囚凰
   - PROCESS-NAME,com.appchina.yugao.2018071703 #尼山萨满
   - PROCESS-NAME,com.appchina.yugao.2019013001 #荒谬橄榄球 
   - PROCESS-NAME,com.appchina.yugao.2019020105 #翻滚吧！天神
@@ -110,6 +109,7 @@ payload:
   - PROCESS-NAME,com.appchina.yugao.2020040301 #手办模拟战
   - PROCESS-NAME,com.appchina.yugao.2020042406 #漫威vs.卡普空：无限
   - PROCESS-NAME,com.appchina.yugao.2020042802 #节奏快打
+  - PROCESS-NAME,com.appchina.yugao.2020051206 #银翼计划
   - PROCESS-NAME,com.appchina.yugao.2020060406 #萌龙训练师
   - PROCESS-NAME,com.appchina.yugao.2020070312 #足球俱乐部经理 2021
   - PROCESS-NAME,com.appchina.yugao.2020073006 #无限激战
@@ -135,7 +135,6 @@ payload:
   - PROCESS-NAME,com.appchina.yugao.2021111117 #Futsal Boys
   - PROCESS-NAME,com.appchina.yugao.2021112210 #缪斯音街
   - PROCESS-NAME,com.appchina.yugao.2022020701 #奥林匹克运动会：北京2022
-  - PROCESS-NAME,com.appchina.yugao.202503214 #宝可梦:冠军
   - PROCESS-NAME,com.appchina.yugao.202503216 #mo.co
   - PROCESS-NAME,com.appchina.yugao.202508111 #漫画群星：大集结
   - PROCESS-NAME,com.appsorama.kleptocats #小偷猫
@@ -792,6 +791,7 @@ payload:
   - PROCESS-NAME,com.tencent.tmgp.supercell.clashroyale #部落冲突：皇室战争
   - PROCESS-NAME,com.tencent.tmgp.wec #乱世王者
   - PROCESS-NAME,com.tencent.tmgp.WePop #跑跑卡丁车官方竞速版
+  - PROCESS-NAME,com.tencent.uc #异人之下
   - PROCESS-NAME,com.thankcreate.StrangeAdventure #奇怪的大冒险
   - PROCESS-NAME,com.the3daction.OccDonate #僵尸来临 高级版
   - PROCESS-NAME,com.theonegames.gunshipbattle #3D武装直升机

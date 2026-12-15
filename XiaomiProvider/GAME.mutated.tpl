@@ -156,7 +156,7 @@ PROCESS-NAME,com.og.djddzkxb.mi,{{ rule }} # 单机斗地主（开心版）
 PROCESS-NAME,com.outfit7.herodash.mi,{{ rule }} # 汤姆猫英雄跑酷
 PROCESS-NAME,com.outfit7.mytalkingangela2.mi,{{ rule }} # 我的安吉拉2
 PROCESS-NAME,com.outfit7.mytalkingangelafree,{{ rule }} # 我的安吉拉
-PROCESS-NAME,com.outfit7.mytalkingtom2.mi,{{ rule }} # 我的汤姆猫2-探险万圣主题派对
+PROCESS-NAME,com.outfit7.mytalkingtom2.mi,{{ rule }} # 我的汤姆猫2-装扮你的冰雪世界
 PROCESS-NAME,com.outfit7.mytalkingtomfree,{{ rule }} # 我的汤姆猫
 PROCESS-NAME,com.outfit7.mytalkingtomfriends.mi,{{ rule }} # 汤姆猫总动员-万圣酷感时装来袭
 PROCESS-NAME,com.outfit7.talkingtom,{{ rule }} # 会说话的汤姆猫
@@ -205,7 +205,7 @@ PROCESS-NAME,com.tencent.hyrzol,{{ rule }} # 火影忍者：忍者新世代
 PROCESS-NAME,com.tencent.jkchess,{{ rule }} # 金铲铲之战
 PROCESS-NAME,com.tencent.KiHan,{{ rule }} # 火影忍者
 PROCESS-NAME,com.tencent.lolm,{{ rule }} # 英雄联盟手游
-PROCESS-NAME,com.tencent.mf.uam,{{ rule }} # 暗区突围-沙丘3联动送60抽
+PROCESS-NAME,com.tencent.mf.uam,{{ rule }} # 暗区突围-终结者2联动送60抽
 PROCESS-NAME,com.tencent.pao,{{ rule }} # 天天酷跑
 PROCESS-NAME,com.tencent.qqgame.xq,{{ rule }} # 天天象棋
 PROCESS-NAME,com.tencent.tmgp.cf,{{ rule }} # 穿越火线-枪战王者（火线新生）

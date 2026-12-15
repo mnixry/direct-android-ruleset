@@ -945,7 +945,7 @@ PROCESS-NAME,com.wenhui.ebook,{{ rule }} # 文汇
 PROCESS-NAME,com.when.coco,{{ rule }} # 365日历
 PROCESS-NAME,com.whizen.iptv.activity,{{ rule }} # 万视达
 PROCESS-NAME,com.whty.wicity.china,{{ rule }} # 和生活
-PROCESS-NAME,com.whym.wallpipo,{{ rule }} # 凤壁纸
+PROCESS-NAME,com.whym.wallpipo,{{ rule }} # CL美化壁纸
 PROCESS-NAME,com.wizeyes.colorcapture,{{ rule }} # 色采
 PROCESS-NAME,com.wlstock.fund,{{ rule }} # 持股帮
 PROCESS-NAME,com.wm.dmall,{{ rule }} # 多点
