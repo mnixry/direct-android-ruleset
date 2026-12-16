@@ -165,7 +165,7 @@ payload:
   - PROCESS-NAME,com.fh.rpg.tdgame.bilibili #永恒的宇宙之光
   - PROCESS-NAME,com.firewick.p42.bilibili #新月同行
   - PROCESS-NAME,com.fivexgames.g15002003.bilibili #漫画群星：大集结（测试服）
-  - PROCESS-NAME,com.fjb.fuyazhihun.bilibili #芙娅之魂（测试服）
+  - PROCESS-NAME,com.fjb.fuyazhihun.bilibili #芙娅之魂
   - PROCESS-NAME,com.forgame.mmxd.bilibili #美美小店
   - PROCESS-NAME,com.frxxcrjpws37zgx16.ggws #凡人修仙传：人界篇-新版本
   - PROCESS-NAME,com.ftaro.caocao.bilibili #乱世曹操传
@@ -310,6 +310,7 @@ payload:
   - PROCESS-NAME,com.ilongyuan.voez.ly.bilibili #兰空
   - PROCESS-NAME,com.ilongyuan.zzq.bilibili #多多自走棋
   - PROCESS-NAME,com.ironoakgames.ftk1.bilibili #为了吾王
+  - PROCESS-NAME,com.iskywan.djzl.bilibili #搭救之路
   - PROCESS-NAME,com.iskywan.jxxy.bilibili #剑侠逍遥
   - PROCESS-NAME,com.jd.dlphs.bilibili #地牢破坏神
   - PROCESS-NAME,com.jd.xywg.bilibili #逍遥王国
@@ -355,7 +356,7 @@ payload:
   - PROCESS-NAME,com.jy.qlfhl.bilibili #青鸾繁华录
   - PROCESS-NAME,com.jy.scjzyh.bilibili #神创九州
   - PROCESS-NAME,com.jy.shywlyh.bilibili #少年封神（测试服）
-  - PROCESS-NAME,com.jy.wdxzyh.bilibili #武道仙宗（测试服）
+  - PROCESS-NAME,com.jy.wdxzyh.bilibili #武道仙宗
   - PROCESS-NAME,com.jyqznbp.bilibili #酋长你别跑
   - PROCESS-NAME,com.kaixuan.ayzj.bilibili #暗影战姬
   - PROCESS-NAME,com.keiwangai.mfkwg.bilibili #魔法祈幻界
@@ -453,6 +454,7 @@ payload:
   - PROCESS-NAME,com.miHoYo.Nap.bilibili #绝区零
   - PROCESS-NAME,com.miHoYo.Planet.bilibili #星布谷地
   - PROCESS-NAME,com.miHoYo.wd.bilibili #未定事件簿
+  - PROCESS-NAME,com.mindfulness.szfwl.bilibili #神州风闻录
   - PROCESS-NAME,com.mingchao.dgxszs.bilibili #帝国雄师
   - PROCESS-NAME,com.mingdon.wswhj.bilibili #魏蜀吴悍将
   - PROCESS-NAME,com.miniworldroyale.sparkgame.bilibili #迷你枪战精英
@@ -518,7 +520,8 @@ payload:
   - PROCESS-NAME,com.netease.pm02 #天谕
   - PROCESS-NAME,com.netease.pm03 #忘川风华录
   - PROCESS-NAME,com.netease.qrsj #七日世界
-  - PROCESS-NAME,com.netease.sjzw.bilibili #世界之外
+  - PROCESS-NAME,com.netease.sjzw #世界之外
+  - PROCESS-NAME,com.netease.sjzw.bilibili #世界之外（账号绑定工具）
   - PROCESS-NAME,com.netease.sky #光·遇
   - PROCESS-NAME,com.netease.skzdhlr.external #时空中的绘旅人
   - PROCESS-NAME,com.netease.soulofhunter.bilibili #猎魂觉醒
@@ -737,7 +740,6 @@ payload:
   - PROCESS-NAME,com.tencent.pocket #腾讯桌球
   - PROCESS-NAME,com.tencent.qmxjx #全明星觉醒
   - PROCESS-NAME,com.tencent.qqgame.xqwza #天天象棋（无障碍版）
-  - PROCESS-NAME,com.tencent.rider #追逐卡蕾多（测试服）
   - PROCESS-NAME,com.tencent.rmcn #失控进化
   - PROCESS-NAME,com.tencent.ro #仙境传说：爱如初见
   - PROCESS-NAME,com.tencent.sgzywl #三国志异闻录

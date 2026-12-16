@@ -418,7 +418,6 @@ payload:
   - PROCESS-NAME,com.huaban.android #花瓣
   - PROCESS-NAME,com.huajiao #花椒直播
   - PROCESS-NAME,com.hualongxiang #化龙巷
-  - PROCESS-NAME,com.huankaifa.tpjwz #图片加文字
   - PROCESS-NAME,com.huanqiu.news #环球时报
   - PROCESS-NAME,com.huawei.hwid #HMS Core
   - PROCESS-NAME,com.huicao.stbg #主题秀秀
