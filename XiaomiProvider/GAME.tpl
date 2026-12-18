@@ -78,7 +78,6 @@ PROCESS-NAME,com.gamedo.hlx.mi,{{ rule }} # 葫芦娃
 PROCESS-NAME,com.games.hc.acing.mi,{{ rule }} # 火柴人联盟2
 PROCESS-NAME,com.gbits.atm.mi,{{ rule }} # 问道
 PROCESS-NAME,com.gm.qmxb.mi,{{ rule }} # 全民学霸
-PROCESS-NAME,com.godlu.tocatownworld.mi,{{ rule }} # 托卡世界樱花小镇
 PROCESS-NAME,com.guandan.mi,{{ rule }} # 掼蛋-比赛版
 PROCESS-NAME,com.gzcc.ermnyx.mi,{{ rule }} # 二人迷你游戏-解压宝盒
 PROCESS-NAME,com.gzqs.mnxqhmtwo.mi,{{ rule }} # 模拟星球毁灭2
@@ -114,7 +113,7 @@ PROCESS-NAME,com.junhai.yzjq.mi,{{ rule }} # 蚁族崛起
 PROCESS-NAME,com.k7k7.BaoHuang.mi,{{ rule }} # 多乐保皇
 PROCESS-NAME,com.k7k7.goujihd.mi,{{ rule }} # 多乐够级
 PROCESS-NAME,com.k7k7.shengjihd.mi,{{ rule }} # 多乐升级
-PROCESS-NAME,com.kiloo.subwaysurf,{{ rule }} # 地铁跑酷-时光十三载热爱一直在
+PROCESS-NAME,com.kiloo.subwaysurf,{{ rule }} # 地铁跑酷-哈尔滨文旅联动
 PROCESS-NAME,com.kingdomrush4.mi,{{ rule }} # 王国保卫战4
 PROCESS-NAME,com.knight.union.mi,{{ rule }} # 元气骑士-电玩嘉年华开启
 PROCESS-NAME,com.ks.jybh.mi,{{ rule }} # 解压宝盒

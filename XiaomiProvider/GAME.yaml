@@ -78,7 +78,6 @@ payload:
   - PROCESS-NAME,com.games.hc.acing.mi #火柴人联盟2
   - PROCESS-NAME,com.gbits.atm.mi #问道
   - PROCESS-NAME,com.gm.qmxb.mi #全民学霸
-  - PROCESS-NAME,com.godlu.tocatownworld.mi #托卡世界樱花小镇
   - PROCESS-NAME,com.guandan.mi #掼蛋-比赛版
   - PROCESS-NAME,com.gzcc.ermnyx.mi #二人迷你游戏-解压宝盒
   - PROCESS-NAME,com.gzqs.mnxqhmtwo.mi #模拟星球毁灭2
@@ -114,7 +113,7 @@ payload:
   - PROCESS-NAME,com.k7k7.BaoHuang.mi #多乐保皇
   - PROCESS-NAME,com.k7k7.goujihd.mi #多乐够级
   - PROCESS-NAME,com.k7k7.shengjihd.mi #多乐升级
-  - PROCESS-NAME,com.kiloo.subwaysurf #地铁跑酷-时光十三载热爱一直在
+  - PROCESS-NAME,com.kiloo.subwaysurf #地铁跑酷-哈尔滨文旅联动
   - PROCESS-NAME,com.kingdomrush4.mi #王国保卫战4
   - PROCESS-NAME,com.knight.union.mi #元气骑士-电玩嘉年华开启
   - PROCESS-NAME,com.ks.jybh.mi #解压宝盒

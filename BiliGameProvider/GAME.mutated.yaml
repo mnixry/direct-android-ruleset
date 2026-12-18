@@ -15,6 +15,7 @@ payload:
   - PROCESS-NAME,com.ahsq.dhzq.bilibili #足球大人物
   - PROCESS-NAME,com.ahsq.dldllhsj.bilibili #斗罗大陆：猎魂世界
   - PROCESS-NAME,com.ahsq.xxyg.bilibili #小小蚁国
+  - PROCESS-NAME,com.aiyagames.mxtzy.bilibili #马戏团之夜（测试服）
   - PROCESS-NAME,com.ali.croak.bilibili #旅行青蛙・中国之旅
   - PROCESS-NAME,com.aligames.hysg.bilibili #荒原曙光
   - PROCESS-NAME,com.aligames.sgzzqb.bilibili #三国志·战棋版
@@ -66,6 +67,7 @@ payload:
   - PROCESS-NAME,com.bl.gdsgzyh.bilibili #格斗三国志
   - PROCESS-NAME,com.bl.wlsgyh.bilibili #卧龙三国
   - PROCESS-NAME,com.blobfish.brotato.bilibili #土豆兄弟
+  - PROCESS-NAME,com.block.jungojam.cn.bilibili #集合！浆果镇（测试服）
   - PROCESS-NAME,com.bmystu.peng.bilibili #夜幕之下
   - PROCESS-NAME,com.boxgames.ysr.bilibili #冲啊原始人
   - PROCESS-NAME,com.bxplus.bilibili #浩天神域
@@ -171,7 +173,6 @@ payload:
   - PROCESS-NAME,com.ftaro.caocao.bilibili #乱世曹操传
   - PROCESS-NAME,com.ftaro.kdjj.bilibili #口袋机甲
   - PROCESS-NAME,com.ftaro.metalsoldier.bilibili #合金机兵
-  - PROCESS-NAME,com.ftaro.zhlr.bilibili #纵横旅人
   - PROCESS-NAME,com.funnygames.darknote.bilibili #黑暗笔录（试玩版）
   - PROCESS-NAME,com.funnygames.wjmj.bilibili #无间梦境
   - PROCESS-NAME,com.funnygames.yhyh.bilibili #萤火夜话
@@ -241,7 +242,6 @@ payload:
   - PROCESS-NAME,com.habby.danke.bilibili #弹壳特攻队
   - PROCESS-NAME,com.hanjiasongshu.dr22.bilibili #对决！剑之川
   - PROCESS-NAME,com.hanjiasongshu.jianghux2.bilibili #汉家江湖
-  - PROCESS-NAME,com.happyelements.happyfish.bilibili #开心水族箱
   - PROCESS-NAME,com.happyelements.silverpalace.bilibili #白银之城
   - PROCESS-NAME,com.happyelements.vproject.he #他予回声（招募测试）
   - PROCESS-NAME,com.hardtime.yzmj.bilibili #勇者秘境
@@ -445,7 +445,7 @@ payload:
   - PROCESS-NAME,com.megagame.crosscore.bilibili #交错战线
   - PROCESS-NAME,com.metek.ultraman.bilibili #奥特曼系列OL
   - PROCESS-NAME,com.mfzl.ylhy.bilibili #魔法之路
-  - PROCESS-NAME,com.mg.yszml.bilibili #云深掌门路
+  - PROCESS-NAME,com.mfzr.starkey.bilibili #心之钥
   - PROCESS-NAME,com.miaorui.d7hy.bilibili #第七幻域
   - PROCESS-NAME,com.migu.mgxlzl.bilibili #驯龙之旅
   - PROCESS-NAME,com.miHoYo.HSoDv2BiliBiliRelease #崩坏学园2
@@ -536,6 +536,7 @@ payload:
   - PROCESS-NAME,com.netease.wyclx #一梦江湖
   - PROCESS-NAME,com.netease.yhtj #萤火突击
   - PROCESS-NAME,com.netease.yhtj.bilibili #萤火突击（账号绑定工具）
+  - PROCESS-NAME,com.netease.ywzh #遗忘之海
   - PROCESS-NAME,com.netease.yyq #妖妖棋（测试服）
   - PROCESS-NAME,com.netease.yysbwp #阴阳师：百闻牌
   - PROCESS-NAME,com.netease.yyslscn #燕云十六声
@@ -718,7 +719,6 @@ payload:
   - PROCESS-NAME,com.tencent.fiftyone.yc #桃源深处有人家
   - PROCESS-NAME,com.tencent.fs.xxsd #修仙时代（测试服）
   - PROCESS-NAME,com.tencent.game.rhythmmaster #节奏大师
-  - PROCESS-NAME,com.tencent.gate #白荆回廊
   - PROCESS-NAME,com.tencent.gjyz #星际理想国（招募测试）
   - PROCESS-NAME,com.tencent.hhw #航海王：壮志雄心
   - PROCESS-NAME,com.tencent.huajing #画境长恨歌
@@ -851,7 +851,6 @@ payload:
   - PROCESS-NAME,com.xm4399.ghyj.bilibili #古荒遗迹
   - PROCESS-NAME,com.xm4399.hdczjh2.bilibili #皇帝成长计划2
   - PROCESS-NAME,com.xm4399.hj.bilibili #豪杰成长计划
-  - PROCESS-NAME,com.xm4399.nzxy.bilibili #某某朝的女子乐坊
   - PROCESS-NAME,com.xm4399.xpdl.bilibili #西普大陆
   - PROCESS-NAME,com.xm4399.zmdld.bilibili #造梦大乱斗
   - PROCESS-NAME,com.xm4399.zmws.bilibili #造梦无双
