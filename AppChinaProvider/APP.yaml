@@ -332,7 +332,6 @@ payload:
   - PROCESS-NAME,com.fivehundredpx.viewer.main #500px中国版
   - PROCESS-NAME,com.flightmanager.view #航班管家
   - PROCESS-NAME,com.flyersoft.seekbooks #搜书大师
-  - PROCESS-NAME,com.font #写字先生
   - PROCESS-NAME,com.founder.qujing #掌上曲靖
   - PROCESS-NAME,com.founder.shihuabao #新石化
   - PROCESS-NAME,com.founder.zhanjiang #湛江云媒
@@ -416,6 +415,7 @@ payload:
   - PROCESS-NAME,com.huaban.android #花瓣
   - PROCESS-NAME,com.huajiao #花椒直播
   - PROCESS-NAME,com.hualongxiang #化龙巷
+  - PROCESS-NAME,com.huankaifa.tpjwz #图片加文字
   - PROCESS-NAME,com.huanqiu.news #环球时报
   - PROCESS-NAME,com.huawei.hwid #HMS Core
   - PROCESS-NAME,com.huicao.stbg #主题秀秀

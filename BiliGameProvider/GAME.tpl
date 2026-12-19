@@ -51,7 +51,6 @@ PROCESS-NAME,com.bilibili.fatego,{{ rule }} # 命运-冠位指定
 PROCESS-NAME,com.bilibili.heaven,{{ rule }} # 炽焰天穹
 PROCESS-NAME,com.bilibili.lumi.cn,{{ rule }} # 闪耀吧！噜咪（测试服）
 PROCESS-NAME,com.bilibili.mfgy,{{ rule }} # 魔法工艺
-PROCESS-NAME,com.bilibili.ncard,{{ rule }} # 三国：百将牌
 PROCESS-NAME,com.bilibili.nslg,{{ rule }} # 三国：谋定天下
 PROCESS-NAME,com.bilibili.phoenix,{{ rule }} # 三国火凤燎原
 PROCESS-NAME,com.bilibili.priconne,{{ rule }} # 公主连结
@@ -971,6 +970,7 @@ PROCESS-NAME,com.zhanyi.lxwz.bilibili,{{ rule }} # 篮下王者
 PROCESS-NAME,com.zhaolu.games.ftg.bilibili,{{ rule }} # 薇薇安和骑士
 PROCESS-NAME,com.zhuohua.qzzm.bilibili,{{ rule }} # 全职掌门
 PROCESS-NAME,com.zhuziplay.lvmeng.op.bilibili,{{ rule }} # 绿梦：时空之声
+PROCESS-NAME,com.zhw.bqdzz.bilibili,{{ rule }} # 兵器大作战
 PROCESS-NAME,com.zihua.cxzj.bilibili,{{ rule }} # 晨曦战纪
 PROCESS-NAME,com.zlongame.cn.epicseven.bilibili,{{ rule }} # 第七史诗
 PROCESS-NAME,com.zlongame.cn.phoenix.bilibili,{{ rule }} # 龙魂旅人
