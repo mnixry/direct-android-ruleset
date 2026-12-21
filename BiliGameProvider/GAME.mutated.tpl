@@ -91,7 +91,7 @@ PROCESS-NAME,com.chyo.dyshz.bilibili,{{ rule }} # 大洋守护者
 PROCESS-NAME,com.cipaishe.wuhua.bilibili,{{ rule }} # 物华弥新
 PROCESS-NAME,com.clgame.atmyxjz.bilibili,{{ rule }} # 奥特曼英雄决战（测试服）
 PROCESS-NAME,com.clgame.qmyxatm.bilibili,{{ rule }} # 全民奥特曼之银河英雄
-PROCESS-NAME,com.cm.hksjn.bilibili,{{ rule }} # 花开时见你（测试服）
+PROCESS-NAME,com.cm.hksjn.bilibili,{{ rule }} # 花开时见你
 PROCESS-NAME,com.cm.xttc.bilibili,{{ rule }} # 星途天城
 PROCESS-NAME,com.cmge.ccz.bilibili,{{ rule }} # 新三国志曹操传
 PROCESS-NAME,com.cmge.crisisfire.bilibili,{{ rule }} # 全民枪战2
@@ -964,7 +964,7 @@ PROCESS-NAME,com.zengame.cyddz.bilibili,{{ rule }} # 禅游斗地主
 PROCESS-NAME,com.ZeroCreation.Starveling.bilibili,{{ rule }} # 饿殍：明末千里行（测试服）
 PROCESS-NAME,com.zerocreation.thehungrylamb.bilibili,{{ rule }} # 饿殍：明末千里行（付费下载）
 PROCESS-NAME,com.ZeroCreations.Geese.bilibili,{{ rule }} # 哀鸿：城破十日记
-PROCESS-NAME,com.zggames.mrtgd2.bilibili,{{ rule }} # 明日特攻队2（测试服）
+PROCESS-NAME,com.zggames.mrtgd2.bilibili,{{ rule }} # 明日特攻队2
 PROCESS-NAME,com.zhanhuo.mw.bilibili,{{ rule }} # 现代战舰
 PROCESS-NAME,com.zhanyi.lxwz.bilibili,{{ rule }} # 篮下王者
 PROCESS-NAME,com.zhaolu.games.ftg.bilibili,{{ rule }} # 薇薇安和骑士

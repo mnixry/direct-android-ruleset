@@ -91,7 +91,7 @@ payload:
   - PROCESS-NAME,com.cipaishe.wuhua.bilibili #物华弥新
   - PROCESS-NAME,com.clgame.atmyxjz.bilibili #奥特曼英雄决战（测试服）
   - PROCESS-NAME,com.clgame.qmyxatm.bilibili #全民奥特曼之银河英雄
-  - PROCESS-NAME,com.cm.hksjn.bilibili #花开时见你（测试服）
+  - PROCESS-NAME,com.cm.hksjn.bilibili #花开时见你
   - PROCESS-NAME,com.cm.xttc.bilibili #星途天城
   - PROCESS-NAME,com.cmge.ccz.bilibili #新三国志曹操传
   - PROCESS-NAME,com.cmge.crisisfire.bilibili #全民枪战2
@@ -964,7 +964,7 @@ payload:
   - PROCESS-NAME,com.ZeroCreation.Starveling.bilibili #饿殍：明末千里行（测试服）
   - PROCESS-NAME,com.zerocreation.thehungrylamb.bilibili #饿殍：明末千里行（付费下载）
   - PROCESS-NAME,com.ZeroCreations.Geese.bilibili #哀鸿：城破十日记
-  - PROCESS-NAME,com.zggames.mrtgd2.bilibili #明日特攻队2（测试服）
+  - PROCESS-NAME,com.zggames.mrtgd2.bilibili #明日特攻队2
   - PROCESS-NAME,com.zhanhuo.mw.bilibili #现代战舰
   - PROCESS-NAME,com.zhanyi.lxwz.bilibili #篮下王者
   - PROCESS-NAME,com.zhaolu.games.ftg.bilibili #薇薇安和骑士
