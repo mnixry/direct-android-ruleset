@@ -445,6 +445,8 @@ payload:
   - PROCESS-NAME,com.metek.ultraman.bilibili #奥特曼系列OL
   - PROCESS-NAME,com.mfzl.ylhy.bilibili #魔法之路
   - PROCESS-NAME,com.mfzr.starkey.bilibili #心之钥
+  - PROCESS-NAME,com.mg.yszml.bilibili #云深掌门路
+  - PROCESS-NAME,com.mghy.skzj.bilibili #时空之镜
   - PROCESS-NAME,com.miaorui.d7hy.bilibili #第七幻域
   - PROCESS-NAME,com.migu.mgxlzl.bilibili #驯龙之旅
   - PROCESS-NAME,com.miHoYo.HSoDv2BiliBiliRelease #崩坏学园2
@@ -497,7 +499,6 @@ payload:
   - PROCESS-NAME,com.netease.lrs #狼人杀
   - PROCESS-NAME,com.netease.lsdmx #灵兽大冒险
   - PROCESS-NAME,com.netease.ma167 #歧路旅人：大陆的霸者
-  - PROCESS-NAME,com.netease.ma167.bilibili #歧路旅人：大陆的霸者（账号绑定工具）
   - PROCESS-NAME,com.netease.ma84.bilibili #游戏王：决斗链接
   - PROCESS-NAME,com.netease.mduel #漫威对决
   - PROCESS-NAME,com.netease.mecury #雾海之下（招募测试）
@@ -624,6 +625,7 @@ payload:
   - PROCESS-NAME,com.setagames.survivor.bilibili #幸存者危城
   - PROCESS-NAME,com.sevendoc.xgzl.g.bilibili #寻光之旅
   - PROCESS-NAME,com.sextante.micross.bilibili #风之痕迹
+  - PROCESS-NAME,com.sfhy.dwyz.bilibili #大王有旨（测试服）
   - PROCESS-NAME,com.sgls.hl01.bilibili #三国猎手
   - PROCESS-NAME,com.sh.zjmsplatform.bilibili #指尖魔兽
   - PROCESS-NAME,com.shandagames.DEVINE.bili #神无月
@@ -718,6 +720,7 @@ payload:
   - PROCESS-NAME,com.tencent.fiftyone.yc #桃源深处有人家
   - PROCESS-NAME,com.tencent.fs.xxsd #修仙时代（测试服）
   - PROCESS-NAME,com.tencent.game.rhythmmaster #节奏大师
+  - PROCESS-NAME,com.tencent.gate #白荆回廊
   - PROCESS-NAME,com.tencent.gjyz #星际理想国（招募测试）
   - PROCESS-NAME,com.tencent.hhw #航海王：壮志雄心
   - PROCESS-NAME,com.tencent.huajing #画境长恨歌
@@ -850,6 +853,7 @@ payload:
   - PROCESS-NAME,com.xm4399.ghyj.bilibili #古荒遗迹
   - PROCESS-NAME,com.xm4399.hdczjh2.bilibili #皇帝成长计划2
   - PROCESS-NAME,com.xm4399.hj.bilibili #豪杰成长计划
+  - PROCESS-NAME,com.xm4399.nzxy.bilibili #某某朝的女子乐坊
   - PROCESS-NAME,com.xm4399.xpdl.bilibili #西普大陆
   - PROCESS-NAME,com.xm4399.zmdld.bilibili #造梦大乱斗
   - PROCESS-NAME,com.xm4399.zmws.bilibili #造梦无双
@@ -870,7 +874,7 @@ payload:
   - PROCESS-NAME,com.xy.chc.bilibili #彩虹橙
   - PROCESS-NAME,com.xy.glqxl.bilibili #古龙群侠录
   - PROCESS-NAME,com.xy.roydhdmx.bilibili #仙境传说之约定好的冒险（测试服）
-  - PROCESS-NAME,com.xy.sh.xbdtx1844.bilibili #小兵打天下（测试服）
+  - PROCESS-NAME,com.xy.sh.xbdtx1844.bilibili #小兵打天下
   - PROCESS-NAME,com.xy.txgx.bilibili #三国：天下归心
   - PROCESS-NAME,com.xy.xjqxz.bilibili #仙剑奇侠传：新的开始
   - PROCESS-NAME,com.yby.nirvanal.bilibili #镇魂街王者归来
@@ -906,6 +910,7 @@ payload:
   - PROCESS-NAME,com.yofijoy.fcdj.bilibili #方寸对决
   - PROCESS-NAME,com.yofijoy.zhetian.bilibili #遮天：凡尘一叶
   - PROCESS-NAME,com.yoka.hlsgs.bilibili #欢乐三国杀
+  - PROCESS-NAME,com.yoka.igame.bilibili #西游奇妙冒险
   - PROCESS-NAME,com.yoka.sgsol.bilibili #三国杀OL互通版
   - PROCESS-NAME,com.yoka.sgstenth.bilibili #三国杀：一将成名
   - PROCESS-NAME,com.yoka.sgstmqj.bilibili #三国杀：天命棋局（招募测试）
