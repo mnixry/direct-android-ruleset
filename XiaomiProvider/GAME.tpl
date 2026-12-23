@@ -157,7 +157,7 @@ PROCESS-NAME,com.outfit7.mytalkingangela2.mi,{{ rule }} # 我的安吉拉2
 PROCESS-NAME,com.outfit7.mytalkingangelafree,{{ rule }} # 我的安吉拉
 PROCESS-NAME,com.outfit7.mytalkingtom2.mi,{{ rule }} # 我的汤姆猫2-装扮你的冰雪世界
 PROCESS-NAME,com.outfit7.mytalkingtomfree,{{ rule }} # 我的汤姆猫
-PROCESS-NAME,com.outfit7.mytalkingtomfriends.mi,{{ rule }} # 汤姆猫总动员-万圣酷感时装来袭
+PROCESS-NAME,com.outfit7.mytalkingtomfriends.mi,{{ rule }} # 汤姆猫总动员-冬日魔法派对
 PROCESS-NAME,com.outfit7.talkingtom,{{ rule }} # 会说话的汤姆猫
 PROCESS-NAME,com.outfit7.talkingtom2free,{{ rule }} # 会说话的汤姆猫2
 PROCESS-NAME,com.outfit7.talkingtomgoldrun.mi,{{ rule }} # 汤姆猫跑酷

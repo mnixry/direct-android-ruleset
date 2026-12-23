@@ -1,1500 +1,1502 @@
 payload:
-  - PROCESS-NAME,ai.balinyouqi.app #数字巴林
+  - PROCESS-NAME,ai.askquin #Quin-AI塔罗占卜情感运势
   - PROCESS-NAME,ai.firegrain.yaowise #爻知-AI六爻解卦&middot;运势推演
-  - PROCESS-NAME,ai.marsdata.MarsAgent #MarsDataAI
+  - PROCESS-NAME,ai.innvox.app #INNVOX
+  - PROCESS-NAME,ai.leqi.love #乐其爱相馆-电子证件照换底色
+  - PROCESS-NAME,ai.team.agent #AI Team Agent
   - PROCESS-NAME,air.tv.douyu.android #斗鱼-娱乐游戏直播平台
-  - PROCESS-NAME,android.lh.shipper #568运力
+  - PROCESS-NAME,an.donggao.yidongbangong #移动办公JT
   - PROCESS-NAME,android.stk.myaccompanyhelper.app #爱测
   - PROCESS-NAME,android.zhibo8 #直播吧-看球聊球、资讯数据
   - PROCESS-NAME,app.allergic.musicfactory #音乐制作工坊
-  - PROCESS-NAME,app.diguage #地瓜阁
-  - PROCESS-NAME,app.nuoshibang.com #健康诺时邦
-  - PROCESS-NAME,app.sanfengkangpin.com #三丰康品
-  - PROCESS-NAME,asia.banxin.companion #念栖岛-智能陪伴软件
+  - PROCESS-NAME,app.betterparenting.android #养乐派-欢乐亲子时光
+  - PROCESS-NAME,app.caiyuai.com #彩鱼
+  - PROCESS-NAME,app.huleme.cn #护了么-电竞陪玩大神护航平台
+  - PROCESS-NAME,app.SUICHENG #随程-会员制旅游平台
+  - PROCESS-NAME,app.vistale.cn #撞景
+  - PROCESS-NAME,asai.tech.zhongzhong #众众一起寻伴
+  - PROCESS-NAME,bracelet.kazeon.comcn #时汐水晶-水晶手串DIY
   - PROCESS-NAME,c39dotcn.creader #图创建筑规范-建筑规范图集查阅
-  - PROCESS-NAME,cam.dayuren.onepic #美人滤镜相机
   - PROCESS-NAME,cc.cetas.dashihecha #大师喝茶
-  - PROCESS-NAME,cc.dobot.DobotRover #INFFNI ROVER
-  - PROCESS-NAME,cc.jees.app #街石
-  - PROCESS-NAME,cc.qiluoantuo.android #起落
+  - PROCESS-NAME,cc.rideal.messageboard #领导留言板
   - PROCESS-NAME,cc.xiaoan.touzihejiu #骰子喝酒-掷硬币摇骰子聚会神器
-  - PROCESS-NAME,chat.dreamlike.app #如梦次元-AI角色对话与故事创作
-  - PROCESS-NAME,chinaclear.cn.chinaclear #中国结算
-  - PROCESS-NAME,client.android.yixiaotong #乐校通
-  - PROCESS-NAME,cn.abcyun.clinic.app #ABC医疗云
-  - PROCESS-NAME,cn.aiqy.demo_postman #安易递收寄版
-  - PROCESS-NAME,cn.ankic.app.avc #视频搬运助手-短视频工具合集
-  - PROCESS-NAME,cn.anmo68.js #指上人间技师端
+  - PROCESS-NAME,chat.sevie.english #怪小七英语
+  - PROCESS-NAME,cmb.pb #招商银行
+  - PROCESS-NAME,cmccwm.mobilemusic #咪咕音乐-免费听歌换彩铃
+  - PROCESS-NAME,cn.abao.abaobao #阿保宝
+  - PROCESS-NAME,cn.anmo68.dj #指上人间上门按摩-按摩到家服务
   - PROCESS-NAME,cn.banshenggua.aichang #爱唱
-  - PROCESS-NAME,cn.beikao.beikao_alarm #醒芽闹钟-自律从起床开始
-  - PROCESS-NAME,cn.bubeitcm.study #不背中医
-  - PROCESS-NAME,cn.caitc.cajinfu #长安信托
+  - PROCESS-NAME,cn.bluecrane.album #相册管家
+  - PROCESS-NAME,cn.bluecrane.calendar #万年历黄历
+  - PROCESS-NAME,cn.bluerhino.housemoving #蓝犀牛搬家-全程搬运收费透明
+  - PROCESS-NAME,cn.bokuigo.daily #Daily背单词
+  - PROCESS-NAME,cn.boxstar.boxnote #BoxNote
   - PROCESS-NAME,cn.ccwb.cloud.fugong.app #石月福贡
-  - PROCESS-NAME,cn.ccwb.cloud.lanping.app #掌上兰坪
-  - PROCESS-NAME,cn.ccwb.cloud.lushui.app #知.泸水
-  - PROCESS-NAME,cn.ccwb.cloud.nujiang.app #峡谷怒江
-  - PROCESS-NAME,cn.chengjisong.app #程急送商城
-  - PROCESS-NAME,cn.cntvnews #央视新闻
-  - PROCESS-NAME,cn.com.beijingauto.offroad #北京越野
-  - PROCESS-NAME,cn.com.csbank #长沙银行
-  - PROCESS-NAME,cn.com.ethank.mobilehotel #尚美旅行家
-  - PROCESS-NAME,cn.com.gjzq.yjb2 #国金证券-官方开户炒股理财平台
-  - PROCESS-NAME,cn.com.hrcrb.mobilebank.cor #润E企
+  - PROCESS-NAME,cn.cddmi.zefili #知扉里
+  - PROCESS-NAME,cn.com.education.k12 #12xue老师
+  - PROCESS-NAME,cn.com.gf.android_store #广发证券开户-炒股股票基金
+  - PROCESS-NAME,cn.com.gxlu #熊猫药药
+  - PROCESS-NAME,cn.com.jhccb.ebk.android #金华银行企业银行
+  - PROCESS-NAME,cn.com.langeasy.LangEasyLexis #不背单词-真实语境记单词
+  - PROCESS-NAME,cn.com.marykayebiz.rcapp #玫琳凯商城
   - PROCESS-NAME,cn.com.modernmedia.businessweek #iBloomberg i商周
-  - PROCESS-NAME,cn.com.ncnews.toutiao #洪观新闻
+  - PROCESS-NAME,cn.com.njcb.android.mobilebank #南京银行
   - PROCESS-NAME,cn.com.sletech.app.mftg #魔法特工
-  - PROCESS-NAME,cn.com.supermonkey.supermonkeyapp #超级猩猩
-  - PROCESS-NAME,cn.com.swod.paijian.android #东方舞节奏
   - PROCESS-NAME,cn.com.taodaji #优大集
-  - PROCESS-NAME,cn.com.voc.xhncloud.benshipin #犇视频
+  - PROCESS-NAME,cn.com.uascent.china.uhome #uHome+
+  - PROCESS-NAME,cn.com.whty.cqt #渝通行-重庆城市通卡官方APP
   - PROCESS-NAME,cn.com.youdaji #优大集掌柜
+  - PROCESS-NAME,cn.com.yusys.app.HuBeiBank #湖北银行
+  - PROCESS-NAME,cn.com.zhipai #知拍
   - PROCESS-NAME,cn.com.zjol #潮新闻
+  - PROCESS-NAME,cn.comein #进门
   - PROCESS-NAME,cn.coming.vhuman #云智慧
-  - PROCESS-NAME,cn.corta.employee #CORTA运动
+  - PROCESS-NAME,cn.corta.employee #CORTA运动健康
   - PROCESS-NAME,cn.csxs.xiaoshuo #辰思小说
-  - PROCESS-NAME,cn.dcrays.mobook #书灵墨宝
-  - PROCESS-NAME,cn.doowork #DooWork
+  - PROCESS-NAME,cn.dcpai.auction #龘藏-文玩文物古玩古董直播拍卖
+  - PROCESS-NAME,cn.edu.ncet.read #智慧中小图
   - PROCESS-NAME,cn.egame.terminal.cloud5g #天翼云游戏-玩点更好玩的
   - PROCESS-NAME,cn.eslash.reader.app #E点不难-智能阅读，一点不难
-  - PROCESS-NAME,cn.findxa.app #雄安ONE-发现雄安的一切
   - PROCESS-NAME,cn.fitdays.fitdays #Fitdays
-  - PROCESS-NAME,cn.fivebit.anime #漫改相机-照片转漫画
-  - PROCESS-NAME,cn.fivekmhuoban.app #伙伴周边
-  - PROCESS-NAME,cn.furmate.app #毛搭子-宠物社交遛狗有搭子
+  - PROCESS-NAME,cn.folioinsight.app #松鼠分析账本-账本之上，是分析
+  - PROCESS-NAME,cn.frontis.leadeepAI #Leadeep AI
+  - PROCESS-NAME,cn.furries.app #兽聚汇
   - PROCESS-NAME,cn.fvmwq.qkk #球快看-体育赛事直播
-  - PROCESS-NAME,cn.g23c.longimg #长图拼接相册排版-长图拼接
-  - PROCESS-NAME,cn.gov.customs.zshg #掌上海关
-  - PROCESS-NAME,cn.gyxx.app #Hi星仔-你的智能AI出行搭子
+  - PROCESS-NAME,cn.fzhuayantcoltd.huayaapp #画涯
+  - PROCESS-NAME,cn.guanjing.landscapehome #景观之家
+  - PROCESS-NAME,cn.hangci.dictionary #夯词翻译词典
   - PROCESS-NAME,cn.icomon.fitdayspro #Fitdays+
-  - PROCESS-NAME,cn.industrysourcing.app.service #荣格工业资源
-  - PROCESS-NAME,cn.jagat.main #Jagat果汁儿
-  - PROCESS-NAME,cn.jh.merchant #景衡掌柜
-  - PROCESS-NAME,cn.jinchunshan.duida.app #对答如牛
-  - PROCESS-NAME,cn.jrsy.audio #mp3音频提取器-人声分离
-  - PROCESS-NAME,cn.jushouyin.merchant #聚收银
+  - PROCESS-NAME,cn.jihuans.huanzjnoa #换机手机克隆搬家
+  - PROCESS-NAME,cn.jimeng.android #机盟-免押金手机电动车电脑数码
   - PROCESS-NAME,cn.koumenshi.user #叩门师上门按摩-24小时到家SPA
-  - PROCESS-NAME,cn.liubijian.yijuzhang.trial #一句账-超便捷记账
-  - PROCESS-NAME,cn.maibakehaowu.app #迈巴克好物
+  - PROCESS-NAME,cn.kuwo.player #酷我音乐
+  - PROCESS-NAME,cn.kuwo.tingshu.lite #全民短剧-免费看剧，天天赚红包
+  - PROCESS-NAME,cn.lifemg.union #晨光联盟
+  - PROCESS-NAME,cn.longmaster.pengpeng #语玩-找对象处cp，恋爱交友
+  - PROCESS-NAME,cn.lslake.tbyd #徒步云端
+  - PROCESS-NAME,cn.lubei.duanxinbeifenyysuxl #短信记录备份通
+  - PROCESS-NAME,cn.maimate.sqc #三千词
   - PROCESS-NAME,cn.maxentropy.xy #mirror小影-小影
-  - PROCESS-NAME,cn.mecoland.app #米球岛-懂你OC世界观
   - PROCESS-NAME,cn.missevan #猫耳FM
-  - PROCESS-NAME,cn.mj12.medicalnurse #威通物联网
-  - PROCESS-NAME,cn.movingshop.wordking.word_front #WordKing
-  - PROCESS-NAME,cn.mxall.app #猫选
-  - PROCESS-NAME,cn.ppp1.mobile #闪速云电脑
-  - PROCESS-NAME,cn.putpack.app #PutPack发货录像-电商发快递监控
+  - PROCESS-NAME,cn.mx5.betly_app #Betly 倍拓
+  - PROCESS-NAME,cn.nengtanguanjia #能碳管家
+  - PROCESS-NAME,cn.net.tiku.shikaobang.syn #事考帮
+  - PROCESS-NAME,cn.nieniedaojia.app #捏捏到家
+  - PROCESS-NAME,cn.nieniedaojia.tech #捏捏到家技师端
+  - PROCESS-NAME,cn.ollove.app #偶恋
+  - PROCESS-NAME,cn.org.hope.tcm #厚朴
+  - PROCESS-NAME,cn.paperang.mm #作业帮喵喵机
+  - PROCESS-NAME,cn.peaktraverse.www #巅峰云游客端
+  - PROCESS-NAME,cn.qnanbpie.jgosrz #智能专业计算器
   - PROCESS-NAME,cn.renao.activityshare #热闹
+  - PROCESS-NAME,cn.rili.rilibao #天天黄历吉日
+  - PROCESS-NAME,cn.rockiot.house #去住管家
   - PROCESS-NAME,cn.runningquotient.rq #RQrun-运动数据分析
+  - PROCESS-NAME,cn.sekey.silk #智慧云联-开启美好的居家生活
   - PROCESS-NAME,cn.shareyourhealth.eggeyes #蛋壳之眼-看见学员每一次进步
   - PROCESS-NAME,cn.shareyourhealth.egghealth #蛋壳健康
-  - PROCESS-NAME,cn.soulmatrix.boyfriend #第八日心跳-AI虚拟语音聊天陪伴
+  - PROCESS-NAME,cn.shiliuhaokan.netslsj #Kewaz
+  - PROCESS-NAME,cn.suoeryoude.feetshop #纤纤足饰-专属足部美物商城
+  - PROCESS-NAME,cn.suresay.shadowing #溯言英语跟读-影子跟读学口语
   - PROCESS-NAME,cn.szse.mow.prd #深交所
-  - PROCESS-NAME,cn.tauray.jileme #记了么-人情往来电子礼薄
+  - PROCESS-NAME,cn.szyundong.carassist #小云助手
   - PROCESS-NAME,cn.trailstar.app #路游-安全专业的户外组队平台
-  - PROCESS-NAME,cn.weihushan.whs_app #葳虎山
-  - PROCESS-NAME,cn.wejuan.reader #快看小说阅读
-  - PROCESS-NAME,cn.wildtrak.app #野径-摩旅骑行导航
-  - PROCESS-NAME,cn.xinghe.chart7w #牢记待办事项
-  - PROCESS-NAME,cn.xsdsoft5.diaziq #电子琴键练习-简谱跟弹
-  - PROCESS-NAME,cn.yayrun.android #跑鸭&middot;RunYay
-  - PROCESS-NAME,cn.yilingboshi.hnylylcyfzyxgs #一龄博士
-  - PROCESS-NAME,cn.yqxrmt.xiangguan #乡关垣曲
-  - PROCESS-NAME,cn.yrqb.zcruida #易融钱包
-  - PROCESS-NAME,cn.yyzqsh.android #早纤生活
+  - PROCESS-NAME,cn.usedcar #一嗨二手车-二手车海量自有车源
+  - PROCESS-NAME,cn.v6.xiuchang #六间房直播-看美女视频直播互动
+  - PROCESS-NAME,cn.w3cschool.android.python #Python编程狮-零基础教程编译器
+  - PROCESS-NAME,cn.wangings.mch #晚录商家端
+  - PROCESS-NAME,cn.wenyu.bodian #波点音乐
+  - PROCESS-NAME,cn.wywk.app #网鱼
+  - PROCESS-NAME,cn.xiaochuankeji.tieba #最右
+  - PROCESS-NAME,cn.xqsk.hn.jiaxin #姓趣家信
+  - PROCESS-NAME,cn.ylkj.gugufastdiet #减脂食谱
+  - PROCESS-NAME,cn.youth.news #中青看点
+  - PROCESS-NAME,cn.yuzhiapp.yuzhi #羽志-观鸟记录
+  - PROCESS-NAME,cn.zgm.ytapp #沿滩融媒
   - PROCESS-NAME,cn.zhangqulianmeng.zyj #掌亦界-掌亦界
-  - PROCESS-NAME,cn.zhixuit.hotel.admin #魔方管家
-  - PROCESS-NAME,com.a789.a7match #A7match-高净值人群恋爱平台
-  - PROCESS-NAME,com.aaap.engking #英语王
+  - PROCESS-NAME,cn.zhaogezhuli.hookai #钩子AI-10秒做引流视频
+  - PROCESS-NAME,cn.zhiliaohr.muzhizhipin #拇指直聘
+  - PROCESS-NAME,co.runner.app #悦跑圈
+  - PROCESS-NAME,com.a91jf.app.jf #91家纺网
+  - PROCESS-NAME,com.aaayoo.title #每日一题
   - PROCESS-NAME,com.abouttime.shike #拾刻-贴心的吃药提醒与家庭关怀
-  - PROCESS-NAME,com.ada.tethys.student #猿编程-少儿编程素养学习平台
+  - PROCESS-NAME,com.abtrqsz.ronqejst #用车出行车主服务
+  - PROCESS-NAME,com.accordion.analogcam.cn #OldRoll复古胶片相机-拍立得胶卷
+  - PROCESS-NAME,com.accuratetq.shida #准确天气-恶劣天气预警
+  - PROCESS-NAME,com.achievo.vipshop #唯品会
+  - PROCESS-NAME,com.adnonstop.mancamera2017 #型影-XINGING
+  - PROCESS-NAME,com.aheading.news.wuxirb #无锡观察
   - PROCESS-NAME,com.aheading.news.yangjiangrb #阳江Plus
+  - PROCESS-NAME,com.ahrcu.mobilebank #安徽农金
   - PROCESS-NAME,com.ahtv.info #安徽视讯
-  - PROCESS-NAME,com.aiballprophet.longying #Ai球先知-足球比分
-  - PROCESS-NAME,com.aist.android #爱思特本颜
-  - PROCESS-NAME,com.aitestgoshangyin.artplatform #上音考级
-  - PROCESS-NAME,com.aitibao.event #健康活力大赛
-  - PROCESS-NAME,com.aiyu.kaipanla #开盘啦-专注主力资金的炒股软件
-  - PROCESS-NAME,com.ajkisv.eerjpwsv #水印相机拍照定位
-  - PROCESS-NAME,com.akax.haofangfa #好芳法课堂
-  - PROCESS-NAME,com.akax.haofangfa.talkshow #知识脱口秀
-  - PROCESS-NAME,com.alibaba.intl.android.apps.poseidon #Alibaba.com
-  - PROCESS-NAME,com.alien.Udianzaizhe #U店在这
-  - PROCESS-NAME,com.alink.app #Deskora-远程办公
-  - PROCESS-NAME,com.android.haitong #国泰海通通财-股票证券开户
+  - PROCESS-NAME,com.aigevip.cn #爱格优选
+  - PROCESS-NAME,com.aihuan.tphonelive #心邻
+  - PROCESS-NAME,com.aistarfish.doctor #海心医生
+  - PROCESS-NAME,com.aiweather2345 #AI天气
+  - PROCESS-NAME,com.aiyu.privacy #隐私空间-照片保险箱
+  - PROCESS-NAME,com.aizl.user_phone_app #AI慧运营
+  - PROCESS-NAME,com.akang.healthapp #阿康福来
+  - PROCESS-NAME,com.alited.fitness #Auluva
+  - PROCESS-NAME,com.android.audioedit.musiedit #音频剪辑提取大师
+  - PROCESS-NAME,com.android.hanvonhealthproject #汉王大健康
+  - PROCESS-NAME,com.android.swiftbee.flashlight #迅蜂手电筒-手电筒 闪光灯 灯牌
   - PROCESS-NAME,com.android.ultimate.reader #格物阅读
-  - PROCESS-NAME,com.android.wr.wrlm #万人服务联盟
-  - PROCESS-NAME,com.android.zghjb #中国环境
-  - PROCESS-NAME,com.android36kr.app #36氪
+  - PROCESS-NAME,com.anguo.easytouch #安果悬浮控制-单手操作轻松便捷
+  - PROCESS-NAME,com.anguomob.camera #优美相机
   - PROCESS-NAME,com.anguomob.chinese.chess #安果象棋
-  - PROCESS-NAME,com.anguomob.picture.stritching #长图拼接
+  - PROCESS-NAME,com.anguomob.constellation #安果星座
+  - PROCESS-NAME,com.anguomob.flashlight #安果手电筒-跟着音乐一起摇摆
   - PROCESS-NAME,com.anguomob.sudoku #安果数独
   - PROCESS-NAME,com.anguomob.video.crop.android #安果视频剪辑
-  - PROCESS-NAME,com.ankangruifa.driver #企运联司机
-  - PROCESS-NAME,com.ankangruifa.shipper #企运联货主
-  - PROCESS-NAME,com.anqu.cnet #免驱USB摄像头连接
-  - PROCESS-NAME,com.anxinjiyongqian.hbyrapp #安心急用钱
-  - PROCESS-NAME,com.apex.xmxt #厦门国际信托
+  - PROCESS-NAME,com.anjuke.android.app #安居客-二手房新房租房商铺
+  - PROCESS-NAME,com.anjulian.android #安居链
+  - PROCESS-NAME,com.anseer.yujian.android #ANSWER
+  - PROCESS-NAME,com.anxinj.app #安心借
+  - PROCESS-NAME,com.ap.astronomy #趣拍星-像天文学家一样观测星空！
   - PROCESS-NAME,com.apexel.gobirding #Go Birding-去观鸟，去感受自然
   - PROCESS-NAME,com.app.chaomaomh.novel #潮猫漫画
-  - PROCESS-NAME,com.app.easy.video #随手大片
-  - PROCESS-NAME,com.app.linlijiangnan #乐逛家具网
-  - PROCESS-NAME,com.app.petlove #宠TA一生
+  - PROCESS-NAME,com.app.lanshifu.master #蓝师傅师傅版
+  - PROCESS-NAME,com.app.lanshifu.service #蓝师傅服务商版
+  - PROCESS-NAME,com.app.pinealgland #松果倾诉-情感心理
+  - PROCESS-NAME,com.app.pinealgland.teachers #松果名师-1对1心理情感咨询
   - PROCESS-NAME,com.app.qingchenjc #轻尘剧场
-  - PROCESS-NAME,com.app.yiye #润道
-  - PROCESS-NAME,com.appbiu.app #Biu-3秒速配&middot;附近聊天交友
+  - PROCESS-NAME,com.app.UNI89AB624 #呼见
   - PROCESS-NAME,com.appbyme.app197173 #掌握江夏
+  - PROCESS-NAME,com.apple.android.music #Apple Music
+  - PROCESS-NAME,com.applet.wechat #喵楽屋卡牌-潮玩盲盒福袋抽卡机
   - PROCESS-NAME,com.arashivision.insta360akiko #Insta360
   - PROCESS-NAME,com.arcnova.official #弧星云电脑-4K240Hz150M串流码率
+  - PROCESS-NAME,com.aresoft.gla #国联安基金
+  - PROCESS-NAME,com.artron.toutiao #艺术头条-艺术行业必备
   - PROCESS-NAME,com.asksky.fitness #撸铁记-健身记录
-  - PROCESS-NAME,com.atai.xiaoxianggong #小象工
-  - PROCESS-NAME,com.audiomix #音编美声-音频剪辑伴奏人声分离
-  - PROCESS-NAME,com.awhh.everyenjoy #众乐家
+  - PROCESS-NAME,com.ast.sfpccx #顺风拼车出行
+  - PROCESS-NAME,com.autoark.qiduoduo_english_buddy #奇多多英语宝
   - PROCESS-NAME,com.aywy.mingqu #鸣趣
-  - PROCESS-NAME,com.babelstar.cmsv7baidu #CMSV7
-  - PROCESS-NAME,com.badambiz.live #Badam Live-维吾尔语直播
-  - PROCESS-NAME,com.badambiz.live.kz #Sahna-哈萨克语直播
-  - PROCESS-NAME,com.bafang.laikan.app #八方来看
-  - PROCESS-NAME,com.bagevent #百格活动
-  - PROCESS-NAME,com.baianju.yonghu #百安居
-  - PROCESS-NAME,com.baidu.newapp #文心-百度旗下全能AI助手
+  - PROCESS-NAME,com.baidu.fengchao.ui #百度营销
+  - PROCESS-NAME,com.baidu.haokan #好看视频
   - PROCESS-NAME,com.baidu.searchbox #百度-AI智能搜索
-  - PROCESS-NAME,com.baijia.live #云端课堂
-  - PROCESS-NAME,com.baitanriji.app #摆摊日记
-  - PROCESS-NAME,com.baiwang.aimjgc.android #AI漫剧工厂-短剧漫剧创作工具
-  - PROCESS-NAME,com.baladuoduo.tickmarkcamera #补丁相机-工作留痕水印相机
+  - PROCESS-NAME,com.baidu.searchbox.tomas #百度畅听版
+  - PROCESS-NAME,com.baidu.youavideo #一刻相册-无限空间存储
+  - PROCESS-NAME,com.baikan.main #智图-观天看地
+  - PROCESS-NAME,com.bailing.investment #选股魔方
   - PROCESS-NAME,com.banglinyike.app #帮邻一刻
-  - PROCESS-NAME,com.bannuan.app #半暖
+  - PROCESS-NAME,com.banjixiaoguanjia.app #班级小管家
+  - PROCESS-NAME,com.banjubao.bjb #伴居宝
+  - PROCESS-NAME,com.banyouhui.client #伴友汇
+  - PROCESS-NAME,com.banyouhui.creator #伴友汇达人
+  - PROCESS-NAME,com.bao.ruixiang #瑞祥商户宝
+  - PROCESS-NAME,com.baojiazhijia.qichebaojia #买车宝典
   - PROCESS-NAME,com.baowen.novel #豹纹小说
-  - PROCESS-NAME,com.barnote.suiyin #Bars
-  - PROCESS-NAME,com.bb.jiasuqi.gameboost #BB加速
-  - PROCESS-NAME,com.bc.bestchoicebuy #省哆保-源头直供 品质低价
-  - PROCESS-NAME,com.bd.superapp #惠保定-保定本地服务
-  - PROCESS-NAME,com.bear.qx #小熊齐齐
-  - PROCESS-NAME,com.beiju.youhuoandroid #又火
-  - PROCESS-NAME,com.benqu.paji #Paji 相机-告别假脸,只美一点点
+  - PROCESS-NAME,com.baoyin.credit #蒙商消费金融
+  - PROCESS-NAME,com.bdjy.bedakid #BedaKid
+  - PROCESS-NAME,com.bdjy.chinese #陶陶悦读
+  - PROCESS-NAME,com.beevle.xz.renxing.gdong #G动-凯格尔运动盆底肌训练
+  - PROCESS-NAME,com.beijingluoxi.zheguang #敛光
+  - PROCESS-NAME,com.beiyang.mmzk #满满租客-专业租房管理平台
+  - PROCESS-NAME,com.benshu.yxf #有小方
+  - PROCESS-NAME,com.besto.beautifultv #广西视听
+  - PROCESS-NAME,com.bestrie.aa #百事AA记账-多人记账AI自动记账
   - PROCESS-NAME,com.bet007.mobile.micro #微球-即时足球比分
-  - PROCESS-NAME,com.bibo.yuetuhh #Cho波点拼贴
-  - PROCESS-NAME,com.bide.tiantianshengyidian #天天省一点-天天省
+  - PROCESS-NAME,com.biggercamera.watermarkcamera #万能水印相机
+  - PROCESS-NAME,com.bigideal.avalon #阿瓦隆部落-阿瓦隆桌游同好社区
   - PROCESS-NAME,com.bilibili.comic #哔哩哔哩漫画
-  - PROCESS-NAME,com.billsong.gifmaster #GIF转换大师-GIF转JPG/PNG/MP4
-  - PROCESS-NAME,com.birch.indexu7 #每一历
-  - PROCESS-NAME,com.bj.dxultra #DX Ultra
+  - PROCESS-NAME,com.bjght #北京挂号通医院-北京预约挂号
+  - PROCESS-NAME,com.bjtxts.skyward #行者Adventure
   - PROCESS-NAME,com.bjyinshiguang.petstar #喵汪星球
   - PROCESS-NAME,com.bjyuandai.deepdance #DeepDance-街舞AI诊断跟练
-  - PROCESS-NAME,com.blabla.watchdog #守护宝孩子端-儿童手机管控
-  - PROCESS-NAME,com.bntc.ytk #笨鸟停车-预约经济机场高铁停车
-  - PROCESS-NAME,com.bnxx.shanganniao.android #上岸鸟-考公国央企教医等全资讯
-  - PROCESS-NAME,com.boc.igtb.ifapp #惠如愿
-  - PROCESS-NAME,com.bocichina.e #中银证券
   - PROCESS-NAME,com.bodak.app #Bodak-Kino
   - PROCESS-NAME,com.bodypark.coach #BodyPark教练端
+  - PROCESS-NAME,com.boe.eptc #艺云文创-百变场景，随心变换
   - PROCESS-NAME,com.bohrium.mobile #玻尔-AI学术搜索,期刊订阅
-  - PROCESS-NAME,com.boka.spurcoach #Spur Coach
-  - PROCESS-NAME,com.bolanw1.ljzpxfq #轻松老相片修复器
-  - PROCESS-NAME,com.bolanw1.qnktsq #全能抠图神器
   - PROCESS-NAME,com.bolanw1.rmfysq #人猫翻译神器
-  - PROCESS-NAME,com.boleneur.boleneur #博乐元
-  - PROCESS-NAME,com.bolitek.pptscmb #CanPPT
   - PROCESS-NAME,com.bosch.crib #博世智护-科技成就生活之美
-  - PROCESS-NAME,com.broad.broadinvestor #不绕得财报
-  - PROCESS-NAME,com.bs.bluetoothElePro.bluetooth_ele_pro #任行天下
+  - PROCESS-NAME,com.bp.androidapp #BodyPark型动私教
+  - PROCESS-NAME,com.bqpgm.eehvpgc #高图精准地图导航
+  - PROCESS-NAME,com.brizawind.xhx #小茴香-倾诉心事，遇见温暖倾听
+  - PROCESS-NAME,com.brk.pain #明医一贴灵
   - PROCESS-NAME,com.bs.iconsolepro #iConsolePro
-  - PROCESS-NAME,com.bsit.wftong #潍坊公交
-  - PROCESS-NAME,com.bteve.alzqa #二手闲置好物转卖
-  - PROCESS-NAME,com.btsj.hpx #百通医学
+  - PROCESS-NAME,com.butterfly.unicorn #星绘
   - PROCESS-NAME,com.bwgxappbw.cn #抛货网
-  - PROCESS-NAME,com.bxjjren.shoubaodan #西客栗子
-  - PROCESS-NAME,com.bxmb.xqd #闲趣岛
-  - PROCESS-NAME,com.byd.aeri.caranywhere #比亚迪
+  - PROCESS-NAME,com.byd.otp #领汇汽车
+  - PROCESS-NAME,com.byering.wucaishi #倾耳
   - PROCESS-NAME,com.c2vl.peace #小独
-  - PROCESS-NAME,com.c3app.gzzx #广中综合业务系统
-  - PROCESS-NAME,com.caafc.caafc_app #长安汽车金融
-  - PROCESS-NAME,com.caimi.gdd #好人好股
+  - PROCESS-NAME,com.caiwu369.main #财务专家-企业记账
   - PROCESS-NAME,com.calai.calmate #小卡健康-拍照卡路里计算&amp;记录
-  - PROCESS-NAME,com.canghuipai.app #仓汇拍
-  - PROCESS-NAME,com.car.portal #货满车货主
-  - PROCESS-NAME,com.car.portalDriver #货满车
-  - PROCESS-NAME,com.ccb.fintech.app.productions.xianga #秦务员
+  - PROCESS-NAME,com.call.vchatbeauty #美颜通
+  - PROCESS-NAME,com.canglang.factory #喊记来料加工-来料加工库存账本
+  - PROCESS-NAME,com.canglang.weixiaofamily #家庭记账-收支预算超支多人同步
+  - PROCESS-NAME,com.car318.pdf #配达丰-让汽配生意更轻松
   - PROCESS-NAME,com.cccapp.xzbd #多陪
-  - PROCESS-NAME,com.ccjkj.syxjpdwsj #水印相机拍定位时间
-  - PROCESS-NAME,com.cctic.echannel #中诚信托
+  - PROCESS-NAME,com.cccin1.gccc #三创合一共创中心
+  - PROCESS-NAME,com.ccic.bros #中国大地保险
   - PROCESS-NAME,com.cczhwapp #催催账号网-游戏账号交易担保
-  - PROCESS-NAME,com.cdxt.doctorSite #易医生
-  - PROCESS-NAME,com.ceeyee.app #橙医健康-您身边的就医好帮手
-  - PROCESS-NAME,com.cguclb.nezxuuiugh #黄昏舞蹈宝
-  - PROCESS-NAME,com.cgws.wealth #长城炼金术-股票炒股开户
-  - PROCESS-NAME,com.chaimitc.chaimi #柴米同城
-  - PROCESS-NAME,com.change.doujia #兜夹
+  - PROCESS-NAME,com.cdiandianpeiwan.xinsuixiaogou #心碎小狗-独特亲密羁绊小圈社交
+  - PROCESS-NAME,com.cdj.home #510澄的家
+  - PROCESS-NAME,com.cdzq.gst.android #财达证券股市通
+  - PROCESS-NAME,com.cf69.gczt #决策家
+  - PROCESS-NAME,com.changlai.changdu.app #常来畅读
+  - PROCESS-NAME,com.changyou.ecosteam #ECOSteam-0元租蝴蝶刀秒提不等待
+  - PROCESS-NAME,com.chanyou.ai.comicvideo #AI漫剧
+  - PROCESS-NAME,com.chaolu.app #超鹿运动
   - PROCESS-NAME,com.chaolu.coach #超鹿管家
-  - PROCESS-NAME,com.chaozh.iReader.dj.freeChaseBook #阅瓣免费小说
-  - PROCESS-NAME,com.chat43.app #43Chat-Agent 时代的 IM
-  - PROCESS-NAME,com.Chbl.mll #超核部落-小说阅读
+  - PROCESS-NAME,com.chebada #巴士管家-订汽车火车机票拼包车
   - PROCESS-NAME,com.cheersedu.app #湛庐阅读
-  - PROCESS-NAME,com.chengguo.jhb #巨好播
-  - PROCESS-NAME,com.chenwi.jkstudy #驾考简学-学驾考特简单
+  - PROCESS-NAME,com.chengxinyu #橙心寓
+  - PROCESS-NAME,com.chexun.historyapp #知史
+  - PROCESS-NAME,com.chif.weather #准点天气-15日天气预报
   - PROCESS-NAME,com.chinaath.szxd #数字心动-马拉松报名成绩跑步
-  - PROCESS-NAME,com.chinalifepi.gsc #中国人寿财险
-  - PROCESS-NAME,com.chinasofti.shanghaihuateng.jnmetroapp #济南地铁
-  - PROCESS-NAME,com.chongwen.app #宠问-AI养宠与宠物社区
-  - PROCESS-NAME,com.chongya.korean #冲鸭韩语
-  - PROCESS-NAME,com.citiccard.mobilebank #动卡空间-中信银行信用卡
-  - PROCESS-NAME,com.CitizenCard.lyg #智慧港城
-  - PROCESS-NAME,com.ciweiabc.popcorn #刺猬英语-KET自鸡神器
-  - PROCESS-NAME,com.cj.yun.hg #云上黄冈
-  - PROCESS-NAME,com.cldjj.fgh #长鹿电竞-专业电竞陪玩平台
-  - PROCESS-NAME,com.clicker.wddj #仼动点击器
+  - PROCESS-NAME,com.chinalife.ebz #中国人寿寿险
+  - PROCESS-NAME,com.chinapost.life #中邮保险
+  - PROCESS-NAME,com.chongao.hap #宠奥
+  - PROCESS-NAME,com.chou.code #手机编程
+  - PROCESS-NAME,com.chouic.couplegame #情侣互动游戏宝库
+  - PROCESS-NAME,com.chudankuaijian.daihuobao #出单快剪-让带货变得更简单
+  - PROCESS-NAME,com.cib.cibmb #兴业银行
+  - PROCESS-NAME,com.cictec.busintelligentonline #易公交
+  - PROCESS-NAME,com.cictec.xian.intelligence.travel #西安公交出行
+  - PROCESS-NAME,com.cignacmb.hmsapp #招商信诺
+  - PROCESS-NAME,com.citicsf.finance #中信期货-专业期货交易平台
+  - PROCESS-NAME,com.citymate.app #CityMate
+  - PROCESS-NAME,com.ciwen.lrkeepfit #懒人轻断食-不花钱快乐瘦身减肥
   - PROCESS-NAME,com.cliff #藏书馆
-  - PROCESS-NAME,com.cmbc.cc.mbank #全民生活
-  - PROCESS-NAME,com.cmbchina.zhaodai #招贷
-  - PROCESS-NAME,com.cmrh.onlineprd #招商仁和人寿
-  - PROCESS-NAME,com.cmstop.icecityplus #冰城+
-  - PROCESS-NAME,com.cn.sixuekeji.xinyongfu #信用付
-  - PROCESS-NAME,com.cnfolk.app #欢歌乡伴
-  - PROCESS-NAME,com.cnjx.wordwarrior #单词勇士-背单词/磨耳朵/同步练
+  - PROCESS-NAME,com.clinkf.lianwen #链文
+  - PROCESS-NAME,com.cloudsealgroup.yuntu #云途
+  - PROCESS-NAME,com.cmbchina.ccd.pluto.cmbActivity #掌上生活
+  - PROCESS-NAME,com.cmcc.cmvideo #咪咕视频-上咪咕看CBA
+  - PROCESS-NAME,com.cmi.yl #C咪-畅聊心动，快乐在线
+  - PROCESS-NAME,com.cmri.universalapp #移动爱家-原和家亲APP
+  - PROCESS-NAME,com.cmstop.tcrbs #铜川融媒
+  - PROCESS-NAME,com.cnhsqk.chemistry.student #妙懂化学
+  - PROCESS-NAME,com.cnhtqh.jrjpj #恒泰期货通
   - PROCESS-NAME,com.cnki.pot #知缶
-  - PROCESS-NAME,com.codep.and.girlsperiod #月迹
-  - PROCESS-NAME,com.coomix.app.car #汽车在线
-  - PROCESS-NAME,com.cotticoffee.cotticlient #库迪咖啡
-  - PROCESS-NAME,com.cqian.photo.watermark_camera #极速水印相机-免费修改时间地点
-  - PROCESS-NAME,com.csc.guitar_android #乐知己
-  - PROCESS-NAME,com.cscekj.msjy #马上急用-正规分期平台
-  - PROCESS-NAME,com.csii.zbdirect #众邦银行
+  - PROCESS-NAME,com.cnsdmi.esxywpptai #闲置转手二手平台
+  - PROCESS-NAME,com.company.listenStock #红板栗
+  - PROCESS-NAME,com.coretroda.electrican #电工仿真台
+  - PROCESS-NAME,com.crlandmixc.joylife #万象服务
+  - PROCESS-NAME,com.cs.linyancy #灵言传译
+  - PROCESS-NAME,com.cschidu.juvenilestories #少儿故事
+  - PROCESS-NAME,com.cschidu.tsdhds #脱身电话大师
+  - PROCESS-NAME,com.csd.musicai #苏诺之音
+  - PROCESS-NAME,com.csii.ahrcu.entmbank #安徽农金企业手机银行
+  - PROCESS-NAME,com.csii.wrcb #无锡农商银行
+  - PROCESS-NAME,com.csii.zgp #自贡银行
+  - PROCESS-NAME,com.csqcwl.shoubiao.miIiii #智能电话手表连-智能助手
+  - PROCESS-NAME,com.csquanyan.baobaorenzi #宝宝认字
   - PROCESS-NAME,com.csquanyan.clxdf #测脸型打分
-  - PROCESS-NAME,com.cssl_yxgs.quiitr #净心-多巴胺戒断与精力管理
-  - PROCESS-NAME,com.csxqkj.zhdj.app.activity #智护到家
+  - PROCESS-NAME,com.csquanyan.mtcjk #摩托车驾考全题库
+  - PROCESS-NAME,com.csquanyan.xnldb #虚拟来电宝
+  - PROCESS-NAME,com.csquanyan.zhaopianjiawenzi #照片加文字
+  - PROCESS-NAME,com.csxh.squirrel.listening #松鼠畅听-免费听书赚零花
+  - PROCESS-NAME,com.csxlk.danqingfusehuihua #丹青浮色绘画
+  - PROCESS-NAME,com.csxlk.xieluoguanghuicamera #叙落光辉照相机
+  - PROCESS-NAME,com.ctvit.shiershi #天山融媒
   - PROCESS-NAME,com.cubic.autohome #汽车之家-5亿人都在用的汽车App
-  - PROCESS-NAME,com.cwskconnect.app #错位时空-短剧
-  - PROCESS-NAME,com.cxkj.planet #星球印记-旅行足迹地图电子相册
+  - PROCESS-NAME,com.cwh.tcjsq #体测计算器
+  - PROCESS-NAME,com.cx.xinyan #心言心语
+  - PROCESS-NAME,com.cxfqrdb.yky #可宜贷-正规平台
+  - PROCESS-NAME,com.cxincx.xxjz #小星记账-超强自动记账
+  - PROCESS-NAME,com.cxyw.suyun.ui #快狗打车司机版
   - PROCESS-NAME,com.cyclotron.in #点点穿书-互动小说
-  - PROCESS-NAME,com.cyuntech.iqinzhou #钦惠生活
-  - PROCESS-NAME,com.czb.fleet #企服加油
   - PROCESS-NAME,com.czh.pedometer #天天走路-运动走路计步
-  - PROCESS-NAME,com.czt.client #传纸条
-  - PROCESS-NAME,com.d7p.usemore #东西里程
-  - PROCESS-NAME,com.dae.changeword #万能无痕改字
-  - PROCESS-NAME,com.dae.viwooaudioformat #Viwoo音频格式转换器
-  - PROCESS-NAME,com.dahua.leapmotor #零跑
+  - PROCESS-NAME,com.dachun.dazhihui #大春之道
   - PROCESS-NAME,com.dailycompanion.daily_companion_app #每日陪伴
-  - PROCESS-NAME,com.dajiazhongyi.dajia #大家中医-中医师随时随地看好病
-  - PROCESS-NAME,com.danghuan.xdyh #小当易换
-  - PROCESS-NAME,com.danlan.xiaolan #Blued X
-  - PROCESS-NAME,com.daohe.kdchufa #快点出发
-  - PROCESS-NAME,com.dataoke.shoppingguide.app1283427 #花生-购物返利
+  - PROCESS-NAME,com.dailyqd.guanhai #观海新闻
+  - PROCESS-NAME,com.dailyyoga.cn #每日瑜伽-高效燃脂
+  - PROCESS-NAME,com.daimengyinfu.app #知遇Live
+  - PROCESS-NAME,com.dancemark.android #i-Dance
+  - PROCESS-NAME,com.dandanfan.app #蛋蛋返
+  - PROCESS-NAME,com.dangdang.buy2 #当当
+  - PROCESS-NAME,com.daojiamc.dazuo #打坐日记-您的打坐记录助手
+  - PROCESS-NAME,com.daqimed.dq #大岐小满
+  - PROCESS-NAME,com.daskpd.akdian #爱卡点
+  - PROCESS-NAME,com.datayes.irr #萝卜投研-股票研报行情数据
   - PROCESS-NAME,com.datocan.escort #爱游电竞
-  - PROCESS-NAME,com.dawhe.jqwdh #大字超清楚
-  - PROCESS-NAME,com.ddb.mumu #对电波
-  - PROCESS-NAME,com.ddpzjs.pkg #点点拍照计数
-  - PROCESS-NAME,com.dear.deer.foundation.card_secret #卡秘会员卡记账-储值卡次卡记账
-  - PROCESS-NAME,com.dear.deer.recorder.baby #宝宝悠悠成长记
-  - PROCESS-NAME,com.deathestablishment.expensive #水印相机快速打卡
-  - PROCESS-NAME,com.dehui.lyfenandroidapp.backup #伊家人
-  - PROCESS-NAME,com.derucci.sleep #慕思AI
-  - PROCESS-NAME,com.dev.fireengine #沿锋火源识别智慧消防管理系统
-  - PROCESS-NAME,com.dewu.seller #得物商家版-电商移动工作台
+  - PROCESS-NAME,com.dcyedu.ielts #多次元雅思-雅思考试提分工具
+  - PROCESS-NAME,com.ddd.beisdd #免费备忘录-记事本
+  - PROCESS-NAME,com.deepeater.app #食悟AI-餐饮人必备AI
+  - PROCESS-NAME,com.deepgamer.store #深度玩家-买号卖号账号回收
+  - PROCESS-NAME,com.dengtadoctor #灯塔医生预约挂号-全国医院挂号
+  - PROCESS-NAME,com.dengtadoctor.tong #北京医院挂号通-北京挂号京医通
+  - PROCESS-NAME,com.derongzhihui.derongjia #德容家
+  - PROCESS-NAME,com.dfbyh.app #豹友会
+  - PROCESS-NAME,com.dhgate.inner.mountain.ai #Inner Mountain
+  - PROCESS-NAME,com.dianbo.walkcolor #WalkColor-给照片加点色彩
   - PROCESS-NAME,com.dianheng.dykj #点珩
+  - PROCESS-NAME,com.dianquggapk.dqstudio #点趣-您身边的娱乐消遣平台
+  - PROCESS-NAME,com.dianyin.Fingersonic #Fingersonic
   - PROCESS-NAME,com.dianzhong.reader #点众小说
-  - PROCESS-NAME,com.dida.heartrate #蚂蚁睡眠-睡眠监测
   - PROCESS-NAME,com.didapinche.booking #嘀嗒出行-顺风车打车拼车
-  - PROCESS-NAME,com.dili.guitar #DILI
-  - PROCESS-NAME,com.disney.shanghaidisneyland_goo #迪士尼度假区
-  - PROCESS-NAME,com.dituixiaoer.tuike #拓推客-支付宝官方合作服务商
-  - PROCESS-NAME,com.dixinkang.www #砥信康
   - PROCESS-NAME,com.dj.xny #北京汽车
-  - PROCESS-NAME,com.dk.chat.app #DKChat
-  - PROCESS-NAME,com.dmao.dmao_app #豆猫拼豆-辅助拼豆工具
-  - PROCESS-NAME,com.dmeyc.dmestoreyfm #好兔运动
-  - PROCESS-NAME,com.doctor.sun #昭阳医生患者版
-  - PROCESS-NAME,com.doctor.sun.doctor #昭阳医生医生版
+  - PROCESS-NAME,com.djhzkj.comepoint.and #遇点
+  - PROCESS-NAME,com.djkj.easyorder #易单来
   - PROCESS-NAME,com.dodoyoweet.accounts #早晚记账
   - PROCESS-NAME,com.dokiesports.app #DOKIRA
-  - PROCESS-NAME,com.dolerp.cdcld #纪念日倒计时
-  - PROCESS-NAME,com.dongjieapp.cutimage #薄荷抠图换背景-抠人像抠物品
+  - PROCESS-NAME,com.doneself.dskang #查体-极简智能问诊系统
+  - PROCESS-NAME,com.donnermusic.donnergo #DONNER GO
   - PROCESS-NAME,com.dooland.shoutulib #首都图书馆
-  - PROCESS-NAME,com.dou.xiao #抖省
-  - PROCESS-NAME,com.douquan.qianbi #斗泉-斗一下，泉知道
+  - PROCESS-NAME,com.dousong.business #抖送商家版
+  - PROCESS-NAME,com.dousong.consumer #抖送
   - PROCESS-NAME,com.dragon.read #番茄免费小说
-  - PROCESS-NAME,com.dragonpass.activity #龙腾出行
-  - PROCESS-NAME,com.drama.dramaapp #土豆短剧-海量短剧漫剧免费看
-  - PROCESS-NAME,com.driving.zebra #斑马驾考
-  - PROCESS-NAME,com.dslcy.wnykspkt #万能遥控空调速连
+  - PROCESS-NAME,com.drakeet.deepocat #OCAT-学习和采摘日语口语句子
+  - PROCESS-NAME,com.drakeet.purewriter #纯纯写作-安心的小说与日记写作
+  - PROCESS-NAME,com.dsrz.youthschool #青春科贸
+  - PROCESS-NAME,com.dstcar.client #地上铁-租车买车维修保养充电
+  - PROCESS-NAME,com.dszf.kryg #袋鼠经纪人-袋鼠找房经纪人端
   - PROCESS-NAME,com.dt.maoyu #猫语小说
   - PROCESS-NAME,com.dt.yywt #元宇梧桐小说
   - PROCESS-NAME,com.duanjujingxuan.weiyun #短剧精选
-  - PROCESS-NAME,com.dunjiakj.mtcjkds #摩托车驾考大师
+  - PROCESS-NAME,com.dudu.www #嘟嘟开黑-语音交友恋爱陪伴
+  - PROCESS-NAME,com.duiniuxinliao.chat #昕聊
   - PROCESS-NAME,com.dunshen.yaoxiaokang #钥小康
-  - PROCESS-NAME,com.duoduo.opera #戏曲多多-戏曲免费看戏听戏
-  - PROCESS-NAME,com.duowan.mobile #YY
-  - PROCESS-NAME,com.duwo.reading #伴鱼绘本
-  - PROCESS-NAME,com.duxiaoman.zera #Z有钱-AI自动记账超好用
-  - PROCESS-NAME,com.dycbest.app #抵押车优选网
-  - PROCESS-NAME,com.dzdd.jtmh #自然资源集团
-  - PROCESS-NAME,com.dzhong.wsjc #雾杉剧场
-  - PROCESS-NAME,com.dzhtpxxx.appnan #弘图学堂
-  - PROCESS-NAME,com.dzjrnsl.sydkpzpian #水印相机位置拍照
-  - PROCESS-NAME,com.eafutures.shlingzhang #东亚财富-做期货选东亚
-  - PROCESS-NAME,com.easysay.french #法语U学院
-  - PROCESS-NAME,com.ebaolife.lbc #老白健康
+  - PROCESS-NAME,com.duoduo.mei #心众
+  - PROCESS-NAME,com.duoguan.towncashierdesk #小镇外卖商家端-小镇外卖
+  - PROCESS-NAME,com.duoke.app.ai #DuokeAI
+  - PROCESS-NAME,com.duxiaoman.wallet #度小满-资金周转就找度小满
+  - PROCESS-NAME,com.dxmas.android #暖欣健康
+  - PROCESS-NAME,com.dytemplate.kexiu #可秀
+  - PROCESS-NAME,com.dzid.meya #电子翻页时刻表
+  - PROCESS-NAME,com.dzqh.online11 #东方证券期货-期货软件
+  - PROCESS-NAME,com.eaget.storage #忆捷 AI 存储
+  - PROCESS-NAME,com.earth.bdspace #元地球Earth-世界街景卫星地图
+  - PROCESS-NAME,com.eastmoney.android.berlin #东方财富-股票炒股开户
+  - PROCESS-NAME,com.eastmoney.android.fund #天天基金
+  - PROCESS-NAME,com.eastmoney.app.qhsjkh #东方财富期货
+  - PROCESS-NAME,com.echoic.hollyect #音超师
+  - PROCESS-NAME,com.eclipse.bankruaaudaci #水瓶星序
+  - PROCESS-NAME,com.editor.watermark #美片
+  - PROCESS-NAME,com.EFEBQYFsjpwEzMCFHj.app #YSGPT
+  - PROCESS-NAME,com.efund.jqb #易方达e钱包-专业投资顾问
+  - PROCESS-NAME,com.eg.android.AlipayGphone #支付宝
+  - PROCESS-NAME,com.egg404.french.fyj #法语菌-法语背单词练口语查词典
+  - PROCESS-NAME,com.egg404.quiz #考俄刷题
+  - PROCESS-NAME,com.egg404.russia #鹅语菌-俄语背单词查词典学语法
   - PROCESS-NAME,com.eggflower.read #蛋花免费小说
   - PROCESS-NAME,com.eggplant.yoga #YogaNow
-  - PROCESS-NAME,com.ehailuo.studentcenter #云海螺
-  - PROCESS-NAME,com.ehecd.longzhuliliang #英雄卡
-  - PROCESS-NAME,com.elejometa.obtuneai.obtune_ai #豆角
-  - PROCESS-NAME,com.elevenapril.staghornpal #鹿十一-鹿小宝鹿角蕨记录软件
+  - PROCESS-NAME,com.egongti.app #e共体
+  - PROCESS-NAME,com.ehai #一嗨租车-全国直营
+  - PROCESS-NAME,com.eiot.be.ring #AIZO RING
+  - PROCESS-NAME,com.eju.xiaoxin #易居小新
+  - PROCESS-NAME,com.elavatine.app #Elavatine-专业健身营养管理
   - PROCESS-NAME,com.elinkthings.ailink.health #AICare-您的运动健康管家
-  - PROCESS-NAME,com.en998 #句解霸英语句子成分分析器
-  - PROCESS-NAME,com.endzjeouy.mapnavigationaiassistant #地图导航AI助手
-  - PROCESS-NAME,com.englishbz.app #英语班长
-  - PROCESS-NAME,com.enotary.cloud #公证云
-  - PROCESS-NAME,com.eren.mywords #生词本-打造专属生词本
-  - PROCESS-NAME,com.erling.gating #海银之家
+  - PROCESS-NAME,com.energymo.app #EnergyMo-智能健康戒指
+  - PROCESS-NAME,com.epatient.master.staff #医陪伴员工版
+  - PROCESS-NAME,com.eqiying.app #e企盈-B2B商事交易与供应链平台
+  - PROCESS-NAME,com.esvtek.jac.driver #江淮卡友
+  - PROCESS-NAME,com.ethanglobalai.android #易森GO
+  - PROCESS-NAME,com.ets100.teacher #E听说教师
+  - PROCESS-NAME,com.etyxt.whyoxuy #免费水印相机打卡修改
+  - PROCESS-NAME,com.eusoft.dehelper #德语助手
+  - PROCESS-NAME,com.eusoft.eshelper #西语助手
+  - PROCESS-NAME,com.eusoft.eudic #欧路词典-外语学习参考大全
+  - PROCESS-NAME,com.eusoft.frhelper #法语助手
+  - PROCESS-NAME,com.evfz.xtnf #祥童纳福
+  - PROCESS-NAME,com.example.administrator.polarisrehab #PolarisRehab
   - PROCESS-NAME,com.example.desktopmeow #桌面喵-互动桌面宠物
-  - PROCESS-NAME,com.example.dhd_app #东汇达
-  - PROCESS-NAME,com.example.hour.light #小时光语音
+  - PROCESS-NAME,com.example.infoxmed_android #Info X Med
   - PROCESS-NAME,com.example.lingapplication #象棋高手对弈-中国象棋经典版
   - PROCESS-NAME,com.example.mhua360 #漫画360-漫画免费看
-  - PROCESS-NAME,com.example.qinfu.famliy #家底儿-资产管理&middot;存钱&middot;家庭理财
   - PROCESS-NAME,com.example.shiju #绝句
-  - PROCESS-NAME,com.example.xiuxian #长生记-运动修仙&amp;热量化气
-  - PROCESS-NAME,com.exptac.dashcamai #行车记录仪AI
-  - PROCESS-NAME,com.fandi.englishgrammar #英语语法通-零基础语法学习
-  - PROCESS-NAME,com.fandi.xiaosimen #小四门助手
-  - PROCESS-NAME,com.fangame.sleepmonitoring #智能睡眠监测-睡眠鼾声监测
-  - PROCESS-NAME,com.fanggeek.shikamaru #小鹿选房
-  - PROCESS-NAME,com.fccs.app #房产超市
-  - PROCESS-NAME,com.fd.lovekeyboard #Lovekey-帮你回复消息的恋爱键盘
-  - PROCESS-NAME,com.feixuan.imagesearch #图片搜索-美女图片
-  - PROCESS-NAME,com.fenbi.android.servant #粉笔
-  - PROCESS-NAME,com.fengji.numberpeople #红人蜂
+  - PROCESS-NAME,com.example.xuhongxiang.andriodpiano #模拟钢琴
+  - PROCESS-NAME,com.examw.main.cswyk #超思维医考
+  - PROCESS-NAME,com.ezen.ehshig #egshig
+  - PROCESS-NAME,com.faloo.BookReader4Android #飞卢小说-电子书小说阅读
+  - PROCESS-NAME,com.fan.app #十六番旅行-懒人地图
+  - PROCESS-NAME,com.fangxd.baijingyu #白鲸鱼旧衣服回收
+  - PROCESS-NAME,com.fangzhibao.textile #纺支宝
+  - PROCESS-NAME,com.fankaai.app #Fanka.AI
+  - PROCESS-NAME,com.fanweilin.coordinatemap #经纬度定位-gps卫星地图
+  - PROCESS-NAME,com.fanyin.createmusic #音控-AI写歌
+  - PROCESS-NAME,com.faster.dsyd #袋鼠阅读极速版-零花钱不断
+  - PROCESS-NAME,com.fengji.fgee #丰稷
   - PROCESS-NAME,com.fengniao.njxy #蜂鸟畅听-边听书边赚钱
-  - PROCESS-NAME,com.feyoa.uninex #uninex
-  - PROCESS-NAME,com.fiftyonexinwei.learning #芯位科技-开创教育无限可能
   - PROCESS-NAME,com.fionakj.zuju #组焗-为热爱组局
+  - PROCESS-NAME,com.firDrive.MiKey #冷杉云库-课程加密与在线学习
   - PROCESS-NAME,com.fitpledge.app #铁柱教练-健身自律打卡
-  - PROCESS-NAME,com.fiture.fitness.cabin #猛犸舱健身
-  - PROCESS-NAME,com.fiveplay #5EPlay-数据助力观赛
   - PROCESS-NAME,com.flashsport.flashfootball #马上足球
   - PROCESS-NAME,com.florevo.zhiyunxiang #花作-治愈插花创作软件
+  - PROCESS-NAME,com.fluffycat.lulu #LuluCare-AI心理咨询
   - PROCESS-NAME,com.fly.pdf #PDF全能阅读器-多种文件格式阅读
+  - PROCESS-NAME,com.flyingbird.health #小鸡体态课-体态矫正教学打卡
+  - PROCESS-NAME,com.foshantuoyun.topnote #触点笔记
   - PROCESS-NAME,com.founder.huanghechenbao #运城新闻
-  - PROCESS-NAME,com.founder.zgysb #中国艺术报
-  - PROCESS-NAME,com.fqy.cscekj #分期用-小额分期平台
-  - PROCESS-NAME,com.freeway.calendar #行运万年历
-  - PROCESS-NAME,com.frog.practice #训练宝-健身达人必备，私教带训宝
+  - PROCESS-NAME,com.founder.qingyuan #新清远
+  - PROCESS-NAME,com.founder.xijiang #肇庆+
+  - PROCESS-NAME,com.founder.zdlz #观澜新闻
   - PROCESS-NAME,com.fulaikan.kandian.app #福来看看
-  - PROCESS-NAME,com.funqum.moto #一起去骑-骑行不竞速，量力而行
-  - PROCESS-NAME,com.future.niuniu.ultra #牛牛期货旗舰版-专业量化指标
+  - PROCESS-NAME,com.fungene.iot #梵吉尼 AURA
   - PROCESS-NAME,com.fxai.skiing #悦雪-你的滑雪搭子
-  - PROCESS-NAME,com.fxkj.huabei #滑呗
-  - PROCESS-NAME,com.gairyoung.BabyNotebook #谷哩喂养日记
-  - PROCESS-NAME,com.gallop.app #Gallop
+  - PROCESS-NAME,com.fzcx.supercoach.assistant #超级教练-学车考驾照无广告刷题
+  - PROCESS-NAME,com.game.en #侦玩英文
   - PROCESS-NAME,com.gamermarch.youjishe #游机社-主机游戏新闻玩家社区
-  - PROCESS-NAME,com.gaohuasec.android.wm #高华证券-财富管理
-  - PROCESS-NAME,com.gcjt.cognicity #知城-本地生活&middot;外卖团购即时配送
-  - PROCESS-NAME,com.geely.eshare #车享圈
-  - PROCESS-NAME,com.gelinkaiershop.app #格林凯尔
-  - PROCESS-NAME,com.gelonghui.glhapp #格隆汇
-  - PROCESS-NAME,com.gemrayai.muzrun.cn #音步-180BPM超慢跑音乐节拍器
-  - PROCESS-NAME,com.genjiwl.jzgqxf #旧照高清修复
-  - PROCESS-NAME,com.genmusic.meng #音檬-AI写歌一键成曲
-  - PROCESS-NAME,com.geovis.earth #星图地球
+  - PROCESS-NAME,com.gangduo.microbeauty #微美颜
+  - PROCESS-NAME,com.gaotu100.xuexiao #高途线下
+  - PROCESS-NAME,com.gcable.wangjie.e79fde184e61397d64e7f8771101300c #云浮通
+  - PROCESS-NAME,com.geemycloud.watch #geemy watch
+  - PROCESS-NAME,com.gelonghui.luyan #汇路演
+  - PROCESS-NAME,com.genrobot.robot #Genrobot
+  - PROCESS-NAME,com.gewugo.museum #博物岛屿
+  - PROCESS-NAME,com.gf.client #广发易淘金-炒股股票开户
+  - PROCESS-NAME,com.gf.miaoda #广发证券开户尊享版-炒股票基金
+  - PROCESS-NAME,com.gfd.paper #小白试卷宝
   - PROCESS-NAME,com.ggxfj.ibasketball #篮球小记
-  - PROCESS-NAME,com.giant.phonogram #英语音标助手
   - PROCESS-NAME,com.giiso.jinantimes #新黄河
-  - PROCESS-NAME,com.gold.xuansheng #养基助手-新增美股暗盘，暗盘板块
-  - PROCESS-NAME,com.goldstone.goldstone_android #金石教育
-  - PROCESS-NAME,com.gongshuokeji.yc #易绘门窗-门窗|阳光房专用软件
+  - PROCESS-NAME,com.GiTeam.PuzzleSchoolGame #超级魔方
+  - PROCESS-NAME,com.gjymzs.lslddqm #铃声来电多全免
+  - PROCESS-NAME,com.glw.xr #星月软件
+  - PROCESS-NAME,com.godimage.knockout.free.cn #Knockout智能抠图P图
+  - PROCESS-NAME,com.gojapan.apk #DocobuyAPP
+  - PROCESS-NAME,com.golaxy.mobile #星阵围棋
+  - PROCESS-NAME,com.good.goodyy #固德易友购物-易友Vegets
   - PROCESS-NAME,com.goodlucky.nova #Cogi
   - PROCESS-NAME,com.goodwinsports.gf #古德温体育-这里的足球很纯粹
-  - PROCESS-NAME,com.gotokeep.keep #Keep- AI 运动教练
-  - PROCESS-NAME,com.gqkunlun.vibemaster #氛围感大师
-  - PROCESS-NAME,com.grammarladder.android #语析语法
-  - PROCESS-NAME,com.gtht.lingxiai #国泰海通灵犀-AI股票炒股、理财
+  - PROCESS-NAME,com.gooeto.mall #谷医堂商城
+  - PROCESS-NAME,com.gorgeous.lite #轻颜
+  - PROCESS-NAME,com.greentree.android #格林
+  - PROCESS-NAME,com.GSHY.hanbing #比例准星大师-准星辅助舒适瞄准
+  - PROCESS-NAME,com.gtfuhua.rgfysq #人狗翻译神器
+  - PROCESS-NAME,com.gtja.futures #国泰君安期货
+  - PROCESS-NAME,com.guahao51.app.jsxlk #精神心理科医院挂号-心理咨询科
+  - PROCESS-NAME,com.guangdaqihuo.mhdxh #光大期货-一站式投资工具
   - PROCESS-NAME,com.guangdian.xilu #西陆网
-  - PROCESS-NAME,com.guangren.child #光任守护孩子端
-  - PROCESS-NAME,com.guangzhouyueyu.qingqing #倾情
+  - PROCESS-NAME,com.guangzhouguahao #广州挂号网-广东医院挂号
   - PROCESS-NAME,com.gudsen.mozapithouse #MOZA Racing
-  - PROCESS-NAME,com.guishan.app.xiangce #家庭相册管家-本地备份与共享
-  - PROCESS-NAME,com.guizhen.app #归真-返璞归真回到自己
-  - PROCESS-NAME,com.gulicare.app #古力古利-月嫂育儿嫂随心挑
+  - PROCESS-NAME,com.guilvshuwang.hotelAdmin #原力引擎工作台
+  - PROCESS-NAME,com.guizhouydx.app #小蜜蜂租房房东直租
   - PROCESS-NAME,com.guotai.dazhihui #国泰海通君弘-股票开户炒股软件
-  - PROCESS-NAME,com.guwujianghu.youmanju #优漫剧-免费原创严选女频漫剧
-  - PROCESS-NAME,com.gvsoft.gofun #GoFun出行
+  - PROCESS-NAME,com.guzheng.android #古筝网
   - PROCESS-NAME,com.gxnh.cn #搞笑内涵-每日精选搞笑
   - PROCESS-NAME,com.gymlin.cn.member #GymLin运动
-  - PROCESS-NAME,com.gytc.noloop #别刷了-少刷，多生活
-  - PROCESS-NAME,com.gzbank.corpbank #广银企业掌银
-  - PROCESS-NAME,com.gzdfn.cattleapp #大肥牛
-  - PROCESS-NAME,com.gzleihou.oolagongyi #噢啦回收
-  - PROCESS-NAME,com.gzybkj.wnykhwyjlj.dos #万能遥控器红外一键连接
-  - PROCESS-NAME,com.haibeisuifang.suifang #海贝随访-医院患者管理助手
-  - PROCESS-NAME,com.haihangqihuo.mhdxh #海航期货易大师
-  - PROCESS-NAME,com.hainanhanqin.app.brocp #Brocp
-  - PROCESS-NAME,com.haixue.app.android.HaixueAcademy.h4 #嗨学课堂
-  - PROCESS-NAME,com.haixue.highendclass #精进学堂
-  - PROCESS-NAME,com.HaiZhenKangDao.hzt #海诊康道
+  - PROCESS-NAME,com.gzyunke.lianlian #练练健身
+  - PROCESS-NAME,com.haier.uhome.uplus #海尔智家
+  - PROCESS-NAME,com.haixingyoujia.hxyj #海星优家
   - PROCESS-NAME,com.halobear.wedqq #礼成旅行婚礼-结婚选礼成
-  - PROCESS-NAME,com.hanfuhui #汉服荟
+  - PROCESS-NAME,com.hande.clockin #榛果系统
+  - PROCESS-NAME,com.hanguagndt.sitripmate #SI伴游
   - PROCESS-NAME,com.hankusoft.zouyibazi #周易八字排盘测算
-  - PROCESS-NAME,com.hanseno.digital #收纳家：物品智能搭配管理
   - PROCESS-NAME,com.hanting.xingyunmao #星运猫-星座运势&amp;礼物助手
-  - PROCESS-NAME,com.hanyu.youqu #友康友趣
+  - PROCESS-NAME,com.haofeng.wfzs #微粉助手-微商加人群发助手
   - PROCESS-NAME,com.haostudio.hao #好消息-和世界交换一刻
-  - PROCESS-NAME,com.haoyun.app.xiaoqtx #小签同学
-  - PROCESS-NAME,com.happylife.multimedia.image #相片集-个性化相册
+  - PROCESS-NAME,com.haoyaokuai.fast #好药快
   - PROCESS-NAME,com.harrysolodev.plusone #PlusOne加一教练-健身跟练打卡
-  - PROCESS-NAME,com.hasselblad.phocus2 #Phocus Mobile
-  - PROCESS-NAME,com.hbanghu.master #互帮互家庭维修 - 师傅端
   - PROCESS-NAME,com.hbjt.fasthold.android #橙柿互动
-  - PROCESS-NAME,com.hbmz.xcyf #祥程迎福
-  - PROCESS-NAME,com.hbxy.hcgtpdp.yykk #火车高铁票订票
-  - PROCESS-NAME,com.hbxy.qcyldq #汽车音乐大全-音乐听歌播放器
-  - PROCESS-NAME,com.hd.changfang #今发
-  - PROCESS-NAME,com.healnex.app #元愈芯生
-  - PROCESS-NAME,com.heartbeat.chat #私存心动-语音聊天交友处对象
-  - PROCESS-NAME,com.hebei.xiongying #雄鹰药药
-  - PROCESS-NAME,com.hehax.thgs #童话故事全集
-  - PROCESS-NAME,com.heiman.HmSmartHome #海曼智家
-  - PROCESS-NAME,com.hema.txd.retail #淘鲜达
-  - PROCESS-NAME,com.hengchang.hcyyapp #恒昌健康
-  - PROCESS-NAME,com.hepuji.im #禾圃集
-  - PROCESS-NAME,com.herenit.ysz.zljy #Hi 医生
-  - PROCESS-NAME,com.hesuro.app #光屿未来
-  - PROCESS-NAME,com.hexin.plat.android.AijianSecurity #爱建先禾-爱建证券手机炒股
-  - PROCESS-NAME,com.hf.ylrj.pdfjyzhq #PDF简易操作转换器
-  - PROCESS-NAME,com.hfkzkj.zgjycx #坐公交易出行
-  - PROCESS-NAME,com.hftsoft.yjk #悠居客
-  - PROCESS-NAME,com.hftv.wxdl #大连云
+  - PROCESS-NAME,com.healio.healio #元气管家
+  - PROCESS-NAME,com.hehuozhang.hehuojizhangben #合伙记账本-财务管理专家
+  - PROCESS-NAME,com.hengchang.jygwapp #经营顾问
+  - PROCESS-NAME,com.hengyue.ytj #甜蜜守护
+  - PROCESS-NAME,com.hevenmuisic.smart #灵动音乐-AI音乐创作平台
+  - PROCESS-NAME,com.hexin.plat.android.GuoJinZXGSecurity #全能行
+  - PROCESS-NAME,com.hf.ylrj.jkqklx #驾考全科备考练习
+  - PROCESS-NAME,com.hf.ylrj.lsdqldzymfb #铃声大全来电专用免费版
+  - PROCESS-NAME,com.hf.ylrj.smtygj #扫码通用扫描工具
+  - PROCESS-NAME,com.hfcaot.ysb #养生宝
+  - PROCESS-NAME,com.hfdmt.livecompaniontooledition #直播伴侣工具版
+  - PROCESS-NAME,com.hfzhwx.fpswgj.yykk #电子发票税务管家
   - PROCESS-NAME,com.hgxr.ktwc #看图悟词
-  - PROCESS-NAME,com.hiquan.duanju #Hi券
-  - PROCESS-NAME,com.hjm56.driver #黑骏马司机
-  - PROCESS-NAME,com.hjwcenter #汇景湾中心
-  - PROCESS-NAME,com.hljs.word.eagle #单词鹰
-  - PROCESS-NAME,com.hmas.qxn #掌上黔西南
+  - PROCESS-NAME,com.hipu.yidian #一点资讯
+  - PROCESS-NAME,com.hjkj6.xpxfds #全能相片翻新修复大师
+  - PROCESS-NAME,com.hjsj.jxz #椒小智
+  - PROCESS-NAME,com.hkk.app.doctor #合康康医生版
+  - PROCESS-NAME,com.hkyj.gjssdz #公交实时到站
+  - PROCESS-NAME,com.hkyj.sjwxyydh #实景卫星语音导航
+  - PROCESS-NAME,com.hlg.daydaytobusiness #稿定设计-电商社媒海报创作神器
   - PROCESS-NAME,com.hnr.dxxw #大象新闻
-  - PROCESS-NAME,com.hnzm.xqfreeshortplay #心晴免费短剧-海量热门精品剧
-  - PROCESS-NAME,com.hohem.hohemjoy #Hohem Joy
-  - PROCESS-NAME,com.hojoai.personalassistant.cn #Hojo
-  - PROCESS-NAME,com.homeworkdata.athena #作业不凡
-  - PROCESS-NAME,com.homomelior.metatwin #MetaTwin
-  - PROCESS-NAME,com.honghusaas.nanwang.driver #南旺出行司机端
-  - PROCESS-NAME,com.honghusaas.nanwangyouxing.driver #南旺优行司机端
+  - PROCESS-NAME,com.hnzhiqianli.ydl #球胜比分-足篮比分数据预测分析
+  - PROCESS-NAME,com.hnzx.hnrb #河南日报
+  - PROCESS-NAME,com.hnzxcm.nydaily #南阳日报
+  - PROCESS-NAME,com.hoge.android.app.sthainan #视听海南
+  - PROCESS-NAME,com.honghai.ehr #红海eHR
   - PROCESS-NAME,com.hongjing.tarotstarhj #MAX塔罗牌-免费塔罗占卜体验
-  - PROCESS-NAME,com.hongsheart.hs #泓社
+  - PROCESS-NAME,com.hongju.yst #养生通-中医健康养生
+  - PROCESS-NAME,com.hongnx.client_app #糖德
   - PROCESS-NAME,com.hongxiu.book #红袖小说
-  - PROCESS-NAME,com.hongyong.carejlb #经期记录宝
+  - PROCESS-NAME,com.hongyuanqh.qhyj #宏源期货
+  - PROCESS-NAME,com.hoorah.rating #Hoorah-同好兴趣社区
+  - PROCESS-NAME,com.houduweilai.houduapp #厚读
+  - PROCESS-NAME,com.hprt.familyprint.release #汉小印
   - PROCESS-NAME,com.hpyj.smartlock #海普云家
-  - PROCESS-NAME,com.hrrlszpt.app #湃塔综合能源
-  - PROCESS-NAME,com.hsax.ttsport #TT运动-运动姿态智能分析软件
-  - PROCESS-NAME,com.hstv.news #掌上衡水
+  - PROCESS-NAME,com.hskj.gimbal #Smart Gimbal
+  - PROCESS-NAME,com.hssrspgybfq.player #私人视频观影播放器
+  - PROCESS-NAME,com.hswl.yzj #易掌经
+  - PROCESS-NAME,com.htzx.htzx_app #AI智慧教育平台APP-南昌小核桃
+  - PROCESS-NAME,com.huaban.android #花瓣
   - PROCESS-NAME,com.huabenapp #话本小说
   - PROCESS-NAME,com.huachenjie.shandong_school_pro #闪动校园Pro
-  - PROCESS-NAME,com.huankaifa.dttpzz #动态图片制作
-  - PROCESS-NAME,com.huankaifa.tpjwz #图片加文字
-  - PROCESS-NAME,com.huanyin.qyfk #启云发卡
-  - PROCESS-NAME,com.huanyun.suanlala #算啦啦
-  - PROCESS-NAME,com.huaxingsec.securities #华兴证券多多金
-  - PROCESS-NAME,com.huayiyunheng.health #华医云衡
-  - PROCESS-NAME,com.huchi.bruxism #牙夜静
-  - PROCESS-NAME,com.huituiyun.duanju #汇推云
-  - PROCESS-NAME,com.hundsun.zyxt #中原信托
+  - PROCESS-NAME,com.huanlian.tongyong #幻脸AI
+  - PROCESS-NAME,com.huashangjianjk.jkk #荐康客
+  - PROCESS-NAME,com.huashenghaoche.shop #花生好车
+  - PROCESS-NAME,com.huasu.d3 #电丁丁
+  - PROCESS-NAME,com.huaxiaozhu.driver #花小猪司机端
+  - PROCESS-NAME,com.huge_recycle_android #虎哥
+  - PROCESS-NAME,com.huiliangaowei.app #慧联GO-价值共生 &middot; 共赢未来
+  - PROCESS-NAME,com.huilvtao.app #汇旅饕
+  - PROCESS-NAME,com.huimaisoft.erp #惠麦协同办公系统
+  - PROCESS-NAME,com.huixiang.changdu.news #惠享畅读
+  - PROCESS-NAME,com.huixiang.fansjcc #剧查查粉丝版
+  - PROCESS-NAME,com.huixiangjia.dysmedia #惠享佳
+  - PROCESS-NAME,com.hunbei.app #婚贝请柬-电子请帖结婚礼邀请函
+  - PROCESS-NAME,com.hundsun.stockwinner.yhqh #银河期货专业版
+  - PROCESS-NAME,com.huodao.hdphone #找靓机
   - PROCESS-NAME,com.huohua.adfreee.money #火花免费小说
-  - PROCESS-NAME,com.huoyun #够本地轿运
+  - PROCESS-NAME,com.huoyanApp.www #悠乐直播
   - PROCESS-NAME,com.hupu.games #虎扑
-  - PROCESS-NAME,com.hupu.shihuo #识货
-  - PROCESS-NAME,com.huxiu #虎嗅
-  - PROCESS-NAME,com.huyoubao.merchant #护游宝商家版
-  - PROCESS-NAME,com.hxeds.hxe #号小二代售
+  - PROCESS-NAME,com.hushu.app #藏所城-胡数藏
+  - PROCESS-NAME,com.hwl.fxkd #贷呗
+  - PROCESS-NAME,com.hxak.anquantaida #安全泰达
   - PROCESS-NAME,com.hxty.jcxae #汇星体育-赛事前瞻
-  - PROCESS-NAME,com.hzins.mobile #慧择保险网-选慧择，会更好
-  - PROCESS-NAME,com.hzlm.hya.backup #汇敭聊天备份
-  - PROCESS-NAME,com.hzsun.smartandroid #兰州大学
-  - PROCESS-NAME,com.hzyapp.jianggan #上城发布
-  - PROCESS-NAME,com.i7play.live #萌制作Live-视频转实况live照片
-  - PROCESS-NAME,com.iccapp.nfgz.yq.android #南风古筝-真实古筝模拟器
-  - PROCESS-NAME,com.idian.voice #小牛车店-3秒开单
-  - PROCESS-NAME,com.iflyrec.tjapp #讯飞听见-AI录音转文字实时翻译
+  - PROCESS-NAME,com.hykj.erliubaba #2688
+  - PROCESS-NAME,com.hys.erp #好易收-让手机零售更简单
+  - PROCESS-NAME,com.hz_hb_newspaper #杭州新闻
+  - PROCESS-NAME,com.hzpd.zqzx #中国青年报
+  - PROCESS-NAME,com.ibicn.ddoodoo #蛋鸡产业大脑
+  - PROCESS-NAME,com.icodezign.beastush #野醺-调酒教程鸡尾酒配方
+  - PROCESS-NAME,com.ifeng.news2 #凤凰新闻
   - PROCESS-NAME,com.igpsport.igpsportandroid #iGPSPORT
-  - PROCESS-NAME,com.ihandy.fund #银华生利宝
   - PROCESS-NAME,com.ihuipao.deeprun #DeepRun-记录你的每一次运动
   - PROCESS-NAME,com.ihujing.cmhj #聪明虎鲸
-  - PROCESS-NAME,com.ihuman.fmyuwen #语文易百学-洪恩小学语文同步课
-  - PROCESS-NAME,com.ikmeans.app #kmeans-身边事，kmeans
-  - PROCESS-NAME,com.imendon.lumefilm #光卷
-  - PROCESS-NAME,com.immomo.quanquan #圈圈-沉浸式AI剧情聊天
-  - PROCESS-NAME,com.inesanet.yuntong #云南ETC服务
-  - PROCESS-NAME,com.innomind.cgm #舒探
-  - PROCESS-NAME,com.intelcupid.shesay #她说
-  - PROCESS-NAME,com.intelliances.incare #InCare
-  - PROCESS-NAME,com.intl.imbody #IMBODY
-  - PROCESS-NAME,com.iot.iot360 #云看看
-  - PROCESS-NAME,com.irvinesoft.phototalk #朗读超人-文字转语音,PDF朗读器
+  - PROCESS-NAME,com.ilabservice.SciOne5 #释普&middot;实验保
+  - PROCESS-NAME,com.imbastar.c5game #C5GAME-玩饰品上C5
+  - PROCESS-NAME,com.imoblife.now #Now冥想-助眠睡眠监测白噪音
+  - PROCESS-NAME,com.inditex.massimodutti #Massimo Dutti
+  - PROCESS-NAME,com.inditex.zara #ZARA
+  - PROCESS-NAME,com.injoinic.app #英集芯办公助手
+  - PROCESS-NAME,com.inoteexpress.hongdou #红豆智能文献管理系统
+  - PROCESS-NAME,com.intelligent.health #享瘦-AI减肥轻松健康
+  - PROCESS-NAME,com.ioio.travel #Gooh旅记-旅游行程规划记录助手
+  - PROCESS-NAME,com.ipiaoniu.android #票牛-先抢后付
+  - PROCESS-NAME,com.iplayermusic.shark.android #iPlayer音乐
   - PROCESS-NAME,com.ishansong #闪送员
-  - PROCESS-NAME,com.iss.nbdhbank #宁波东海银行
-  - PROCESS-NAME,com.itxiaowo.preschool #it小窝-编程学习全能助手
-  - PROCESS-NAME,com.iwarm.ciaowarm #小沃云家
-  - PROCESS-NAME,com.iwhalecloud.talknote #智在记录-录音转文字AI会议纪要
-  - PROCESS-NAME,com.iwordlist.reminder_app #时光小筑-AI待办日程助手
-  - PROCESS-NAME,com.iyuekeyi.yky.xs #小阅可以
+  - PROCESS-NAME,com.iss.qilubank #齐鲁银行
+  - PROCESS-NAME,com.istrong.SSTFLJ2 #实时台风路径
+  - PROCESS-NAME,com.jaemobird.mutongji #木木记账-让你爱上记账
   - PROCESS-NAME,com.janone #尖玩
-  - PROCESS-NAME,com.jcqouumg.hnlohoyo #同城附近招工
-  - PROCESS-NAME,com.jczy.cyclone #赛科龙
-  - PROCESS-NAME,com.jd.jdlite #京东特价版
-  - PROCESS-NAME,com.jeez.polypass #保利悠悦荟-心安里
-  - PROCESS-NAME,com.jfz.wealth #小金掌上私募
-  - PROCESS-NAME,com.jhqn.spqsy #视频全免去水印极速版-免费
-  - PROCESS-NAME,com.jiaheyouyueapp.cn #佳禾有约
-  - PROCESS-NAME,com.jiaming.en #莱特英语学习背单词
+  - PROCESS-NAME,com.jblyanxuan.njclxx #986严选
+  - PROCESS-NAME,com.jd.healthy.daily #人民日报健康
+  - PROCESS-NAME,com.jdjdc.jdfastjdc #奶酪单词
+  - PROCESS-NAME,com.jiamulelingjia #甲木乐龄家-居家养老服务平台
   - PROCESS-NAME,com.jiandao.app #箭道
-  - PROCESS-NAME,com.jianhuitongqiye.app #简会通
+  - PROCESS-NAME,com.jianyou.tongxin #童信
+  - PROCESS-NAME,com.jianyuescan.helper #简阅扫描盒
   - PROCESS-NAME,com.jiaodong.ytnews #烟海e家
-  - PROCESS-NAME,com.jiaohuo.camera #交活水印相机
-  - PROCESS-NAME,com.jiarenyouban.jryb #家人有伴-青春版
-  - PROCESS-NAME,com.jiayuan.pixcheese #像素芝士
+  - PROCESS-NAME,com.jiawu.employer #家悟
   - PROCESS-NAME,com.jibenxiangsu.xian #炼炁士
+  - PROCESS-NAME,com.jiccos.aloha #Aloha-翻出心动的他
+  - PROCESS-NAME,com.jierapp.pupu #浦浦玖器
+  - PROCESS-NAME,com.jietron.babyfrog #贝小蛙英语
   - PROCESS-NAME,com.jifu.kandian.app #集福看点
   - PROCESS-NAME,com.jiliguala.library #呱呱阅读
-  - PROCESS-NAME,com.jin10.tradinghero #TradingHero
-  - PROCESS-NAME,com.jinaxiran.app #希冉
-  - PROCESS-NAME,com.jindashi.stockcircle #大阳智投
-  - PROCESS-NAME,com.jingdong.pdj #京东到家-24小时门店可送
-  - PROCESS-NAME,com.jinghang.SmartMO #SmartMO
-  - PROCESS-NAME,com.jinguxun.app #金股讯-助您抢占投资先机！
-  - PROCESS-NAME,com.jingyao.easybike #哈啰
+  - PROCESS-NAME,com.jinhua.jjznet #近恋-在附近，好恋爱
   - PROCESS-NAME,com.jinhuayuanfeng.XStar #OhNo
-  - PROCESS-NAME,com.jinli.news #锦鲤头条
-  - PROCESS-NAME,com.jinmu.pulseoasis #金姆脉知
-  - PROCESS-NAME,com.jinpailive.app #金拍全球
+  - PROCESS-NAME,com.jinmu.healthdlb #金姆健康
   - PROCESS-NAME,com.jinpan.tiyu #海豹星球-足球比赛预测分析
-  - PROCESS-NAME,com.jinpaw.minialarm #极简闹钟
-  - PROCESS-NAME,com.jinrikd.news #今日看点极速版
-  - PROCESS-NAME,com.jinzanzan.app #金攒攒
+  - PROCESS-NAME,com.jinxun.mypiano #电子琴模拟-钢琴键盘
+  - PROCESS-NAME,com.jiqingfex.www #机擎FEX
   - PROCESS-NAME,com.jitinglishi.app #迹听
-  - PROCESS-NAME,com.jiupainews.app #九派新闻
-  - PROCESS-NAME,com.jiuwu #95分
-  - PROCESS-NAME,com.jiweinet.jwnet #集微
-  - PROCESS-NAME,com.jiyonglinghuaqian.hbyrapp #急用零花钱-小额贷
-  - PROCESS-NAME,com.jiyoushejiao.app #玩家之旅
-  - PROCESS-NAME,com.jjccb.qebank #九银E管家
+  - PROCESS-NAME,com.jiuhehe.jiuhe.appx #酒核-全球精酿啤酒精选
+  - PROCESS-NAME,com.jiulongshenghui2026.release #九龙盛汇
+  - PROCESS-NAME,com.jiuzhongbang.app #九众帮
+  - PROCESS-NAME,com.jiyueji.android #己悦己租赁
   - PROCESS-NAME,com.jjwxc.reader #晋江小说阅读
   - PROCESS-NAME,com.jkgl #膳食一度
-  - PROCESS-NAME,com.jlink.jlridecar #酷骑
-  - PROCESS-NAME,com.jmx.fapp #金质花
-  - PROCESS-NAME,com.joroto #JOROTO
-  - PROCESS-NAME,com.joyzr.health.android #欢知健康-热量体重饮食记录
-  - PROCESS-NAME,com.jpchiyu.app #迟遇
-  - PROCESS-NAME,com.jryx.isho #ISHO-AI 睡眠与精力
-  - PROCESS-NAME,com.js.shipper #匠神来拉
+  - PROCESS-NAME,com.jlhz.petroleum.cshjyyh #车生活加油优惠
+  - PROCESS-NAME,com.jlkg.jzg.jzg_android #建筑港
+  - PROCESS-NAME,com.jlx.needing #昵汀约餐-Neeting food
+  - PROCESS-NAME,com.jm.dflh #试发型相机
+  - PROCESS-NAME,com.jmchn.typhoon #台风速报
+  - PROCESS-NAME,com.jmchn.wxyt #卫星云图
+  - PROCESS-NAME,com.johnson.welltivity #Welltivity乔山
+  - PROCESS-NAME,com.jpan.kbdheart #知心键盘
+  - PROCESS-NAME,com.jqdsp.shunfire #瞬火
+  - PROCESS-NAME,com.jryy.app.news.kb #快讯-3分钟看天下事
+  - PROCESS-NAME,com.jryy.app.news.mrkw #每日快闻
+  - PROCESS-NAME,com.jryy.app.news.spgtx #视频观天下
+  - PROCESS-NAME,com.jscncg.app #世小新
+  - PROCESS-NAME,com.jsdgjz.regerd #急速到岗兼职
   - PROCESS-NAME,com.jsjl.jssports #竞胜体育
-  - PROCESS-NAME,com.jt.qyancyi #清言畅译
-  - PROCESS-NAME,com.jupaiwang20161207 #聚拍网
-  - PROCESS-NAME,com.jushen.jiandanbao #简单拍-AI短视频
-  - PROCESS-NAME,com.jusi.jusiai.meeting #巨思AI-第一视角AI助手
-  - PROCESS-NAME,com.jusisoft.jinyu #金域直播
-  - PROCESS-NAME,com.justcan.crpuser #和正
+  - PROCESS-NAME,com.jsring.ui #VRing-VRing偕途智能戒指
+  - PROCESS-NAME,com.jt.xiangju #相聚
+  - PROCESS-NAME,com.jtalk.jpush #掮客匠才
+  - PROCESS-NAME,com.jtjsb.mgfy #猫狗翻译器软件
+  - PROCESS-NAME,com.jufu.jryapp #聚融易
+  - PROCESS-NAME,com.jumper.fhrinstrumentspro #天使医生
   - PROCESS-NAME,com.juyinverse.instapp #秒映-每一秒都精彩
-  - PROCESS-NAME,com.juyuan.app #情渊
-  - PROCESS-NAME,com.juzijisuban.driver #桔子出行司机端极速版
-  - PROCESS-NAME,com.jx.novel #天天推文
+  - PROCESS-NAME,com.jwbh.frame.ftcy #货当当
+  - PROCESS-NAME,com.jwn.musiceditor #音频易剪-音频剪辑&amp;人声伴奏提取
+  - PROCESS-NAME,com.jxbz.onetapaicameraplus #AI相机Plus
+  - PROCESS-NAME,com.jxy.edu #交学云
   - PROCESS-NAME,com.jxzjsport.helper #健行足迹
-  - PROCESS-NAME,com.jzscit.pubgtool #PT画质助手
-  - PROCESS-NAME,com.kaishun.pdtz #拼豆图纸
-  - PROCESS-NAME,com.kaiyuncare.doctor #开云健管版
-  - PROCESS-NAME,com.kankanews.kankanxinwen #看看新闻-叩击时代
+  - PROCESS-NAME,com.jzh.xjh #闪电借钱-贷款借款
+  - PROCESS-NAME,com.jzsf.qiudai #带带陪玩-玩什么都有人带
+  - PROCESS-NAME,com.kaidishi.lock #凯迪仕智能
+  - PROCESS-NAME,com.kaijuanyouke.liveclass #开卷有课
   - PROCESS-NAME,com.kanlixiang.android #看理想
-  - PROCESS-NAME,com.karen.accumulatewealth #持股帮&middot;蓄财
+  - PROCESS-NAME,com.karthus.errorbook #上岸错题本-拍照整理、笔记擦除
   - PROCESS-NAME,com.karwan.unqi #Unqi
+  - PROCESS-NAME,com.kauizipanda.user #蜗牛派送
   - PROCESS-NAME,com.keepcape.reader #Keepcape-读外文书利器
-  - PROCESS-NAME,com.kejiadrive.app #可驾-新手汽车陪练
-  - PROCESS-NAME,com.kejiankeji.projmap #迅联互动地图
-  - PROCESS-NAME,com.kenzom.aroma #春信精油-上门按摩到家预约
-  - PROCESS-NAME,com.keyou.newTeacher #小能老师
+  - PROCESS-NAME,com.kehu51 #客户无忧
+  - PROCESS-NAME,com.kejiqiming.shuimobaobo #取名起名祀香阁-专业姓名服务
   - PROCESS-NAME,com.kingenglish.app #国王英语
-  - PROCESS-NAME,com.kinohana.tv #Kinohana
+  - PROCESS-NAME,com.klb.bank #昆仑银行
   - PROCESS-NAME,com.kling.im #Kling Ling
-  - PROCESS-NAME,com.klmy.kztapp #克政通
   - PROCESS-NAME,com.kmxs.reader #七猫免费小说
+  - PROCESS-NAME,com.kong373.voice_social_app #搭子岛
   - PROCESS-NAME,com.kongdang.flutter #找点球-英超西甲欧冠&middot;即时比分
-  - PROCESS-NAME,com.kouyuxingqiu.wow_english #Wow English
-  - PROCESS-NAME,com.ksjoy.compress #图片压缩助手
-  - PROCESS-NAME,com.ksjoy.idphoto #欢喜证件照-证件照制作
-  - PROCESS-NAME,com.kuailiao.love #附近快聊-视频聊天
-  - PROCESS-NAME,com.kuaishou.merchantshop #快手小店商家版
-  - PROCESS-NAME,com.kugou.android #酷狗音乐
-  - PROCESS-NAME,com.kunpengtn.starlight #星光相机
-  - PROCESS-NAME,com.kuomai #扩脉-通过熟人，发现更多机会
-  - PROCESS-NAME,com.kwai.hisense #回森
-  - PROCESS-NAME,com.kxy.kaixindanao #开新大脑
-  - PROCESS-NAME,com.kyscgenuiphone #开源证券肥猫-炒股开户基金理财
-  - PROCESS-NAME,com.lab1327.sigma #Sigma
-  - PROCESS-NAME,com.laike.rr #莱克中进
-  - PROCESS-NAME,com.laishi.laishi_watermark_camera #徕识水印相机-时间地点不可改
+  - PROCESS-NAME,com.koolearn.zhenxuan #东方甄选-美好生活,尽在东方甄选
+  - PROCESS-NAME,com.koosda.gimbal #KOOSDA Gimbal
+  - PROCESS-NAME,com.kugou.android.elder #酷狗免费版-海量热歌免费畅听
+  - PROCESS-NAME,com.kugou.android.ktvapp #酷狗唱唱
+  - PROCESS-NAME,com.kugou.android.ringtone #酷狗铃声-闹钟彩铃锁屏壁纸组件
+  - PROCESS-NAME,com.kugou.fanxing #酷狗直播
+  - PROCESS-NAME,com.kuwai.uav #航拍网-无人机社区飞手考证登记
+  - PROCESS-NAME,com.kzssz.gonest #雁巢集运
   - PROCESS-NAME,com.lalamove.huolala.client #货拉拉-拉货搬家跑腿
-  - PROCESS-NAME,com.lalanmo.mianshidashi #面试大师
+  - PROCESS-NAME,com.lalamove.huolala.driver #货拉拉司机版-货车
   - PROCESS-NAME,com.langduhui #朗诵汇-诗词配乐朗诵专家
   - PROCESS-NAME,com.langya.lyt #琅琊新闻
-  - PROCESS-NAME,com.lantuan.app #懒团
-  - PROCESS-NAME,com.lanyife.liuli #e起投
-  - PROCESS-NAME,com.laoying.online #老鹰在线
-  - PROCESS-NAME,com.laoyou.rili #老友日历-2027能对话的红黑日历
-  - PROCESS-NAME,com.lawxp.xflife #信富生活
-  - PROCESS-NAME,com.lc.bailingbird #侨音助听
+  - PROCESS-NAME,com.LanHaiBank.mobile #蓝海银行
+  - PROCESS-NAME,com.lanxingkaoshi.law #揽星法考
+  - PROCESS-NAME,com.lasfuture.mark #光影印记-照片边框水印
+  - PROCESS-NAME,com.lchr.diaoyu #钓鱼人-看天气、找钓场、买渔具
   - PROCESS-NAME,com.lcsd.jixi #掌上绩溪
   - PROCESS-NAME,com.ld.mok #摩刻健身-让健身融于生活
-  - PROCESS-NAME,com.lehai.ui #乐嗨直播
-  - PROCESS-NAME,com.lezhi.product #商品图海报设计-电商美图生图
+  - PROCESS-NAME,com.leagend.bms200 #阿米巴BMS
+  - PROCESS-NAME,com.lebuluo.zqx #周趣学-一对一家教
+  - PROCESS-NAME,com.lemon.lv #剪映
+  - PROCESS-NAME,com.lemonka.dramamaster #戏曲荟萃-大师经典
+  - PROCESS-NAME,com.leqi.idpicture #智能证件照-一寸照证件照制作
+  - PROCESS-NAME,com.lezhi.erasure #无痕改字-p图改字抠图神器
+  - PROCESS-NAME,com.lezhi.meitubao #图趣AI-AI绘画图工具al动漫视频
+  - PROCESS-NAME,com.lezhi.retouch #照片时光机-AI修复P图绘图
+  - PROCESS-NAME,com.lfvlb.xwzhtc #货车运货司机
   - PROCESS-NAME,com.liangxin.UNIB5D57FF #良心云游
-  - PROCESS-NAME,com.lianshi.cdwhg #文化天府
-  - PROCESS-NAME,com.liblib.libtv #LibTV-专业AI视频生成创作工具
-  - PROCESS-NAME,com.lightbird.anime #光鸟动漫
-  - PROCESS-NAME,com.likesports.clip #LikeSports-篮球视频AI剪辑
+  - PROCESS-NAME,com.lianjia.beike #贝壳-二手房新房租房装修
+  - PROCESS-NAME,com.lianlme.fitnessplan #毅起练-专注力量训练和饮食管理
+  - PROCESS-NAME,com.lianta.healthscan #健康扫描仪-健康检测助手
+  - PROCESS-NAME,com.liduoxing.xggj #五星智投-三笔钱股票配置工具
+  - PROCESS-NAME,com.likeliao #立刻聊-电话聊天交友
   - PROCESS-NAME,com.liliangmao.changevoice #声优变声器-游戏变声器
-  - PROCESS-NAME,com.lingan.seeyou #美柚-经期备孕怀孕育儿&amp;亲友版
-  - PROCESS-NAME,com.lingke.yuqiushike #羽球时刻
-  - PROCESS-NAME,com.lingumi.lingumichina #面包英语Lingumi
+  - PROCESS-NAME,com.limap.slac #三菱智能空调3
+  - PROCESS-NAME,com.linggongbang.app #临工帮
+  - PROCESS-NAME,com.lingke.edmlink #EDMLink
+  - PROCESS-NAME,com.lingoq.letspeak #奇言口语
+  - PROCESS-NAME,com.lingshi.inst.klxt.educenter #成长中心
+  - PROCESS-NAME,com.lingshi.pilotage #领航伴学
+  - PROCESS-NAME,com.lingti.android.ns #灵缇游戏加速器
   - PROCESS-NAME,com.lingyueyouchuan.flipin #Flipin-3分钟做成一本zine
   - PROCESS-NAME,com.lingyueyouchuan.miko #Miko-每日轻运动
-  - PROCESS-NAME,com.lingyuv.app.lite #荟音极速版
-  - PROCESS-NAME,com.lingzhicloud.app #灵职云
-  - PROCESS-NAME,com.linzi.pland #易花花
+  - PROCESS-NAME,com.lingyueyouchuan.starlet #Starlet - 星咔
+  - PROCESS-NAME,com.linlong.gold.ssa #股往金来
+  - PROCESS-NAME,com.linlong.gudao #股道如来神涨
+  - PROCESS-NAME,com.linlong.new.ssa #如来神涨
+  - PROCESS-NAME,com.linyuhuakai.linyu.business #临榆管家-软件V1.0
   - PROCESS-NAME,com.lite.ddcs #点点穿书极速版
   - PROCESS-NAME,com.litou.littleluck #小幸运-泛心理星座情感咨询
-  - PROCESS-NAME,com.livallsports #来啊骑行
+  - PROCESS-NAME,com.liubowang.lauchpad #打击垫
+  - PROCESS-NAME,com.liveyap.timehut #时光小屋
   - PROCESS-NAME,com.lixiangdong.idphotomaker #精美电子证件照-智能证件照制作
-  - PROCESS-NAME,com.lizhiweike.lihua #梨花声音研修院
-  - PROCESS-NAME,com.ljsb.app #灵境胜杯
-  - PROCESS-NAME,com.lmhl.yituoke #易拓客-找客户找客源获客拓客
-  - PROCESS-NAME,com.lnkj.jingtan #井探
-  - PROCESS-NAME,com.lnsee.melo #MELO-AI写歌作曲编曲音乐制作人
-  - PROCESS-NAME,com.logibeat.android.bumblebee.app #云司机
-  - PROCESS-NAME,com.longnanming.musclefitness #硬汗健身-来硬汗做硬汉
+  - PROCESS-NAME,com.lixiangdong.mediaplayer #万能电影播放器
+  - PROCESS-NAME,com.lixiangdong.songcutter #音频剪辑-音乐剪辑&amp;人声伴奏提取
+  - PROCESS-NAME,com.lkw.lkw_project #迎考阳光
   - PROCESS-NAME,com.longye.smartenergy #龙烨智慧能源
   - PROCESS-NAME,com.lookerstation.outdoor #路客
-  - PROCESS-NAME,com.lovart.cn #Lovart
-  - PROCESS-NAME,com.lovelyduck.daak #Daak记账-简洁可爱记账本
   - PROCESS-NAME,com.loviaapp.app #Lovia-懂你的人一直在这里
-  - PROCESS-NAME,com.lqw.fire.app.cleaner #伯乐相册清理-照片清理重复照片清理
-  - PROCESS-NAME,com.lqw.giftoolbox #GIF工具箱-无水印GIF制作
-  - PROCESS-NAME,com.lstech.rehealth #派健康
-  - PROCESS-NAME,com.lthsan.sfkcsj #顺风快车司机
-  - PROCESS-NAME,com.ltnstech.math #卢叔的思维大冒险
+  - PROCESS-NAME,com.lphtsccft #涨乐财富通-炒股理财就选华泰
+  - PROCESS-NAME,com.ls.yinshu_app #音述AI-用音乐述说故事
+  - PROCESS-NAME,com.lsg.lvshiduan.app #终吉律师工作台
+  - PROCESS-NAME,com.lthliu.jtwgcfzl #交通违规处罚助理
+  - PROCESS-NAME,com.lucky.luckyclient #瑞幸咖啡
   - PROCESS-NAME,com.luckysonics.x318 #318运动
   - PROCESS-NAME,com.lucun.jumprope #跳绳计数器
-  - PROCESS-NAME,com.lufeiming.cloudcontrol #云联趣控
-  - PROCESS-NAME,com.luhuigroup.jsy #技号
-  - PROCESS-NAME,com.luzhong.seller #鲁中商家
-  - PROCESS-NAME,com.lvyin.app #旅印-把旅途拍成回忆
-  - PROCESS-NAME,com.lyb.customer #冷运宝货主版
-  - PROCESS-NAME,com.lzp.mirra #OneShado
-  - PROCESS-NAME,com.macaupass.rechargeEasy #MPay
-  - PROCESS-NAME,com.magictcm.zniel #大中医-中医药参考手边必备
-  - PROCESS-NAME,com.maidu.gkld #公考雷达-公务员事业单位选岗
-  - PROCESS-NAME,com.maiya.meteorology #祥瑞天气
+  - PROCESS-NAME,com.luluyun.UNI7D5DC65.transport #陆陆运
+  - PROCESS-NAME,com.luna.music #汽水音乐
+  - PROCESS-NAME,com.luyun.simpleaccout #极简记账-记账软件
+  - PROCESS-NAME,com.lvshiguan.app #律师馆法律咨询
+  - PROCESS-NAME,com.m1905.mobilefree #1905电影网-CCTV6官方客户端
+  - PROCESS-NAME,com.magic.auto.finger.click.pro #为你点击
+  - PROCESS-NAME,com.maihuomao.maihuomao #卖货猫
+  - PROCESS-NAME,com.maka.app #MAKA设计-海报H5邀请函制作
   - PROCESS-NAME,com.manciyuan.zhuizhui #酷漫漫画-看漫画，就来酷漫漫画
-  - PROCESS-NAME,com.manridy.ectri #ECTRI
+  - PROCESS-NAME,com.mangofuture.magicpiano.android #西西魔法钢琴
+  - PROCESS-NAME,com.manmanbuy.bijia #慢慢买-查历史价格全网比价软件
   - PROCESS-NAME,com.maoyushouju.im #毛隅手记
-  - PROCESS-NAME,com.mapleqi.ddzn #蛋蛋助农
-  - PROCESS-NAME,com.marriott.mrt #万豪旅享家
-  - PROCESS-NAME,com.marryflow.android #Marryflow备婚
-  - PROCESS-NAME,com.masseffect.healing #疗愈花园-日常情绪放松自我照顾
-  - PROCESS-NAME,com.matchmam.penpals #Slowchat-写信交笔友
-  - PROCESS-NAME,com.mbh.app #迈宝赫Club
-  - PROCESS-NAME,com.mdiri.xiaomiao.stage #晓妙
-  - PROCESS-NAME,com.mdj.syxjdwzs #水印相机定位助手
+  - PROCESS-NAME,com.marykay.china.ecollege #玫粉e站
+  - PROCESS-NAME,com.material.app.tubaizhi #兔百知材料商端
+  - PROCESS-NAME,com.mc.shizhanzg #时盏追光
+  - PROCESS-NAME,com.mcsswxdtnov.map #山水卫星地图-看真实三维山川
+  - PROCESS-NAME,com.mdcwin.app #卖达客
   - PROCESS-NAME,com.mebotx.xtand #坦登-Xtand
-  - PROCESS-NAME,com.medical.rootapp #医学英语背单词-词根词缀解构法
-  - PROCESS-NAME,com.medishare.mediclientcbd #医家-医健到家
+  - PROCESS-NAME,com.mediabox.voicechanger #安卓变声器
+  - PROCESS-NAME,com.meelive.ingkee #映客直播
+  - PROCESS-NAME,com.meican.android #美餐
+  - PROCESS-NAME,com.meihaqian.qcyyqk #汽车音乐曲库
   - PROCESS-NAME,com.meirishenzhan.evrzwnj #每日伸展
-  - PROCESS-NAME,com.meis100.v5.mobile #MEIS云
+  - PROCESS-NAME,com.meitu.action #开拍
   - PROCESS-NAME,com.meitu.dancer #MoveShot
-  - PROCESS-NAME,com.meitu.poster #美图设计室
-  - PROCESS-NAME,com.meitu.whee #WHEE-追星物料创作平台
-  - PROCESS-NAME,com.meituan.android.beam #小美-美团旗下AI助手
-  - PROCESS-NAME,com.mengan.user #律佑策法律咨询-真实律师服务
-  - PROCESS-NAME,com.mengchuzhibo.tool #柚联
-  - PROCESS-NAME,com.meritlink.ai #脉链小脉
+  - PROCESS-NAME,com.meitu.meipaimv #美拍
+  - PROCESS-NAME,com.meitu.meiyancamera #美颜相机-苹果模式双摄拍照
+  - PROCESS-NAME,com.meitu.wink #Wink
+  - PROCESS-NAME,com.meiyinet.compass #风水罗盘
+  - PROCESS-NAME,com.merchant.go #快进go！
+  - PROCESS-NAME,com.merrydance.locallife.rider #来福骑士
   - PROCESS-NAME,com.merservice.client.release #通联好老板
+  - PROCESS-NAME,com.metacore.ring #奕维-你的智能戒指健康管家
   - PROCESS-NAME,com.metareader.YYReader #元阅读
-  - PROCESS-NAME,com.mfw.roadbook #马蜂窝
-  - PROCESS-NAME,com.mi.lodging.house #云找房-公寓管理系统
-  - PROCESS-NAME,com.miaojiexinjz.deam #秒结薪兼职-海量日结赚钱兼职
+  - PROCESS-NAME,com.mg.ec #小芒
+  - PROCESS-NAME,com.mianmian.liao #面面
+  - PROCESS-NAME,com.miaoda.appd408wo5ifrpd #玖针大脑-您的健康管家
+  - PROCESS-NAME,com.miaoxiang #秒象智能-空间大脑 创作 硬件
+  - PROCESS-NAME,com.midea.ai.appliances #美的美居
+  - PROCESS-NAME,com.mile.read #觅乐小说
   - PROCESS-NAME,com.mili.mlmanager #咪哩约课-智能排课约课
-  - PROCESS-NAME,com.mindoutiot.homelyse_android #Homelyze
-  - PROCESS-NAME,com.mingpin.mall #名品mall
-  - PROCESS-NAME,com.mingyizaixian.workbench #名医在线工作台
-  - PROCESS-NAME,com.miniexp.prod #Mini记账-预算账本、资产账户
-  - PROCESS-NAME,com.mobile.dispatch #浪潮消防管理领导驾驶舱平台
-  - PROCESS-NAME,com.mobile.snowlive #小青麦
-  - PROCESS-NAME,com.mojingxiong.jinghua #加密AI
-  - PROCESS-NAME,com.mojun.mihuan #附近蜜欢
-  - PROCESS-NAME,com.mongolvideo.mongol_video_cut #蒙映-蒙古语视频创作工具
-  - PROCESS-NAME,com.moxieenglish.listen #英语听力宝
-  - PROCESS-NAME,com.moyun.msmk #每时美刻
-  - PROCESS-NAME,com.mp3.converter #转换猫MP3转换器-音频剪辑转换
-  - PROCESS-NAME,com.mrl.sikanmiying.player #私看player
-  - PROCESS-NAME,com.msginbottle.msg_in_bottle #奇幻漂流
-  - PROCESS-NAME,com.mshservice #MSH SERVICE
-  - PROCESS-NAME,com.msunsoft.registration #百灵健康
-  - PROCESS-NAME,com.mtyunyd.activity #智慧用电 Pro
-  - PROCESS-NAME,com.Mumao.LMTram #锂茂电车
-  - PROCESS-NAME,com.music.android.goat #海绵音乐
-  - PROCESS-NAME,com.muxinling.counselor #沐馨灵心理师-心理情感咨询
-  - PROCESS-NAME,com.muxinlingapp.one #沐馨灵-在线倾诉心理咨询
+  - PROCESS-NAME,com.mmc.linghit #知屿
+  - PROCESS-NAME,com.mmkt.online.edu #木马课堂
+  - PROCESS-NAME,com.mobilelive.showCommunity #棉花糖直播软件
+  - PROCESS-NAME,com.mofang.hbbq #兴趣魔方
+  - PROCESS-NAME,com.moji.mjweather #墨迹天气-让未知可先知
+  - PROCESS-NAME,com.mojun.fjxy #附近先遇
+  - PROCESS-NAME,com.moneyads.moneyads #天天签打卡
+  - PROCESS-NAME,com.monstudy.cn #蒙语学习通-学蒙古语必备应用
+  - PROCESS-NAME,com.moodlight.flipyear #FlipYear-3D翻页书相册清理
+  - PROCESS-NAME,com.mostidphoto.com #爱证件
+  - PROCESS-NAME,com.motomorini.app #摩托莫里尼-RIDE MO
+  - PROCESS-NAME,com.movies.equipment #影查查
+  - PROCESS-NAME,com.movingshop.lockbox.lockbox #LockBox
+  - PROCESS-NAME,com.moxunyun.businessassistant #摩迅商务助手
+  - PROCESS-NAME,com.mst.jumprope #跳绳视频水印计数器
+  - PROCESS-NAME,com.mt.mtxx.mtxx #美图秀秀-视频/图片人像精修工具
+  - PROCESS-NAME,com.mtime #时光网
+  - PROCESS-NAME,com.mtphotosapp #MT Photos
+  - PROCESS-NAME,com.mtz.wincompress #Win解压缩-zip、rar、7z快速解压
+  - PROCESS-NAME,com.muji.mainlandappa #MUJI无印良品-自然生活，自有回礼
+  - PROCESS-NAME,com.musiclabfun.ear #绝对音感练耳-艺考听音提分工具
+  - PROCESS-NAME,com.mutangtech.qianji #钱迹记账-无广告自动记账
   - PROCESS-NAME,com.muyaostudio.fitmovetutor #健身指导助手-免费畅用
-  - PROCESS-NAME,com.muyeai.muye #牧也
-  - PROCESS-NAME,com.myk.app.sport_star #体育星
-  - PROCESS-NAME,com.mylive.leadlove #牵爱
-  - PROCESS-NAME,com.mysoft.yunke.llhkb #巨懂播
-  - PROCESS-NAME,com.myweimai.doctor #微脉医生
+  - PROCESS-NAME,com.muyuan.mytongdriver #牧原通司机
+  - PROCESS-NAME,com.mxm.douying #趣映AI
+  - PROCESS-NAME,com.myaep.mfdjkqj.edeu #免费短剧看全剧
+  - PROCESS-NAME,com.mybank.android.phone #网商银行
+  - PROCESS-NAME,com.mymoney #随手记-记账就用随手记
+  - PROCESS-NAME,com.myrbs.mynews #涪江观察
   - PROCESS-NAME,com.myxianwen.nanguozaobao #南国早报
-  - PROCESS-NAME,com.nbcb.tmsmobile #财资大管家
-  - PROCESS-NAME,com.nblae.muyuren #牧渔人
-  - PROCESS-NAME,com.neewer.flash #NEEWER Flash
-  - PROCESS-NAME,com.netease.cloudmusic #网易云音乐-数亿免费音乐畅听
-  - PROCESS-NAME,com.netease.uuremote #UU远程-流畅可靠，就是好用
-  - PROCESS-NAME,com.netgamebox.appbox #顽皮兔-探索地图资源
-  - PROCESS-NAME,com.newbay.uband #uBand
+  - PROCESS-NAME,com.nade.ownerride #顺风车司机版
+  - PROCESS-NAME,com.naga.koudaixinshi #口袋心事
+  - PROCESS-NAME,com.naitu.milkrabbit #奶兔交友-有趣的人都在这
+  - PROCESS-NAME,com.nandu #南都N视频
+  - PROCESS-NAME,com.nange.livenote #LiveNote-翻页相册和动态手帐
+  - PROCESS-NAME,com.nas.manager #NAS管家-轻松管理你的NAS设备
+  - PROCESS-NAME,com.naxiemolv.tv.tv01 #VoyaGO-旅行规划记录打卡分享
+  - PROCESS-NAME,com.nbbank #宁波银行
+  - PROCESS-NAME,com.nbytxx.jcx #壹食吾优
+  - PROCESS-NAME,com.netease.godlikelite #网易大神极速版
+  - PROCESS-NAME,com.neusoft.app.beijingdaily.phone #北京日报
+  - PROCESS-NAME,com.newband.newband_app #牛班
+  - PROCESS-NAME,com.newhope.jxczpt.run #集鲜采猪-客户版
   - PROCESS-NAME,com.newsgd.gdtoday.app #South
-  - PROCESS-NAME,com.newsundial.subwayalarm #北地闹-2026北京地铁到站提醒
-  - PROCESS-NAME,com.newtutorabc.tutorglobal.cn #New TutorABC 新麦奇好学
-  - PROCESS-NAME,com.newwei.community #逸合居-别墅工作台
-  - PROCESS-NAME,com.next.gj #匠猫师傅
-  - PROCESS-NAME,com.niagooo.bump #碰场
-  - PROCESS-NAME,com.ningjiezuqiu.app #凝结足球
-  - PROCESS-NAME,com.niufund.tec #牛基-学员版
-  - PROCESS-NAME,com.njh.biubiu #biubiu加速器-畅玩全球
-  - PROCESS-NAME,com.njlingshi.photo #轻相册-相册整理/相似照片
-  - PROCESS-NAME,com.njnhb.odunahuo #火车票高铁票价查
-  - PROCESS-NAME,com.njxingchi.gyzb.android #光影Live
+  - PROCESS-NAME,com.newskyer.draw #享做笔记-闪卡思维导图
+  - PROCESS-NAME,com.newsweekly.livepi #新周刊
+  - PROCESS-NAME,com.nextai.ecloud #医健宝-全国人民的健康掌中宝
+  - PROCESS-NAME,com.nfdaily.nfplus #南方Plus
+  - PROCESS-NAME,com.nikawal.k12ai.android #早点学
+  - PROCESS-NAME,com.nineck.chatmatch #聊搭搭
+  - PROCESS-NAME,com.ninepoch.schedule #排班时光-轮班排班班次闹钟提醒
+  - PROCESS-NAME,com.ninexiu.sixninexiu #九秀直播-附近单身美女直播
+  - PROCESS-NAME,com.ningjiadi.app #宁嘉迪大数据
+  - PROCESS-NAME,com.niuguwang.stock #牛股王股票
+  - PROCESS-NAME,com.njxug.cxinji #澄心纪
+  - PROCESS-NAME,com.njxyxc.rongsheng #绒声
   - PROCESS-NAME,com.nnjkchif.vbzokrbc #小球轻运动-你的专业轻运动搭子
   - PROCESS-NAME,com.noetix.minihead.control #MoonBuzz
   - PROCESS-NAME,com.norlong.daijimi #Daijimi
+  - PROCESS-NAME,com.northfarm.earthworm #蚯蚓农服-农业人专属资讯平台
+  - PROCESS-NAME,com.novastar.pingboss #屏老板
   - PROCESS-NAME,com.novel.bailing #百灵-Epub 电子书阅读器
-  - PROCESS-NAME,com.npayxrms.agent #小融秘书
-  - PROCESS-NAME,com.nuoyun.nyliveuser #诺云用户版
-  - PROCESS-NAME,com.nxin.sc.zjs #国家生猪市场
-  - PROCESS-NAME,com.office998.simpleRent #点点租办公室租赁系统
-  - PROCESS-NAME,com.omr.beauty #OMR Beauty
-  - PROCESS-NAME,com.ondivip.spectrometer #ONDE光疗仪软件
-  - PROCESS-NAME,com.onews.wozaihuoshan #我在霍山
+  - PROCESS-NAME,com.nsmetro.shengjingtong #盛京通
+  - PROCESS-NAME,com.nucarf.freight #牛卡福货主-发货管油 ETC 服务
+  - PROCESS-NAME,com.nxbeikekj.onlinecarTravel #贝壳商旅
+  - PROCESS-NAME,com.nxy.sc #个人手机银行
+  - PROCESS-NAME,com.oa8000.spirit.android_910 #小天精灵
+  - PROCESS-NAME,com.oceanus.otr #O-Trial PRO
+  - PROCESS-NAME,com.ogctbz.qsmlhue #货车司机拉货
+  - PROCESS-NAME,com.oin.multix #影分身-应用分身多开连点器
+  - PROCESS-NAME,com.olwq.zxyb #稚禧迎宝
+  - PROCESS-NAME,com.onelap.bls.dear #顽鹿运动-专业骑行运动平台
   - PROCESS-NAME,com.only.reot.teacher #口袋家教老师
-  - PROCESS-NAME,com.onsr.cosmetology #ONSR
-  - PROCESS-NAME,com.ooquanquan.ruidonglianda #默右-年轻人的社交圈，相遇视界
-  - PROCESS-NAME,com.openveritas.med #灵杏源-OpenVeritas医学AI助手
-  - PROCESS-NAME,com.ophone.reader.ui #咪咕悦看-免费小说免广告看短剧
-  - PROCESS-NAME,com.oriflame.china.superapp #移动欧瑞莲
-  - PROCESS-NAME,com.orvibo.homemate #智家365
-  - PROCESS-NAME,com.oseasy.emp_mobile #噢易通
-  - PROCESS-NAME,com.owxo.plpmy #漂流瓶密语-同城附近陌生人聊天
+  - PROCESS-NAME,com.onlythis.oneleaf #一叶单词-让背词有点意思
+  - PROCESS-NAME,com.oopsbook.oopsbook #oopsbook-oopsbook
+  - PROCESS-NAME,com.oranka.olaveil #Olaveil
+  - PROCESS-NAME,com.ordieat.app #饭无忧
+  - PROCESS-NAME,com.ottai.tag #欧态健康
   - PROCESS-NAME,com.pacemateai.pacemate #PaceMate
-  - PROCESS-NAME,com.pagzone.sonavi #润物无声-用手机拓展您的听力
-  - PROCESS-NAME,com.paiba.app000004 #市值风云-买股之前搜一搜
-  - PROCESS-NAME,com.palfish.junior #伴鱼少儿
-  - PROCESS-NAME,com.palfish.reading.camp #伴鱼阅读营
-  - PROCESS-NAME,com.parknfly.client #泊安飞商家版
-  - PROCESS-NAME,com.pawtrace.pawtrace #爪遇
-  - PROCESS-NAME,com.pbajhiwt.inzrrvin #同城骑手闪电达
+  - PROCESS-NAME,com.paixushepxs.app #拍叙社
+  - PROCESS-NAME,com.pangbupang.android #胖不胖-商品拍照识别
+  - PROCESS-NAME,com.pantum.mobileprint #奔图打印
+  - PROCESS-NAME,com.panzhihua.ride #便集骑手
+  - PROCESS-NAME,com.parallel.odyssey #猫箱
+  - PROCESS-NAME,com.pbdsqlxn.blghz #货车司机版
+  - PROCESS-NAME,com.pdmi.binhai.media #津滨海
   - PROCESS-NAME,com.pdmi.guangzhou.media #广州日报
-  - PROCESS-NAME,com.pearcook.app #梨厨房
   - PROCESS-NAME,com.pearson.lelstudent #朗文家-儿童原版英语
-  - PROCESS-NAME,com.pelbs.book1078 #小学英语同步
-  - PROCESS-NAME,com.pelbs.book1079 #初中语文同步
-  - PROCESS-NAME,com.pelbs.book1081 #初中英语同步
+  - PROCESS-NAME,com.pelbs.book1034 #一年级语文上册
+  - PROCESS-NAME,com.pelbs.book1096 #AI英语老师
+  - PROCESS-NAME,com.pelbs.book1101 #高二英语点读
   - PROCESS-NAME,com.pengyiteng.dywanxiang #斗芋万象
-  - PROCESS-NAME,com.perfectworld.chengjia #成家相亲
-  - PROCESS-NAME,com.pet.jcwl #家宠物联
-  - PROCESS-NAME,com.picbling.picbling #拾光盒子
-  - PROCESS-NAME,com.picnote.bai #小白记账
-  - PROCESS-NAME,com.pingan.carowner #平安好车主-奔赴车主美好生活
-  - PROCESS-NAME,com.pinlor.tingdian #听典英语-用电影突破听力口语
+  - PROCESS-NAME,com.pennycooking.penny_cooking_client #Penny私厨-记录菜谱灵感
+  - PROCESS-NAME,com.peopleapp.en #People&#39;s Daily
+  - PROCESS-NAME,com.Philips.coolhome #飞利浦空调
+  - PROCESS-NAME,com.phoenix.read #红果免费短剧
+  - PROCESS-NAME,com.piaxiya.app #戏鲸
+  - PROCESS-NAME,com.pingan.aftercarmarket #平安好伙伴
+  - PROCESS-NAME,com.pingbanche.renche #仁车
+  - PROCESS-NAME,com.pinshunla.siji #拼顺拉司机
   - PROCESS-NAME,com.piqiuxiang.app #皮球巷
-  - PROCESS-NAME,com.pixel.caiji #彩姬云电脑-菜机变大神手机玩3A
-  - PROCESS-NAME,com.pmz.ckmp #创客码牌
-  - PROCESS-NAME,com.pollykann #小鹦看看
-  - PROCESS-NAME,com.preference.driver #携程司导端
-  - PROCESS-NAME,com.project.aimotech.printmaster #小标打印
-  - PROCESS-NAME,com.pukanghealth.taiyibao #太医保
-  - PROCESS-NAME,com.pupumall.customer #朴朴超市-30分钟快送
-  - PROCESS-NAME,com.pxidiot.bike.pxidiot_toc_app #品向智行
-  - PROCESS-NAME,com.pyq.yoi #yoi-超人气 ins 轻修图
-  - PROCESS-NAME,com.qd.eic.kaopei #启德i备考
-  - PROCESS-NAME,com.qdride.driver #琴岛e行车主
-  - PROCESS-NAME,com.qdssehee.jhuohuggjhhioom #熙彤吉宝
-  - PROCESS-NAME,com.qeyuan.app #启元健康平台
-  - PROCESS-NAME,com.qhqunyin.bendazi #本搭子-你的剧本杀搭子
-  - PROCESS-NAME,com.qiandaizi.advertisement #钱袋子广告
-  - PROCESS-NAME,com.qiangliang.videocaptureframescreenshot #视频抽帧
-  - PROCESS-NAME,com.qiangungun #中欧财富
-  - PROCESS-NAME,com.qianjia.app.yxyk #悠享e刻-搭子组局约会交友
-  - PROCESS-NAME,com.qiantuwang #千图网
-  - PROCESS-NAME,com.qianying.camera.china #浅影AI相机-人像出片神器
+  - PROCESS-NAME,com.pku.acematetennis #Acemate
+  - PROCESS-NAME,com.pmm.remember #记得日子
+  - PROCESS-NAME,com.pointone.voca.cn #Voca AI-随时随地练口语
+  - PROCESS-NAME,com.ppdai.loan #拍拍贷借款
+  - PROCESS-NAME,com.ppwfund.pub #公募排排网-基金理财投资平台
+  - PROCESS-NAME,com.ppwfund.wealth #排排网财富-私募投资理财平台
+  - PROCESS-NAME,com.programming.cnplay #图形化编程-趣味编程入门
+  - PROCESS-NAME,com.psyone.brainmusic #小睡眠-睡眠监测白噪音助眠冥想
+  - PROCESS-NAME,com.qc_yh #千城到家
+  - PROCESS-NAME,com.qcml.djqjqmk #短剧全集全免看
+  - PROCESS-NAME,com.qdapprn #可拓
+  - PROCESS-NAME,com.qdhaoka.dongyingdi #懂营地-露营地图
+  - PROCESS-NAME,com.qh.tesla #巧虎官方-分龄分版早教儿童启蒙
+  - PROCESS-NAME,com.qianrun.live #心动热播
+  - PROCESS-NAME,com.qiantangke.qtjy #钱堂
   - PROCESS-NAME,com.qianyu.netcasttennis #Netcast Tennis
-  - PROCESS-NAME,com.qiaoxi18.etyzgs #儿童益智故事
+  - PROCESS-NAME,com.qiaosu.cloud_sharing #云享传
   - PROCESS-NAME,com.qidian.QDReader #起点读书-看小说漫画读听书神器
-  - PROCESS-NAME,com.qieplanet.mobile #启俄星球
-  - PROCESS-NAME,com.qilian.ai.app #获客源-找客源找客户拓客
-  - PROCESS-NAME,com.qilingchuxing.ebike #骑铃出行
+  - PROCESS-NAME,com.qieplanet.french.android #法语星球
+  - PROCESS-NAME,com.qieplanet.spanish.android #西语星球
+  - PROCESS-NAME,com.qiguangkeji.xypt #妙小白
+  - PROCESS-NAME,com.qihoo.loan #奇富借条-正规贷款平台
+  - PROCESS-NAME,com.qihui.mfly #蜜蜂旅游
+  - PROCESS-NAME,com.qihuo.yinhe #银河期货开户交易
+  - PROCESS-NAME,com.qiling.xinwen #启龄
+  - PROCESS-NAME,com.qimai.zs #企迈数店
+  - PROCESS-NAME,com.qingban.sleep #简负睡眠
   - PROCESS-NAME,com.qingccvalley.yijingbazi #易经八字排盘测算
-  - PROCESS-NAME,com.qingfeng.zhugebazi #诸葛八字排盘-专业排盘工具
-  - PROCESS-NAME,com.qingjing.home.app #擎境生活
-  - PROCESS-NAME,com.qingwa.jianshen #青蛙健身
+  - PROCESS-NAME,com.qingchuangpai.app #轻创派
+  - PROCESS-NAME,com.qingchunshidai.xxx #喜喜萧
+  - PROCESS-NAME,com.qingleban.qlb #青乐伴
+  - PROCESS-NAME,com.qingniu.plus #轻牛健康
   - PROCESS-NAME,com.qingyuo.lime #青柠机
+  - PROCESS-NAME,com.qisemiyun.ai.super.agent #七色米数字员工-开单一句话办
+  - PROCESS-NAME,com.qiuyinmesapp #蚯蚓未来
+  - PROCESS-NAME,com.qiwenjinri.tianqitq #今日天气预报
   - PROCESS-NAME,com.qiyanc.yirisancan #一日三餐
-  - PROCESS-NAME,com.qizhi.daily #施工日志
+  - PROCESS-NAME,com.qiyi.radar #期弈雷达
+  - PROCESS-NAME,com.qjing.xjing #玄境AI
   - PROCESS-NAME,com.qlyjtec.dastantv #Dastan
-  - PROCESS-NAME,com.qmhd.dddjmf.yydr #抖抖短剧免费
-  - PROCESS-NAME,com.qmhd.ysdqkmf.drkk #影视大全看免费
-  - PROCESS-NAME,com.qmwl.yizao #一早-每天都有新剧！
-  - PROCESS-NAME,com.qpinrvz.xhtbsi #私人精品影片播放器
+  - PROCESS-NAME,com.qmxdata.stock #启明星股票-帮股民少亏多盈
   - PROCESS-NAME,com.qq.reader #QQ阅读
+  - PROCESS-NAME,com.qrtqybzst.tools #7日天气预报准时通-精准天气预报
   - PROCESS-NAME,com.quhui.changkan.news #趣惠畅看
+  - PROCESS-NAME,com.Qunar #去哪儿旅行
   - PROCESS-NAME,com.qunbai.shortplay #裙摆
-  - PROCESS-NAME,com.quyuanai.aiongeo #趣猿GEO-AI搜索诊断优化平台
-  - PROCESS-NAME,com.qyh.psdqaaa #评书大全
-  - PROCESS-NAME,com.qyrobot.cleaner #齐元机器人
-  - PROCESS-NAME,com.qyt.songguo #松果云商
-  - PROCESS-NAME,com.rabbit.seat.rabbit_seat_app #两只兔子
+  - PROCESS-NAME,com.quyuewanty.app #趣约玩
+  - PROCESS-NAME,com.qwge.plat #到了蛙
+  - PROCESS-NAME,com.qwge.storestaff #到了蛙店员
   - PROCESS-NAME,com.readify.app.cn #悦读AI-全能听书神器Readify
   - PROCESS-NAME,com.readunion.ireader #息壤阅读
-  - PROCESS-NAME,com.realtimebeidou.satnav #实时地图卫星导航
-  - PROCESS-NAME,com.redrcd.ylxf #云岭先锋
-  - PROCESS-NAME,com.reemoon.cloud #绿萌云
-  - PROCESS-NAME,com.renrenyou.tegang #特岗教师易题库
-  - PROCESS-NAME,com.rhsy.prod #融汇数易
-  - PROCESS-NAME,com.rhythm.dance.gz #古筝世界-古筝爱好者的世界
-  - PROCESS-NAME,com.richeal.lumio #Lumio-相册整理新范式
-  - PROCESS-NAME,com.rjiang.zjzsq #证件照神器
-  - PROCESS-NAME,com.rjt.olmedical.docter.app.android #镕聚堂互联网医院医生端
-  - PROCESS-NAME,com.rjt.olmedical.hospital.app.android #镕聚堂互联网医院
-  - PROCESS-NAME,com.rlhc.clivia #i长春
-  - PROCESS-NAME,com.rncik.zmbreq #RoastSpeak
-  - PROCESS-NAME,com.rockets.chang #唱鸭-弹唱说唱
+  - PROCESS-NAME,com.renrendai.haohuan #好分期
+  - PROCESS-NAME,com.risenb.big.doctor #能康大医生
+  - PROCESS-NAME,com.rizhao.vcompress #视频压缩器
+  - PROCESS-NAME,com.rjiang.mtjktk #摩托驾考题库
+  - PROCESS-NAME,com.rong360.app #融360
+  - PROCESS-NAME,com.rrpggin.lsjxmf #铃声精选免费
+  - PROCESS-NAME,com.rs.hbqyt.cn #采药仓
+  - PROCESS-NAME,com.rs.huaxuyaoye.com #华旭药业
+  - PROCESS-NAME,com.rsjitcm.doctor #榕树家医生端
+  - PROCESS-NAME,com.rsjitcm.pharmacist #榕树家药师端
+  - PROCESS-NAME,com.rskj.rszz #融思智造云
   - PROCESS-NAME,com.ruanmei.ithome #IT之家-快速全面客观的科技资讯
-  - PROCESS-NAME,com.ruisi.mall #潜越
   - PROCESS-NAME,com.ruling.knowlili.app #哩里
-  - PROCESS-NAME,com.runfox.english.schoolliving #小狐狸ABC-儿童英语启蒙
-  - PROCESS-NAME,com.rushixinapp #如是心
-  - PROCESS-NAME,com.rv2go.rvlife #房车生活家
-  - PROCESS-NAME,com.rykj.riyizhaofang #日宜找房
-  - PROCESS-NAME,com.rzbank.zhihuijia #智惠e家
-  - PROCESS-NAME,com.saidou.aiva.life #AIVA Life
-  - PROCESS-NAME,com.saiyou.wujiaxinli #倾伴心理-专业情感心理倾诉平台
-  - PROCESS-NAME,com.sankuai.meituan.meituanwaimaibusiness #美团外卖商家版
-  - PROCESS-NAME,com.sanmaoyou123.sanmaoyou123 #三毛游全球景点讲解语音导游
-  - PROCESS-NAME,com.sanshi.assets #合肥住房
+  - PROCESS-NAME,com.run.yoga #卡鼓点跳舞-动感减肥燃脂操舞
+  - PROCESS-NAME,com.ruqi.driver #如祺车主
+  - PROCESS-NAME,com.rxtdv.app #道影
+  - PROCESS-NAME,com.safeluck.life #安安车生活
+  - PROCESS-NAME,com.sangame.quhe #曲合-期货行情资讯数据看盘软件
   - PROCESS-NAME,com.sansi123.wenshi #问柿三思-问事关系分析生活决策
   - PROCESS-NAME,com.scenesocial.scene_social #见面再说
-  - PROCESS-NAME,com.scjinmaoid.wddp #舞蹈对拍
-  - PROCESS-NAME,com.scjy.piano.jinyin #烬音钢琴模拟器
-  - PROCESS-NAME,com.sctvcloud.xiangjian #香见
-  - PROCESS-NAME,com.sdcarcity.cc #车城CC
-  - PROCESS-NAME,com.sdsport.client #赛点体育
-  - PROCESS-NAME,com.seewell.leasing.bclstarry #首创和园
-  - PROCESS-NAME,com.sence.runwoo #润物健康
-  - PROCESS-NAME,com.sensemobile.action #Kapi相机
-  - PROCESS-NAME,com.sesame.fun #芝麻体育
-  - PROCESS-NAME,com.seven.touchflow #触控助手
+  - PROCESS-NAME,com.sctv.scfocus #四川观察
+  - PROCESS-NAME,com.sdmuhua.oa #沐小华
+  - PROCESS-NAME,com.sdu.didi.gsui #滴滴车主-滴滴出行官方司机注册
+  - PROCESS-NAME,com.seerlah.remocamera #Remo复古相机
+  - PROCESS-NAME,com.sencent.dm #达咩-玩到一起，聊成朋友
+  - PROCESS-NAME,com.senguang.yuliaotwo #欲聊
   - PROCESS-NAME,com.sevenplus.chinascience #科普中国
-  - PROCESS-NAME,com.shanbay.brainbay #脑力湾-每天10分钟，科学练脑
+  - PROCESS-NAME,com.sfic.saas.merchant #丰食商家端
+  - PROCESS-NAME,com.sgs.next #顺丰小哥
   - PROCESS-NAME,com.shanbay.news #扇贝阅读
-  - PROCESS-NAME,com.shangfang.gylm #高佣联盟
-  - PROCESS-NAME,com.shanghaiqutaoli.travel #指北旅行-个性化定制旅游攻略
+  - PROCESS-NAME,com.shanhaikongjian.tangram.notebook #地图日记
   - PROCESS-NAME,com.shankevpn.accelerator #闪客加速器
-  - PROCESS-NAME,com.shanxiao.property #山小智居
   - PROCESS-NAME,com.shanxiao.propertystaff #山小管家
-  - PROCESS-NAME,com.shanxiaowei.aes #善小维
-  - PROCESS-NAME,com.shanxidaily.activity #山西日报
+  - PROCESS-NAME,com.shaodongjia.littlecomma.douhao #逗号-用小任务记录生活
   - PROCESS-NAME,com.shark.jizhang #鲨鱼记账
-  - PROCESS-NAME,com.shb.dau #搭游电竞
-  - PROCESS-NAME,com.shcspet.pet #Petverses
-  - PROCESS-NAME,com.shengtanhui #省探惠生活
-  - PROCESS-NAME,com.shhxzq.ztb #甬兴涨停宝
-  - PROCESS-NAME,com.shhy.health #护佑健康
-  - PROCESS-NAME,com.shidegroup.eshop #世德e购
+  - PROCESS-NAME,com.sharkbookstore.shopapp #鲨鱼书店
+  - PROCESS-NAME,com.shengbomingxiang.app #颂钵冥想
+  - PROCESS-NAME,com.shengsuan.fjyx #久久觅
   - PROCESS-NAME,com.shidianguji.android #识典古籍
-  - PROCESS-NAME,com.shijiexiangxian.mola #Mola相机-AI 构图 &middot; 实时调色
+  - PROCESS-NAME,com.shimao.wechat #诉立核
+  - PROCESS-NAME,com.shineyie.aijianji #爱剪辑
+  - PROCESS-NAME,com.shinyv.zhtx #佤的泰兴
+  - PROCESS-NAME,com.shizhuang.duapp #得物-得到美好事物
+  - PROCESS-NAME,com.shlxy.zxsmb #掌心扫描宝
   - PROCESS-NAME,com.shouchong.mianmian #棉棉
-  - PROCESS-NAME,com.shoujiduoduo.ringtone #铃声多多-免费手机铃声设置
-  - PROCESS-NAME,com.showself.ui #秀色直播
-  - PROCESS-NAME,com.shsyy.mfwkbf #悟空播放
+  - PROCESS-NAME,com.shsz.qjqlgj #全净清理管家
   - PROCESS-NAME,com.shuaiche.erp #帅车严选助手
-  - PROCESS-NAME,com.shucheng.xiaobaobao #销报报
-  - PROCESS-NAME,com.shuer.ykblapp #医考部落
-  - PROCESS-NAME,com.shuer.zhuzhiapp #主治医师
-  - PROCESS-NAME,com.shunyiyouxuan.ashop #顺意优选
-  - PROCESS-NAME,com.shwtl.dzdkxj.dos #蛋仔打卡相机
-  - PROCESS-NAME,com.shwtl.sjrllhl.dos #四季日历老黄历
-  - PROCESS-NAME,com.shwtl.wnlhltl.dos #萬年历老黄历通历
-  - PROCESS-NAME,com.shwtl.zzgjzdc.dos #掌中公交准点查
-  - PROCESS-NAME,com.shxs.lvpaiai #旅拍AI
+  - PROCESS-NAME,com.shuanyun.app.driver #卡运鸿司机端
+  - PROCESS-NAME,com.shuer.hushiapp #护师
+  - PROCESS-NAME,com.shuer.yaoshiapp #药师壹题库
+  - PROCESS-NAME,com.shufa.dictionary #书法字典-集字字典
+  - PROCESS-NAME,com.shuqu.banyan #榕树贷款
+  - PROCESS-NAME,com.shwatch.news #上观新闻
+  - PROCESS-NAME,com.shzhs.msb #面试帮-线上面试好帮手
+  - PROCESS-NAME,com.simuwang.ppw #私募排排网-基金投资理财软件
   - PROCESS-NAME,com.sinday.competition.network #极赛X
-  - PROCESS-NAME,com.singtown.home #星瞳家庭
-  - PROCESS-NAME,com.sinyee.kindergarten.shell.pad #幼师贝壳HD
+  - PROCESS-NAME,com.sineng.distributed #上能云
+  - PROCESS-NAME,com.sinyee.babybus.recommendapp #宝宝巴士-宝宝巴士官方启蒙平台
   - PROCESS-NAME,com.siqianginfo.playlive #街机秀
+  - PROCESS-NAME,com.sisenote.app #四色笔记-四色笔记法
   - PROCESS-NAME,com.sixuetech.opern #微歌谱-方便易用的歌谱APP
-  - PROCESS-NAME,com.siyi.danren #旦人养生-中医养生
-  - PROCESS-NAME,com.siyu.youxin #有幸相伴
   - PROCESS-NAME,com.sj56.why #我好运
-  - PROCESS-NAME,com.skg.paint #畅画-绘画填色涂色
-  - PROCESS-NAME,com.slapp.cn #顺路约车乘客端
+  - PROCESS-NAME,com.sjfc.mgwinput #蒙文语音输入法
+  - PROCESS-NAME,com.skyplatanus.crucio #快点阅读
   - PROCESS-NAME,com.slicejobs.chalibaocuser #查理宝
-  - PROCESS-NAME,com.slsq.shb #蒜来蒜去收货版
+  - PROCESS-NAME,com.slkj.paotui.customer #UU跑腿
+  - PROCESS-NAME,com.slkj.shilu #食禄商家
+  - PROCESS-NAME,com.slkj.sluser #食禄
   - PROCESS-NAME,com.smallyin.oneiromancy #周公解梦免费-星座运势
-  - PROCESS-NAME,com.smcphotograph.mccount #拍照计数专家
-  - PROCESS-NAME,com.smcphotograph.mcmeasure #拍照测距专家
+  - PROCESS-NAME,com.smart.app.jijia.new.FocusToday #今日看点-今日焦点
+  - PROCESS-NAME,com.smart.app.jijia.worldStory #早闻天下事
+  - PROCESS-NAME,com.smart.app.jijia.xin.excellentWeather #极佳天气-精准播报
+  - PROCESS-NAME,com.smart.app.jijia.xin.todayBigLook #今日大字看
+  - PROCESS-NAME,com.smart.app.jijia.xin.todayGoodPlayer #今日好看
+  - PROCESS-NAME,com.smart.app.jijia.xin.todayNews #今日快闻
+  - PROCESS-NAME,com.smart.app.jijia.xin.youthWorldStory #早闻天下
+  - PROCESS-NAME,com.smart.app.zhangtu.largeFontLookWorld #大字看天下
+  - PROCESS-NAME,com.smart.app.zhangzhong.everyMorningReader #每日早看
+  - PROCESS-NAME,com.smart.app.zhangzhong.light.todayNews #今日快闻极速版
+  - PROCESS-NAME,com.smart.app.zhangzhong.todayInfoBiggerCharacter #今日快闻超大字版
+  - PROCESS-NAME,com.smart9999.app #宝算通
   - PROCESS-NAME,com.smilelinked.cloud #笑领
   - PROCESS-NAME,com.smxhaoyan.fcparty #肥猫派对
-  - PROCESS-NAME,com.snue.xzjd #禧至驾到
+  - PROCESS-NAME,com.smzdm.client.android #什么值得买
   - PROCESS-NAME,com.sobey.cloud.view.jiangxi #今视频
+  - PROCESS-NAME,com.sobey.kanqingdao #蓝睛
+  - PROCESS-NAME,com.social.orxx #他言-年轻人的兴趣同好社区
   - PROCESS-NAME,com.softbest1.mall.android #酒便利
-  - PROCESS-NAME,com.sohu.mobile #搜狐网
-  - PROCESS-NAME,com.sohu.sohuvideo #搜狐视频-关注流美剧短剧漫剧
-  - PROCESS-NAME,com.sohu.tv #搜狐视频Pad-关注流美剧短剧漫剧
-  - PROCESS-NAME,com.solink.solink #Solink-个性化你的速凌电机
-  - PROCESS-NAME,com.sondo.music.video.ai #Sondo AI
-  - PROCESS-NAME,com.songxi.app #松息
-  - PROCESS-NAME,com.sotd.thirtywater #万能修改水印相机
-  - PROCESS-NAME,com.soyoung.chiyan.medicalcheck #新氧青春-新氧自营的轻医美连锁
+  - PROCESS-NAME,com.softsense.heart #心小护
+  - PROCESS-NAME,com.sohu.inputmethod.sogou #搜狗输入法
+  - PROCESS-NAME,com.sohu.newsclient #搜狐新闻
+  - PROCESS-NAME,com.sonka.laya #声咖
   - PROCESS-NAME,com.spherely.tennis #小球圈
-  - PROCESS-NAME,com.srcb.pmbank #上海农商银行
   - PROCESS-NAME,com.ss.android.article.lite #今日头条极速版
   - PROCESS-NAME,com.ss.android.article.news #今日头条
-  - PROCESS-NAME,com.ss.android.ugc.aweme.lite #抖音极速版
-  - PROCESS-NAME,com.ss.android.ugc.live #抖音火山版
+  - PROCESS-NAME,com.ss.android.article.video #西瓜视频
+  - PROCESS-NAME,com.ss.android.auto #懂车帝
+  - PROCESS-NAME,com.ss.android.spark #随变
+  - PROCESS-NAME,com.ss.android.ugc.aweme #抖音
+  - PROCESS-NAME,com.ss.android.ugc.sicily_cm #可颂
   - PROCESS-NAME,com.ssd.jinxiao #劲宵
-  - PROCESS-NAME,com.ssweb.shixu #拾序-麦序助手
+  - PROCESS-NAME,com.sslite.yan #焕颜计划
   - PROCESS-NAME,com.sszcp8.redorder #166体育
   - PROCESS-NAME,com.star.zitianjipanapp #天机紫微斗数
-  - PROCESS-NAME,com.streetmoment.mobile #市井拾光
-  - PROCESS-NAME,com.suteng.zzss480 #趣拿
-  - PROCESS-NAME,com.suzhoubank.countybank #东吴村镇银行
-  - PROCESS-NAME,com.svcrrmm.wfmyh #免费短剧快赚钱
-  - PROCESS-NAME,com.sweetlovemall.app #甜爱精品商城
-  - PROCESS-NAME,com.sww.asp #爱饰拍
-  - PROCESS-NAME,com.sx.xuquai #叙曲-AI音乐社区
-  - PROCESS-NAME,com.sxmd.tornado #农卷风
+  - PROCESS-NAME,com.starbucks.cn #星巴克
+  - PROCESS-NAME,com.startlink.bonjour #Bonjour-科技与艺术社区
+  - PROCESS-NAME,com.stay.nightwa #记工时加班
+  - PROCESS-NAME,com.stedlite.and #轻续-让坚持减重更容易
+  - PROCESS-NAME,com.suda.yzune.wakeupschedule #WakeUp课程表-超级好用的课程表
+  - PROCESS-NAME,com.suishoufang.suishoufang #随手放
+  - PROCESS-NAME,com.suji.wmjz #记账一本通
+  - PROCESS-NAME,com.sun.moon.weather #必准天气-天气预报天天看
+  - PROCESS-NAME,com.sunseam.sIndustry #塑胶工业-买卖塑料机械设备配件
+  - PROCESS-NAME,com.sunward.jackdrill #矿岩互联-施工信息化
+  - PROCESS-NAME,com.sup.android.superb #皮皮虾
+  - PROCESS-NAME,com.supercloud.education.cschool #超级云校
+  - PROCESS-NAME,com.supersendcustomer #开始送
+  - PROCESS-NAME,com.suyanapps.metronome #知音节拍器-乐器节奏训练考级
+  - PROCESS-NAME,com.sweet.sweetshot #甜拍-抠图视频制作
+  - PROCESS-NAME,com.sxm.farpoolcar #拼车
+  - PROCESS-NAME,com.sxm.yiwei #一喂顺风车
   - PROCESS-NAME,com.sxwz.rccar #云驭机车
   - PROCESS-NAME,com.sxyxy.appname #消语
-  - PROCESS-NAME,com.syai.sy #速影AI-seedance2.5影视级视频
+  - PROCESS-NAME,com.syb.doc #上医帮
   - PROCESS-NAME,com.sydianjing #SY电竞
-  - PROCESS-NAME,com.syey.songshucd #松鼠畅读极速版
-  - PROCESS-NAME,com.synxure.live #SYNXURE
+  - PROCESS-NAME,com.symigu.migu #城乡觅谷
   - PROCESS-NAME,com.system.android.weather #安果天气预报-每天必看
-  - PROCESS-NAME,com.sytgf.rxljq #融小鹿借钱-贷款平台
-  - PROCESS-NAME,com.sytgf.syjq #顺意借钱-优质贷款借款平台
-  - PROCESS-NAME,com.sytgf.wjjq #稳借借钱-现金分期贷款APP
-  - PROCESS-NAME,com.sytgf.xjq #现借钱-优质贷款平台
-  - PROCESS-NAME,com.syyhis.pharmacy #诊小云医生端
-  - PROCESS-NAME,com.szelk.ledlamppro #宝莲灯pro
-  - PROCESS-NAME,com.szhc.customer #智慧醇
-  - PROCESS-NAME,com.szjlc.mobile #嘉立创下单助手-PCB就用嘉立创
+  - PROCESS-NAME,com.sythrt.guangzhenjingyingcamera #光帧镜影照相机
+  - PROCESS-NAME,com.sythrt.mingyibofanyi #明译博翻译
+  - PROCESS-NAME,com.syz.seeapp #SEE智慧外语
+  - PROCESS-NAME,com.szdbi.dkhealth #XJ Ring
   - PROCESS-NAME,com.szjztech.ringconn #RingConn 健康
-  - PROCESS-NAME,com.szkingdom.mobilephone.gphone #融通定投宝-融通基金
-  - PROCESS-NAME,com.szxiaoma.xingbo #行泊智能体
-  - PROCESS-NAME,com.szy.gamemorphvox #变声吧-变声器
-  - PROCESS-NAME,com.tairex.AgentHospitalApp #紫荆智康AI医院
-  - PROCESS-NAME,com.tal.epic #Epic Reading
+  - PROCESS-NAME,com.szzID74C4CB #导游带团助手
+  - PROCESS-NAME,com.t3go.driver #T3车主
+  - PROCESS-NAME,com.taikang.tkdoctor #泰康医生
+  - PROCESS-NAME,com.taiwu.find #太平洋房屋-买卖二手房新房租房
+  - PROCESS-NAME,com.talvtech.talv #他律
   - PROCESS-NAME,com.tangguanzi.comic #糖罐漫画
-  - PROCESS-NAME,com.tangshi.kids #唐诗三百首儿童版APP
+  - PROCESS-NAME,com.tangram.imprint #鱼丸水印相机
+  - PROCESS-NAME,com.tanle.app #探乐
+  - PROCESS-NAME,com.tanyu.me #探遇漂流瓶-同城聊天约会交友
+  - PROCESS-NAME,com.tanyun.lzpxfgj #老照片修复工具
+  - PROCESS-NAME,com.tanyun.tsxnld #脱身虚拟来电
+  - PROCESS-NAME,com.taobao.etao #一淘
   - PROCESS-NAME,com.taobao.idlefish #闲鱼-上闲鱼，赚一笔
-  - PROCESS-NAME,com.taoqiyou.tqdj #淘气电竞-三角洲纯绿护航
-  - PROCESS-NAME,com.tarot.ai.android #塔罗气泡-塔罗占卜感情事业学业
+  - PROCESS-NAME,com.taobao.taobao #淘宝-万能的淘宝
   - PROCESS-NAME,com.tarot.yuejian #月见-星光为你解惑
-  - PROCESS-NAME,com.taskmessage.app #任信
-  - PROCESS-NAME,com.tcl.ambyuni #Amby Uni
+  - PROCESS-NAME,com.tcyl.master #同程管家
   - PROCESS-NAME,com.teach.drawing.mhl #宝宝爱画画
-  - PROCESS-NAME,com.tebonsc #德邦证券
-  - PROCESS-NAME,com.tech.najiliving #纳吉堪居
+  - PROCESS-NAME,com.temobi.zhibojiangmen #直播江门
   - PROCESS-NAME,com.tencent.djcity #掌上道聚城
-  - PROCESS-NAME,com.tencent.kairos #火龙免费漫剧-领现金
+  - PROCESS-NAME,com.tencent.freemusic #QQ音乐简洁版
+  - PROCESS-NAME,com.tencent.gallerymanager #腾讯相册管家
+  - PROCESS-NAME,com.tencent.gamehelper.smoba #王者营地
+  - PROCESS-NAME,com.tencent.karaoke #全民K歌
+  - PROCESS-NAME,com.tencent.news #腾讯新闻
+  - PROCESS-NAME,com.tencent.phoenix #秒剪-微信官方剪辑工具
+  - PROCESS-NAME,com.tencent.qqmusic #QQ音乐
+  - PROCESS-NAME,com.tencent.ttpic #天天P图
   - PROCESS-NAME,com.tencent.weread #微信读书
-  - PROCESS-NAME,com.tenma.ventures.hongshanyan #红山眼
-  - PROCESS-NAME,com.tenma.ventures.hongshanyanww #Qinkoz
-  - PROCESS-NAME,com.tenma.ventures.hzrmzjjokn #汉中融媒
-  - PROCESS-NAME,com.tenma.ventures.yryborqvrm #宜人宜宾
-  - PROCESS-NAME,com.tennismate.app #网球伴侣
-  - PROCESS-NAME,com.thunder.tv #欢乐歌房
+  - PROCESS-NAME,com.tencent.workbuddy.app #WorkBuddy
+  - PROCESS-NAME,com.tencent.zebra #水印相机
+  - PROCESS-NAME,com.tenma.ventures.gsyikpqin #格桑云
+  - PROCESS-NAME,com.tennisvisual.tennistrack #挥动网球-AI网球剪辑
   - PROCESS-NAME,com.tian.voicechangerpro #萌配音-专业音视频变声配音
-  - PROCESS-NAME,com.tiantongrui.xinghuo.user #明昊星火点餐
-  - PROCESS-NAME,com.timetoraid.lingke #灵可The Link
+  - PROCESS-NAME,com.tianhengyiliao.app #天衡三高
+  - PROCESS-NAME,com.tianji.aquaman #优饮
+  - PROCESS-NAME,com.tiexing #铁行火车票-免押金租车
+  - PROCESS-NAME,com.timeweekly.timefinance #时代财经
   - PROCESS-NAME,com.tipsoon.android #简讯
-  - PROCESS-NAME,com.tj.zgnews #知工
-  - PROCESS-NAME,com.tm.dmkeep #得明健身
-  - PROCESS-NAME,com.tongbuxinshenghuo.tjp #同步新生活-同步鞋业
-  - PROCESS-NAME,com.tongzhuo.goodsai #糖盒
-  - PROCESS-NAME,com.top.thankful.watermark.andorid #水印相框软件-上百款模板
-  - PROCESS-NAME,com.totrial.guanyan #观严
-  - PROCESS-NAME,com.tr.litangbao #理糖宝
-  - PROCESS-NAME,com.tracless.yuyan #雨燕去水印
-  - PROCESS-NAME,com.trainnote.rn #训记-训练计划专家
-  - PROCESS-NAME,com.treasureisland.goods #谷獭社-谷子整理神器
-  - PROCESS-NAME,com.trochi.personal #Fyter
+  - PROCESS-NAME,com.tjrd.aijumprope #AI体感跳绳计数器-跳绳计数打卡
+  - PROCESS-NAME,com.tjrd.nmdx #信鸽短信代发
+  - PROCESS-NAME,com.tlbank #泰隆银行
+  - PROCESS-NAME,com.tmall.wireless #天猫-大牌折上折，下单返2%
+  - PROCESS-NAME,com.tms.shanmei #秦岭云商
+  - PROCESS-NAME,com.to8to.housekeeper #土巴兔装修
+  - PROCESS-NAME,com.to8to.wireless.designroot #设计本
+  - PROCESS-NAME,com.tpyzq.self.mobile.pangu #太平洋证券-太牛
+  - PROCESS-NAME,com.tqstadaph.beiweinavigation #北卫导航
+  - PROCESS-NAME,com.transfar.lytdriver #陆鲸司机
+  - PROCESS-NAME,com.trizen.trio #全诊
+  - PROCESS-NAME,com.trustbridge.mm #信任桥
   - PROCESS-NAME,com.tsdongyouxi.tsgame #懂游戏-1玩游戏特权
-  - PROCESS-NAME,com.tughluq.xatirem #图图相册
-  - PROCESS-NAME,com.tumao.android #途猫-途猫关爱流浪动物
-  - PROCESS-NAME,com.tushi.clocktwo #翻页时钟flip
+  - PROCESS-NAME,com.tswlsz.app #资源振金
+  - PROCESS-NAME,com.tujia.hotel #途家民宿-酒店公寓住宿
   - PROCESS-NAME,com.tushi.ebook #漫画小说阅读器
+  - PROCESS-NAME,com.tutorhao.content #easyukexam
+  - PROCESS-NAME,com.tutupeiban.app #兔兔陪伴
+  - PROCESS-NAME,com.tuwinsmart.tuwin #TUWIN
+  - PROCESS-NAME,com.tuxu.ai #图叙-AI无限画布与图片生成
+  - PROCESS-NAME,com.tuya.smartiot #涂鸦
+  - PROCESS-NAME,com.tuya.smartlifeiot #智能生活
+  - PROCESS-NAME,com.tuyaliuxue.ielts #途鸭雅思-AI口语模考&middot;写作精批
   - PROCESS-NAME,com.twentyfirstcbh.epaper #21财经
-  - PROCESS-NAME,com.twinecode.siftsafe #册安-照片整理与相册清理
-  - PROCESS-NAME,com.twtapp #天文通- 星空星图流星雨、火烧云
-  - PROCESS-NAME,com.tyt.huozhan #特运通货主-工程机械运输平台
+  - PROCESS-NAME,com.ty.tayan #她颜
+  - PROCESS-NAME,com.tyt.chezhu #特运通车主-板车专业找货平台
   - PROCESS-NAME,com.tyzb.qytyxm #好运看球-海量足篮直播
-  - PROCESS-NAME,com.tzl.sikangqmxliayer #私看高清密享player
+  - PROCESS-NAME,com.tzai.keeper #田祖管家版
+  - PROCESS-NAME,com.uanmi.miaojiaccount #熊猫记账-自动记账
   - PROCESS-NAME,com.ubling.app #UBling
-  - PROCESS-NAME,com.ubox.courier #派小橙快递员-派小橙更智能
-  - PROCESS-NAME,com.uccb.mobile #乌鲁木齐银行
+  - PROCESS-NAME,com.uchappy.riddles #中医通-执业中医必备工具之一
+  - PROCESS-NAME,com.ulinkmedia.ai #AI物联圈
   - PROCESS-NAME,com.umaman.laiyifen #来伊份社区购
-  - PROCESS-NAME,com.umetrip.android.msky.app #航旅纵横-民航官方直销平台
+  - PROCESS-NAME,com.umchr.app #桩伞
   - PROCESS-NAME,com.unicgames.garsync #佳速通-35+运动平台同步专家
-  - PROCESS-NAME,com.unus.victor #聪明羽
-  - PROCESS-NAME,com.up.wards #向上户外
+  - PROCESS-NAME,com.unionpay #云闪付
+  - PROCESS-NAME,com.UQCheDrv #友趣安驾-手机传感器测车况
+  - PROCESS-NAME,com.uqdqq.jimywpuj #免费水印相机定位拍照
+  - PROCESS-NAME,com.urit.temperature #优利特测温
+  - PROCESS-NAME,com.uroad.liaoninggst #辽宁高速通
   - PROCESS-NAME,com.ushaqi.fantuan #饭团追书-小说免费看，奖励天天拿
   - PROCESS-NAME,com.ushaqi.zhuishushenqi #追书神器
   - PROCESS-NAME,com.ushaqi.zhuishushenqi.adfree #追书神器免费版
   - PROCESS-NAME,com.ushaqi.zhuishushenqi.jinxiu #甜瓜小说-小说多赚的更多
-  - PROCESS-NAME,com.uupt.uufreight #UU货运
-  - PROCESS-NAME,com.vadauro.highcouturecloth #Vadauro
+  - PROCESS-NAME,com.usstockalpha.app #美港智讯
+  - PROCESS-NAME,com.uxin.usedcar #优信二手车
   - PROCESS-NAME,com.valo.flutter.reader #读不舍手-享受纯粹阅读之旅
   - PROCESS-NAME,com.vanstarlight.xingyuetata #星月塔塔-塔罗牌 &middot; 自我探索
-  - PROCESS-NAME,com.viewhigh.app.integrate.new #医掌宝
-  - PROCESS-NAME,com.virmedi.medLinkAdmin #德美医护
-  - PROCESS-NAME,com.viscentsoft.coolbeat #玩酷电音
-  - PROCESS-NAME,com.vistring.vlogger #说得AI提词器-编拍演剪口播全能
-  - PROCESS-NAME,com.voice.assistant #一寸家
-  - PROCESS-NAME,com.voyawiser.app #iwofly-机票预订与机场接送
-  - PROCESS-NAME,com.vv51.mvbox #VV
-  - PROCESS-NAME,com.vv51.vpian #开心微微
-  - PROCESS-NAME,com.vyou.vcameraclient #盯盯拍
-  - PROCESS-NAME,com.vzan.zhibo #微赞-观看直播
-  - PROCESS-NAME,com.wallstreetcn.news #华尔街见闻
+  - PROCESS-NAME,com.vdroid.smart.dooraccess #Fanvil Link
+  - PROCESS-NAME,com.veinsec.xqx #易课表-超级好用的课程表
+  - PROCESS-NAME,com.vgjump.jump #Jump
+  - PROCESS-NAME,com.vigour.stretch #元气伸展-古法养生锻炼元气满满
+  - PROCESS-NAME,com.violin.tqjy #Violin小提琴校音
+  - PROCESS-NAME,com.vipshop.vswxk #唯享客
+  - PROCESS-NAME,com.virtheart.hostbox #HostBox-随身服务器控制台
+  - PROCESS-NAME,com.voyago.runbeat #RunBeat跑步节拍器-步频训练
+  - PROCESS-NAME,com.vson.smarthome #美意智能
+  - PROCESS-NAME,com.waimaiii.waimaiii #歪麦霸王餐-外卖返利红包超优惠
+  - PROCESS-NAME,com.wallpaper.tide #潮图壁纸
+  - PROCESS-NAME,com.wangxiaobao.iwangke #旺小宝-打造销售智能体组织
+  - PROCESS-NAME,com.wangxutech.picwish #佐糖
   - PROCESS-NAME,com.wangyoumiao.app #忘忧喵
+  - PROCESS-NAME,com.wanju.xiangban #两性乡伴
+  - PROCESS-NAME,com.wanpiao.jiakaoo #驾考金典
   - PROCESS-NAME,com.wantongwang.drummer #鼓咚
-  - PROCESS-NAME,com.wanyuanlove.app #晚缘
-  - PROCESS-NAME,com.warmtool.standrech #安坐伸展-身体放松小工具
-  - PROCESS-NAME,com.wasu.wasuvideoplayer #华数TV
-  - PROCESS-NAME,com.wasu.xmijia #华数i家
-  - PROCESS-NAME,com.weather.jltq #暻览天气
-  - PROCESS-NAME,com.webank.cfa #微众银行企业金融
+  - PROCESS-NAME,com.wanwu.wanwu #万物心选
+  - PROCESS-NAME,com.weatherbigword #天气预报大字版-查看40日天气
+  - PROCESS-NAME,com.weatherforecastnetba #AI天气预报-精准15日天气预报
+  - PROCESS-NAME,com.weatherplus #王牌天气-准准准
   - PROCESS-NAME,com.webhub123.shuifenyue #水分月相机-美分分身
-  - PROCESS-NAME,com.weight.app #称了么
-  - PROCESS-NAME,com.weilan.audioedit #音频转换提取器-音频转换器
-  - PROCESS-NAME,com.weix.file #音乐播放器MP3格式转换-音乐剪辑
-  - PROCESS-NAME,com.weixun.studente_education #唯寻网校
+  - PROCESS-NAME,com.weiapp8.zmfx #最美发型软件
+  - PROCESS-NAME,com.weilai.oldphotorestoration #老照片修复旧照翻新
+  - PROCESS-NAME,com.weilang.meethere #MeetHere-在这里，遇见心动。
+  - PROCESS-NAME,com.weisheng.vvic #搜款网-女装批发
+  - PROCESS-NAME,com.weixin.fengjiangit.dangjiaapp #当家
   - PROCESS-NAME,com.weizhilu.user #未知鹿
-  - PROCESS-NAME,com.wenlv.wenlv_mobile_app #得劲
-  - PROCESS-NAME,com.wenxi.studyNew #助胜未来
-  - PROCESS-NAME,com.wenxingxueyuan.app #领智学苑
   - PROCESS-NAME,com.weparticle.qudougu #趣斗谷
-  - PROCESS-NAME,com.whats.aircraft #winkii
-  - PROCESS-NAME,com.whoyx.health.app.device #卫和健康
+  - PROCESS-NAME,com.whalegame.android.southnote #小南书-聊点好游戏，聊点好玩的
+  - PROCESS-NAME,com.whhykj.jrkq #今日看球
+  - PROCESS-NAME,com.whjk.chaowan #欢乐都市-掌上电玩城
   - PROCESS-NAME,com.whumatrix.hynews #新衡阳
-  - PROCESS-NAME,com.windfox.study #聆狐口语-同步课本&middot;语法&middot;阅读
-  - PROCESS-NAME,com.wisdom.lumi #璐觅Lumi
+  - PROCESS-NAME,com.wihaohao.account #好好记账-自动记账理财记账本
+  - PROCESS-NAME,com.windandrain.facecat #脸猫
+  - PROCESS-NAME,com.windoent.bandaimatch #万代卡牌
+  - PROCESS-NAME,com.winner.metaapp #棉宇宙
+  - PROCESS-NAME,com.witgo.etc #皖美e行
   - PROCESS-NAME,com.withmusical.app #WithMusical
-  - PROCESS-NAME,com.wj.wallet #微博钱包-微博官方生活用钱伙伴
-  - PROCESS-NAME,com.wlkj.bodyguard #咖德安保-海量岗位随便挑
-  - PROCESS-NAME,com.wlnn.tms #通亚物流软件
-  - PROCESS-NAME,com.wlym.cadktb #CAD看图宝
-  - PROCESS-NAME,com.wmjuiidy.vpsxjune #货车司机运货版
+  - PROCESS-NAME,com.wjx.hy_wjxapp #弘洋家校
+  - PROCESS-NAME,com.wl.viran #VIRAN
+  - PROCESS-NAME,com.wlsqej.merchant #未来社区e家商家端
+  - PROCESS-NAME,com.wlwx.bangivf #试管邦-试管婴儿备孕经验分享
+  - PROCESS-NAME,com.wmhsb.removemark #去水印相机
   - PROCESS-NAME,com.wmzy.haitunkk #海豚快看极速版
   - PROCESS-NAME,com.woaiwan.yunjiwan #云即玩
+  - PROCESS-NAME,com.wolf.bluescreen.assistant #绿幕助手
+  - PROCESS-NAME,com.wonderful.miaoyin #妙景
+  - PROCESS-NAME,com.wondertek.paper #澎湃新闻-时政新闻资讯媒体平台
   - PROCESS-NAME,com.woodleaves.read #常读免费小说
-  - PROCESS-NAME,com.work.scs.appname #维观
-  - PROCESS-NAME,com.wsecar.wsjc #万顺叫车
-  - PROCESS-NAME,com.wt.zhiping #梧桐直聘
+  - PROCESS-NAME,com.wooyane.smart #物研智能
+  - PROCESS-NAME,com.wordscon.axe #句子控
+  - PROCESS-NAME,com.woyaou #114票务机票火车票汽车票
+  - PROCESS-NAME,com.woyaou.txair #铁行特价机票-免押租车高铁票
+  - PROCESS-NAME,com.wt.wtkegelsports #凯格尔Go
+  - PROCESS-NAME,com.wtp.wtpilates #普拉提运动-让你体态优雅在线
+  - PROCESS-NAME,com.wucairensheng.tool #舞彩人生
   - PROCESS-NAME,com.wuhanyihe.kumi #酷蜜Live
-  - PROCESS-NAME,com.wykj.onlineexam #助学帮
+  - PROCESS-NAME,com.wuyi.kkk #五一圈
+  - PROCESS-NAME,com.wxmyds.xmy #微颜视频美颜-视频美颜
+  - PROCESS-NAME,com.wyxinsheng.chatPPT #ChatPPT生成-AI一键制作
   - PROCESS-NAME,com.wyzx.passenger #文远出行
+  - PROCESS-NAME,com.wzwh.bzpaipan #问真八字排盘-五柱排盘易经工具
   - PROCESS-NAME,com.x6ygua.app #六爻卦摊
-  - PROCESS-NAME,com.xcj.pet #猫骨头
-  - PROCESS-NAME,com.xcj.question.huanjyxpjs #环境评价工程师百分题库
-  - PROCESS-NAME,com.xczx.txtreader #掌上小说阅读器-小说阅读器
-  - PROCESS-NAME,com.xczx.xxmh #XiuXiu漫画
-  - PROCESS-NAME,com.xdd618.com.xdd #香道滇
-  - PROCESS-NAME,com.xfwy #52车
-  - PROCESS-NAME,com.xhey.xcamera #今日水印相机
-  - PROCESS-NAME,com.xhl.cq #新重庆
-  - PROCESS-NAME,com.xhmedia.miniapp #上海书城
-  - PROCESS-NAME,com.xiachufang #下厨房
+  - PROCESS-NAME,com.xanxjl2.dxbfhft #短信备份恢复通
+  - PROCESS-NAME,com.xanxjl2.syxjqmmfb #水印相机全民免费版
+  - PROCESS-NAME,com.xdds.conscience #润泽园
+  - PROCESS-NAME,com.xenyii.cyblink #电工接线通
+  - PROCESS-NAME,com.xhchuxing.airport #聚量商旅
+  - PROCESS-NAME,com.xheiban.app #小黑板AI
+  - PROCESS-NAME,com.xiaba2.gytt #贵阳新闻
+  - PROCESS-NAME,com.xianfengniao.vanguardbird #先锋鸟-测血糖仪糖尿病血糖记录
   - PROCESS-NAME,com.xiangbaishu.tianyinapp #棠秀
-  - PROCESS-NAME,com.xianglizi.audiotools #小熊音频工具集
-  - PROCESS-NAME,com.xiangqiai.app #皮卡鱼象棋
-  - PROCESS-NAME,com.xiangshangsl.app #向上旅行
+  - PROCESS-NAME,com.xiangcunruanjian.charge #赊账记账
+  - PROCESS-NAME,com.xianglan028.work #道路救援
+  - PROCESS-NAME,com.xiangshi.chudaodao #厨叨叨-AI美食问答与菜谱
+  - PROCESS-NAME,com.xiangsucloud.tuji #兔叽月记
   - PROCESS-NAME,com.xiangtian.pixcake #像素蛋糕-专业级AI修图软件
-  - PROCESS-NAME,com.xianya.xianyalive #98live
+  - PROCESS-NAME,com.xiangyinyaju.app #乡隐雅居
+  - PROCESS-NAME,com.xiaoben.zakj #记账小本-个人家庭生意自动记账
+  - PROCESS-NAME,com.xiaocang.ledger #小仓记账
   - PROCESS-NAME,com.xiaodao.aboutstar #橡子星座-星盘合盘运势助手
-  - PROCESS-NAME,com.xiaohuajiujifenqi.hbyrapp #小花救急分期-小额贷
-  - PROCESS-NAME,com.xiaojinzi.yike.android #一刻记账-简约无广随心记
+  - PROCESS-NAME,com.xiaodou.jz.zs #小兜记账-智能Ai自动记账
+  - PROCESS-NAME,com.xiaofu.changdu.reader #小福常读
   - PROCESS-NAME,com.xiaojukeji.charge #滴滴充电-好找好充
-  - PROCESS-NAME,com.xiaolachuxing.user #小拉出行-打车不用比，小拉真便宜
-  - PROCESS-NAME,com.xiaolvdanci.mobile #效率单词-高效背单词
-  - PROCESS-NAME,com.xiaomi.superhexa #小米眼镜
+  - PROCESS-NAME,com.xiaoliu.doctor #四惠医疗
+  - PROCESS-NAME,com.xiaomi.smarthome #米家
+  - PROCESS-NAME,com.xiaomuwu.community.mobile #小沐屋-小沐屋
+  - PROCESS-NAME,com.xiaopodao.renting #小坡岛租房-新加坡公寓与合租
+  - PROCESS-NAME,com.xiaoruo.watertracker #喝水时间健康提醒助手
   - PROCESS-NAME,com.xiaoyijiankang.health #小易健康-小易健康
-  - PROCESS-NAME,com.xiaoyubot.robot #小雨智造
-  - PROCESS-NAME,com.xibaozhipin.xibao #锡保职聘
-  - PROCESS-NAME,com.xiewu.lianmeng.live #协舞联盟
   - PROCESS-NAME,com.xifeng.superfisher #伟大钓手
+  - PROCESS-NAME,com.xihang.editscore #来音制谱-简谱 五线谱 打谱 扒谱
+  - PROCESS-NAME,com.xihang.guzheng #来音古筝-古筝谱 AI陪练 模拟器
+  - PROCESS-NAME,com.xihang.konwrhythm #懂音律-钢琴谱 吉他谱全乐器AI谱
   - PROCESS-NAME,com.xihang.metronome #来音节拍器-专业节拍器 节奏训练
-  - PROCESS-NAME,com.xihang.partnertrainingteacher #来音老师端-全乐器教学平台
+  - PROCESS-NAME,com.xihang.musictheory #来音乐理-视唱练耳 乐理考级助手
+  - PROCESS-NAME,com.xihang.sksh #时刻守护-情侣定位 家庭位置共享
+  - PROCESS-NAME,com.xihang.teleprompter #灵敢提词器-口播直播 提词拍摄
+  - PROCESS-NAME,com.xihang.tuner #来音调音器-调音器 专业乐器调音
   - PROCESS-NAME,com.xile.doctor #喜乐医生
-  - PROCESS-NAME,com.xinchuan.callme #爪爪-遇见心动的人
-  - PROCESS-NAME,com.xinenhua.xnh #XNH企服系统
+  - PROCESS-NAME,com.ximai.app #星脉-聊天、群组与音视频通话
+  - PROCESS-NAME,com.ximalaya.qiqi.android #奇奇学-牛津树正版，原版英语启蒙
+  - PROCESS-NAME,com.ximalaya.ting.android #喜马拉雅-听书听播客看漫剧
+  - PROCESS-NAME,com.ximalaya.ting.lite #喜马拉雅免费版
+  - PROCESS-NAME,com.ximi.weightrecord #体重小本
   - PROCESS-NAME,com.xingbaoyun.xingyunshouhu #星云守护
   - PROCESS-NAME,com.xingchat.muse #Muse AI-AI一键轻松成曲
-  - PROCESS-NAME,com.xinghechuan.eye #大眼睛
-  - PROCESS-NAME,com.xinghuayu.sfhw #拾分好物
-  - PROCESS-NAME,com.xingye.app #星野-所建皆你所AI
-  - PROCESS-NAME,com.xingyunyuangou.mall #星云源购
-  - PROCESS-NAME,com.xingyuwanxiang.xingguo #星果
-  - PROCESS-NAME,com.xinhe.female #翘翘-女性健身专家
-  - PROCESS-NAME,com.xinhe.tataxingqiu #他TA星球-语音链接的温暖宇宙
+  - PROCESS-NAME,com.xingchoukeji.collect #万象精品
+  - PROCESS-NAME,com.xingin.xhs #小红书
+  - PROCESS-NAME,com.xinhong.photomap #全球摄影旅行
   - PROCESS-NAME,com.xinhuanet.xhyd_android #新华语典
-  - PROCESS-NAME,com.xinminghui.shop #新明辉商城
-  - PROCESS-NAME,com.xinpianchang.newstudios #新片场-用作品打动世界
-  - PROCESS-NAME,com.xinqi.aiildo #月光茧
-  - PROCESS-NAME,com.xinwei.sparkmeeting #芯位星火
+  - PROCESS-NAME,com.xinjiang.eishoufang #新疆二手房-房地产
+  - PROCESS-NAME,com.xinjiang.jwzt #丝路视听
+  - PROCESS-NAME,com.xinlang.microchina #微视中国
+  - PROCESS-NAME,com.xinmang.videoeffect #短视频特效
+  - PROCESS-NAME,com.xinmang.voicechanger #变声器Lab-变声器
+  - PROCESS-NAME,com.xinpingguo.app #平果云
+  - PROCESS-NAME,com.xinxing.android.mfmsgqbfq #免费密私高清播放器
   - PROCESS-NAME,com.xinxuan.fanshuzhinengban #帆书智能版-AI樊登、樊登
-  - PROCESS-NAME,com.xinye.zrz #自然在-AI时代的户外出行平台
-  - PROCESS-NAME,com.xinyongfei.xyf #信用飞-线上信用借款
-  - PROCESS-NAME,com.xinyouhao.qiubao #求宝
-  - PROCESS-NAME,com.xiongbao.heizai #Beeyu
+  - PROCESS-NAME,com.xinzhiyuk.hzyx #花朝月夕-经期记录与周期预测
   - PROCESS-NAME,com.xirang.unionread #联合阅读
   - PROCESS-NAME,com.xizhi.wearin #WearinOS
+  - PROCESS-NAME,com.xjcamera.caxjmeiqu #美趣相机
   - PROCESS-NAME,com.xjfqj.osxda #小桔分期借
-  - PROCESS-NAME,com.xjia.hwqx #海外球讯
-  - PROCESS-NAME,com.xjiot.aibonedoctor #中医骨伤智能分析与辅助诊断系统
-  - PROCESS-NAME,com.xjkeu.keyouai #科友AI助手
   - PROCESS-NAME,com.xjkj.voxmagic #免费一键变声器
-  - PROCESS-NAME,com.xjmty.jiashixian #伽师好地方
   - PROCESS-NAME,com.xkl.app #星空联-终身成长
-  - PROCESS-NAME,com.xlgx.assistant #随身秘书-不止于服务，更懂照顾你
-  - PROCESS-NAME,com.xmxxt.app #溪水霞光
-  - PROCESS-NAME,com.xproducer.yingshiai #MiniMax Code
+  - PROCESS-NAME,com.xljy.yueduxiaodaren #悦读小达人
+  - PROCESS-NAME,com.xmao.kan #熊猫快看
   - PROCESS-NAME,com.xpzeng.pumpa #Pumpa练记
+  - PROCESS-NAME,com.xs.app.user #惜食魔法袋-魔法袋来新生
   - PROCESS-NAME,com.xs.fm #番茄畅听
-  - PROCESS-NAME,com.xsgongju.funny_photo_editing #图说天道
-  - PROCESS-NAME,com.xstore.assistant2 #积理
-  - PROCESS-NAME,com.xuandou.rtqc.qxc #炫兜-教师助手
+  - PROCESS-NAME,com.xs.fm.lite #番茄音乐（原畅听音乐）
+  - PROCESS-NAME,com.xstore.sevenfresh #七鲜-京东自营超市30分钟达
+  - PROCESS-NAME,com.xt.retouch #醒图
+  - PROCESS-NAME,com.xuanyan.camera #炫颜相机
+  - PROCESS-NAME,com.xuanyu.chatim #烜语
   - PROCESS-NAME,com.xuanyue.onehalf #1/2-角色扮演互动小说
-  - PROCESS-NAME,com.xuanzhen.xuanzhen #玄真排盘
-  - PROCESS-NAME,com.xuehu.baoyantong #保研通-保研信息双重提醒不漏报
+  - PROCESS-NAME,com.xuanzhen.xuanzhen #玄真排盘-同月同日生八字排盘
+  - PROCESS-NAME,com.xuehu.saihuan #找比赛-先查你学院认不认
   - PROCESS-NAME,com.xueqiu.android #雪球
-  - PROCESS-NAME,com.xuexitong.firefly #超星萤火虫
-  - PROCESS-NAME,com.xunchang.camerasync #双摄相机xcCam-双摄同拍
-  - PROCESS-NAME,com.xunfanghaowu.tool #寻芳好物
-  - PROCESS-NAME,com.xuyinfang.app #叙音坊
+  - PROCESS-NAME,com.xueqiu.fund #雪球基金
+  - PROCESS-NAME,com.xunlei.tdmcloud #迅雷网盘-极速无广微信文件备份
+  - PROCESS-NAME,com.xwbank.ebank #新网银行
   - PROCESS-NAME,com.xxyunyou.nativeclient #小象云游
-  - PROCESS-NAME,com.xyd.fhyx.shop #风禾裕选
   - PROCESS-NAME,com.xyjy.cqmh #测趣盲盒-每天一点小乐趣
+  - PROCESS-NAME,com.xyjy.qingyangsheng #轻养生-轻食养生饮食记录
+  - PROCESS-NAME,com.xysm.xychukj #初级会计刷题狗-会计考试题库
   - PROCESS-NAME,com.xytik.yichong #翌宠-3D虚拟宠物互动养成
-  - PROCESS-NAME,com.xyxt.cfapp #兴业信托
-  - PROCESS-NAME,com.xz.zhicbhu #知宠伴护
-  - PROCESS-NAME,com.xzhf.jinshh #锦晟汇
-  - PROCESS-NAME,com.xznwzn.wmdcdjia #外卖订餐低价
-  - PROCESS-NAME,com.xzzn.huzhuzhaohuo #互助找活
-  - PROCESS-NAME,com.y2373535175.pef #丰行万家
-  - PROCESS-NAME,com.yangchong.shangmenanmo #天天上门按摩-同城按摩到家
-  - PROCESS-NAME,com.yaoyu.wanzhou #看万州
-  - PROCESS-NAME,com.yaxisvip.pubgtool #PUBG Tool
-  - PROCESS-NAME,com.ydim.zy.lzmx #中移量子密讯
+  - PROCESS-NAME,com.xyzl.compasscloud #云指南
+  - PROCESS-NAME,com.yaochenxu.landscapehelper #风光摄影助手
+  - PROCESS-NAME,com.yc.housekeeper #看山帮帮狸
   - PROCESS-NAME,com.ydj.driver #优大集配送
-  - PROCESS-NAME,com.ydjc.pms #亿点精彩
-  - PROCESS-NAME,com.ydtx.camera #元道经纬相机-拍照打卡水印相机
-  - PROCESS-NAME,com.yeelight.yeelight_iot #易来
-  - PROCESS-NAME,com.yezi.beihsh #椰子背景-椰子相机助手
-  - PROCESS-NAME,com.yf.workbench #乐收赢展业
+  - PROCESS-NAME,com.yfjk.vip #云峰驾考-驾驶员学车科目助手
+  - PROCESS-NAME,com.yggfa #扬光购
   - PROCESS-NAME,com.ygy.mindyai #心享AI-AI听读与语音伴聊
   - PROCESS-NAME,com.yhong.toushi #投实
-  - PROCESS-NAME,com.yhsg.elderly.general #小灰助手
-  - PROCESS-NAME,com.yiban1314.yiban #一伴婚恋相亲-征婚相亲找对象
   - PROCESS-NAME,com.yiche.autoeasy #易车
-  - PROCESS-NAME,com.yiguan.chuzhu #易罐
-  - PROCESS-NAME,com.yihaitong.pharmacy #医海通助手
-  - PROCESS-NAME,com.yijiantong.pharmacy #医见通助手
+  - PROCESS-NAME,com.yiche.price #易车汽车报价-原汽车报价大全
+  - PROCESS-NAME,com.yihu.www #青柏健康
+  - PROCESS-NAME,com.yijingshi.app #医景时
+  - PROCESS-NAME,com.yingchewang #赢车
   - PROCESS-NAME,com.yingqiu001.store #知球圈-足篮球比赛大咖分析
-  - PROCESS-NAME,com.yingsoft.ksbao.Activity #考试宝典
-  - PROCESS-NAME,com.yinxu.mall #音旭生活
   - PROCESS-NAME,com.yipiao #智行火车票-铁路12306官网出票
-  - PROCESS-NAME,com.yitong.xian.mbank #西安银行
-  - PROCESS-NAME,com.yitong.zjrc.mfs.android #丰收互联
-  - PROCESS-NAME,com.yiwang.fangkuaiyi #1药城
-  - PROCESS-NAME,com.yixheyun.cityquest #城市剧本杀
-  - PROCESS-NAME,com.yl.smy #数模云-你的3D创作伙伴
-  - PROCESS-NAME,com.ylqh.cube #素材魔方
-  - PROCESS-NAME,com.ymt360.app.mass #一亩田
-  - PROCESS-NAME,com.ynxhs.dznews.yuxi.hongta #享红塔
+  - PROCESS-NAME,com.yiruike.sodacn.android #甜盐相机-清晰自然、不吃妆
+  - PROCESS-NAME,com.yishouapp.fumi #一手服装批发
+  - PROCESS-NAME,com.yixiangweilai.mypuppy #召唤小狗-你的反差感，由我唤醒
+  - PROCESS-NAME,com.YiYunDa.chpzDriver #中邦易运达司机版
+  - PROCESS-NAME,com.yizhesy.enjoyment #亿玩手游-1玩福利特权
+  - PROCESS-NAME,com.yjlike.xc #心出
+  - PROCESS-NAME,com.ylike.nn01 #缘来客-同城聊天视频交友
+  - PROCESS-NAME,com.ym.guoguo #果果同行
+  - PROCESS-NAME,com.ynzp.app #云南招聘网
   - PROCESS-NAME,com.ynzp.comapp #云南招聘网企业招聘版
-  - PROCESS-NAME,com.youai.feelbox.app #感觉盒子
-  - PROCESS-NAME,com.youcash.ZYWallet #中邮钱包
-  - PROCESS-NAME,com.youdao.ireading #有道天天读
-  - PROCESS-NAME,com.youdao.read.aloud #有道开口读
-  - PROCESS-NAME,com.youdu #有毒小说
-  - PROCESS-NAME,com.youinputmeread #朗读大师-文字朗读神器
-  - PROCESS-NAME,com.youjiazy.driver #优嘉智运司机端
+  - PROCESS-NAME,com.yoliang.yoliangpai #有辆
+  - PROCESS-NAME,com.yoliang.yoliangpaiboss #有辆管理端
+  - PROCESS-NAME,com.yosoun.card #儿童故事有声绘本
   - PROCESS-NAME,com.youliaoty #有料体育
-  - PROCESS-NAME,com.youloft.calendar #万年历
-  - PROCESS-NAME,com.youloft.daziplan #搭子计划-目标管理自律打卡
-  - PROCESS-NAME,com.youqing.framogo #FramoGo
+  - PROCESS-NAME,com.youling.youling_calendar_app #有灵日历-运势、择吉、日记、记账
+  - PROCESS-NAME,com.youpai.live #右拍-分屏多机位导播
   - PROCESS-NAME,com.yours.drama #考拉小说-好看原创小说阅读器
-  - PROCESS-NAME,com.youshi.uni #有时
   - PROCESS-NAME,com.youxiang.mengman #梦漫
   - PROCESS-NAME,com.youxiang.mnsmh #喵诺斯漫画
-  - PROCESS-NAME,com.yoyohn.mtjkt #摩托驾考通
-  - PROCESS-NAME,com.yqsoft.winpim #友情强档-WinPIM
-  - PROCESS-NAME,com.yrt.game.board #桌思游想
-  - PROCESS-NAME,com.yscoco.yssound #原声
-  - PROCESS-NAME,com.ysgapp.app #知趣生活
-  - PROCESS-NAME,com.ystq.pk #艺术天气
-  - PROCESS-NAME,com.yt.sz.szbank #苏州银行
-  - PROCESS-NAME,com.ytmallapp #海拍客
-  - PROCESS-NAME,com.ytwg.syb #永通萬國
-  - PROCESS-NAME,com.yty.pitchIsland #练耳岛
-  - PROCESS-NAME,com.yuanfang.luna #智眠Luna
-  - PROCESS-NAME,com.yuanli.bank_qualification_real_qbank #银行从业资格考试真题库
-  - PROCESS-NAME,com.yuanli.gaochuzuoyexiaobangshou #高处作业题库小帮手
+  - PROCESS-NAME,com.youxiang.soyoungapp #新氧医美-正品轻医美官方补贴
+  - PROCESS-NAME,com.youyutrucking.driver #有余司机端
+  - PROCESS-NAME,com.yp.jystvideo #家园森态
+  - PROCESS-NAME,com.yp.smartfanapp #cargo container
+  - PROCESS-NAME,com.yqc.aistudynote #录音视频文件总结-会议纪要&amp;笔记
+  - PROCESS-NAME,com.yqk.aipro #AiPro-AI数字人一键制作推文视频
+  - PROCESS-NAME,com.yrm.allurehaute #雅芮美-百年小黑裙
+  - PROCESS-NAME,com.yscoco.floormuscles #7动凯格尔成人运动-7分钟见效
+  - PROCESS-NAME,com.ysy.ayy #木鸟民宿-特色民宿旅游住宿换房
+  - PROCESS-NAME,com.yuan.fasting #柠檬轻断食
+  - PROCESS-NAME,com.yuanheng.bbcs #帮帮测咨询-八字排盘周易国学
+  - PROCESS-NAME,com.yuanheng.wenxin #问心-生辰八字排盘起名取名
+  - PROCESS-NAME,com.yuanhuize.rmjlsq #人猫交流神器
+  - PROCESS-NAME,com.yuanhuize.swdtds #思维导图大师
+  - PROCESS-NAME,com.yuanli.cattaTranslationJun #CATTA翻译考试君
+  - PROCESS-NAME,com.yuanli.haitunkaoyanshuxuetiku #海豚考研数学
+  - PROCESS-NAME,com.yuanli.jingjishicaishuiqb #经济师财税题库
   - PROCESS-NAME,com.yuanli.kid_coding_instructor_full_qbank #少儿编程指导老师全题库
-  - PROCESS-NAME,com.yuanyi.healthhub #哈伯健康
-  - PROCESS-NAME,com.yuchenbazi.bzpaipan.app #昱辰
-  - PROCESS-NAME,com.yue.user #的盟E行乘客端
-  - PROCESS-NAME,com.yuebuy.nok #悦拜
-  - PROCESS-NAME,com.yuedong.wescience #未熵科学
+  - PROCESS-NAME,com.yuanli.translationQualification #翻译资格考试题库大全
+  - PROCESS-NAME,com.yuanlue.kegel #凯格尔运动-科学的产后修复计划
+  - PROCESS-NAME,com.yuantong.luopan #三合罗盘-八字排盘
+  - PROCESS-NAME,com.yucheng.HealthWear #HealthWear
+  - PROCESS-NAME,com.yuechang.camera #悦唱相机
   - PROCESS-NAME,com.yueqixing.app #悦骑行-轨迹回放快速出片
-  - PROCESS-NAME,com.yuhuiyida.njyxy #御汇易达-全球易购，通达万家
-  - PROCESS-NAME,com.yujianniyqh.app #遇柬你邀请函
-  - PROCESS-NAME,com.yulintikuwang.exe #题库网
-  - PROCESS-NAME,com.yulu.yiqiguang.vivominigame #益企广活码平台
-  - PROCESS-NAME,com.yunchuan.indonesian #印尼语
-  - PROCESS-NAME,com.yuncun.driver #拼哒司机端
-  - PROCESS-NAME,com.yuncun.jiedanbao #城际接单宝-顺风车平台
-  - PROCESS-NAME,com.yunlian.meditationmode #禅定空间-锁机自律监督时间管理
-  - PROCESS-NAME,com.yunxiangchong.saas #云享充-电动车充电更省心
-  - PROCESS-NAME,com.yunxin.heal #Heal 健康-heal
-  - PROCESS-NAME,com.yunxin.rental #云鑫租车
-  - PROCESS-NAME,com.ywb.wmydn #网梦云电脑
-  - PROCESS-NAME,com.ywxk.fluorine #氧气语音
+  - PROCESS-NAME,com.yuewei.lovee #Lovee-沉浸式聊天，活人感拉满
+  - PROCESS-NAME,com.yuguoguoygg.app #余裹裹
+  - PROCESS-NAME,com.yunche518.callphone #大件运安能物流-跨市搬家
+  - PROCESS-NAME,com.yunhe666.yhapp #经营管理端
+  - PROCESS-NAME,com.yunkanghui.app #云康汇中医
+  - PROCESS-NAME,com.yunmai.scale #好轻-AI拍照识热量减肥
+  - PROCESS-NAME,com.yunnan.hongyun #心药盟
+  - PROCESS-NAME,com.yunqihui.moneySpinner #摇钱林
+  - PROCESS-NAME,com.yutianshenghuo.forum #玉田生活-玉田生活网站便民服务
+  - PROCESS-NAME,com.yuwell.cgm #鱼跃安耐糖
+  - PROCESS-NAME,com.yuyin.qinglingyuyin #倾灵语音
+  - PROCESS-NAME,com.ywjc.wnsjyk #万能空调手机遥控助手-免费版
+  - PROCESS-NAME,com.ywkj.android.blue #机械星球
   - PROCESS-NAME,com.yxb360.zwbz #易用紫微-紫薇斗数命理排盘
   - PROCESS-NAME,com.yxl.medicinemanager #药管家
-  - PROCESS-NAME,com.yxsh.mall #域享生活
+  - PROCESS-NAME,com.yxt101.app #联影医信通
   - PROCESS-NAME,com.yxwujie.shenkongtu #深空兔-短篇小说有声书
-  - PROCESS-NAME,com.yy.beautycall #秒颜
-  - PROCESS-NAME,com.yykj.logicplanet #逻辑星球
-  - PROCESS-NAME,com.yyxg.cadkantu #CAD奇点手机看图
+  - PROCESS-NAME,com.yy.ourtimes #ME
+  - PROCESS-NAME,com.yyatvrcl.yycl #麦觅夜聊-附近真人美女聊天
+  - PROCESS-NAME,com.yyjzt.b2b #药九九
   - PROCESS-NAME,com.yyxg.yjs #捏脸颜究所
-  - PROCESS-NAME,com.yzsmk.minsheng #我的扬州APP
+  - PROCESS-NAME,com.yzsd.edu.cn #云中苏大
   - PROCESS-NAME,com.zaimanhua #再漫画
   - PROCESS-NAME,com.zamplus.marathonsh #上马
-  - PROCESS-NAME,com.zczy.oa.flutter_zczy_oa #智运灵犀
-  - PROCESS-NAME,com.zdczg.wnykspkt #万能遥控速配空调
-  - PROCESS-NAME,com.zeiyoo.app #潮屿未来
+  - PROCESS-NAME,com.zaowuzhewx.zaowuzhe #逗趣盒
+  - PROCESS-NAME,com.zbchhub.voiceledger #我说你记-AI 智能语音记账
+  - PROCESS-NAME,com.zbj.yjz #八戒云兼职-技能变现结算快
+  - PROCESS-NAME,com.zbj.zhouse #知户型-装修量房设计软件
+  - PROCESS-NAME,com.zdn.findu #找到你呦-情侣密友位置共享
+  - PROCESS-NAME,com.zero2ipo.harlanhu.pedaily #投资界
   - PROCESS-NAME,com.zerolee.rope #趣味跳绳-自动计数
-  - PROCESS-NAME,com.zerozerorobotics.hover #Hover
-  - PROCESS-NAME,com.zfshop.app #知服定制
-  - PROCESS-NAME,com.zhanghanke.colorby #Colorby
-  - PROCESS-NAME,com.zhaojiafangshop.textile #找家纺
-  - PROCESS-NAME,com.zheli.zheliapp #少年越读
-  - PROCESS-NAME,com.zhenli.tuantuancar #团团车
-  - PROCESS-NAME,com.zhenshi.sp #真十云平台
-  - PROCESS-NAME,com.zhigengniaoai.robin #知更鸟
-  - PROCESS-NAME,com.zhijue.jobseeker #职决-你的专属AI求职助手
+  - PROCESS-NAME,com.zhangshangdengfeng.forum #掌上登封
+  - PROCESS-NAME,com.zhangshuo.gss #果速送
+  - PROCESS-NAME,com.zhangyu.aiart #AI绘画专家
+  - PROCESS-NAME,com.zhenao.cn #珍迪康
+  - PROCESS-NAME,com.zhenchen.pianotouch #免费钢琴-钢琴模拟器
+  - PROCESS-NAME,com.zhezhesy.games #万充手游宝-好玩折扣手游
+  - PROCESS-NAME,com.zhiHuiAnJi #爱安吉
   - PROCESS-NAME,com.zhilecloud.ldkgr #乐动凯格尔-盆底肌训练
-  - PROCESS-NAME,com.zhiqi.helium #元气星球
+  - PROCESS-NAME,com.zhima.yhs #宇航家园
+  - PROCESS-NAME,com.zhipai.gzfkapp #智拍-AI视频图片换脸写真
   - PROCESS-NAME,com.zhisland.android.blog #正和岛-社区
-  - PROCESS-NAME,com.zhiwu.home #方寸知物
-  - PROCESS-NAME,com.zhixue.kgbzykz #考过吧职业考证-备考刷题神器
-  - PROCESS-NAME,com.zhongchuwuliu.android #慧通货运
-  - PROCESS-NAME,com.zhongnanwenlv.zhongnanshan #终南山
-  - PROCESS-NAME,com.zhongnuantech.decision #决策狮
-  - PROCESS-NAME,com.zhongren.metrochongqing2 #重庆地铁
-  - PROCESS-NAME,com.zhongtianzq.dzh #中天e财慧
-  - PROCESS-NAME,com.zhongyingtougu.zytg.prod #众赢财富通
-  - PROCESS-NAME,com.zhoujing.buyer.next #宙境元仓
-  - PROCESS-NAME,com.zhszcn.zhsmk #南京市民卡
-  - PROCESS-NAME,com.zhubajie.client #猪八戒-找专业人做专业事
-  - PROCESS-NAME,com.ziyewl.yjkt #智能一键抠图P图
-  - PROCESS-NAME,com.zizai.recruit #自在招聘-AI 驱动智能招聘平台
-  - PROCESS-NAME,com.zjhongyue.jizhang #宏原记账
-  - PROCESS-NAME,com.zjlm.meep #Meep-探索有趣计划
+  - PROCESS-NAME,com.zhiyu.jumprope #蹦蹦跳绳计数-运动打卡
+  - PROCESS-NAME,com.zhiyuan.shuyuankangxin #数远康芯
+  - PROCESS-NAME,com.zhjhyoo.guardian.monitor #监控移动实时免费看家
+  - PROCESS-NAME,com.zhl.drivingmeter #代驾计价助手-代驾工具
+  - PROCESS-NAME,com.zhongren.metrochengdu #成都地铁通
+  - PROCESS-NAME,com.zhuanpayyv.ikswj #私人专享资源播放器
+  - PROCESS-NAME,com.zhuanz.kakeibo #penvo记账-AI 快速记账
+  - PROCESS-NAME,com.zhuoting.healthyucheng #SmartHealth
+  - PROCESS-NAME,com.zhuyuan.shop #铸源优品
+  - PROCESS-NAME,com.zilvxb.xiaobu #CalJimi-热量监督热量共享外卖锁
+  - PROCESS-NAME,com.ziyi18.xfjfmh #学法减分魔盒
+  - PROCESS-NAME,com.zjjt.ttnznl #天天闹钟闹铃
   - PROCESS-NAME,com.zjlm.rimo2 #Rimo
+  - PROCESS-NAME,com.zjrzhong.lawer #七步社区
+  - PROCESS-NAME,com.zjtq.lfwea #准雨天气大字版-天气预报大字版
   - PROCESS-NAME,com.zjwh.android_wh_physicalfitness #运动世界
-  - PROCESS-NAME,com.zjzz.skqmbfq #私看全免影片播放器
-  - PROCESS-NAME,com.zkwg.ludiannews #鲁甸融媒
-  - PROCESS-NAME,com.zkwg.malongnews #马龙融媒
-  - PROCESS-NAME,com.zkwg.menghainews #春韵勐海
-  - PROCESS-NAME,com.zm.shop #华大康成
-  - PROCESS-NAME,com.zmd.xigher #戏格-AI互动长剧情角色扮演
-  - PROCESS-NAME,com.zmyl.doctor #芝士医生-3D解剖听课刷题读片
+  - PROCESS-NAME,com.zkhcsoft.spk #中小学同步课堂-同步学
+  - PROCESS-NAME,com.zkqm.rgznqm #人工智能启蒙软件
+  - PROCESS-NAME,com.zly.luminai #Lumin AI
+  - PROCESS-NAME,com.zmose.jianao #健奥云
+  - PROCESS-NAME,com.zoao.aoshifu #澳享家家政-专业保洁保姆月嫂
   - PROCESS-NAME,com.zongheng.reader #纵横小说-上纵横小说看大神之作
-  - PROCESS-NAME,com.zoomlion.serviceapp #中联e管家
-  - PROCESS-NAME,com.zosepak.apk #ZoSpeak
-  - PROCESS-NAME,com.zt.cxm #钞小满
-  - PROCESS-NAME,com.zuochuangyounuo.axfilm #AX Film
-  - PROCESS-NAME,com.zxsec.mobile #股涨啦
-  - PROCESS-NAME,com.zzbank.pibp #郑州银行
-  - PROCESS-NAME,com.zzgf.liuYaoPaiPan #神谕六爻排盘-梅花奇门六壬太乙
-  - PROCESS-NAME,com.zzw.zss #致测
-  - PROCESS-NAME,com.zzxxcyjt.hsdj #好适到家
+  - PROCESS-NAME,com.zouxin.launcher #老年桌面
+  - PROCESS-NAME,com.zq.live #撕歌-年轻人的连麦K歌处CP社区
+  - PROCESS-NAME,com.zq.ms #陌生
+  - PROCESS-NAME,com.zsgyxx.xxjyzsqq #璇昔
+  - PROCESS-NAME,com.zuoyebang.dora #美琪英语启蒙-Olingo
+  - PROCESS-NAME,com.zuoyebang.intelligent #鲸准学-初中提分神器
+  - PROCESS-NAME,com.zwfc.app #常州住房
+  - PROCESS-NAME,com.zyehr.qiyuantong #企员通-移动办公
+  - PROCESS-NAME,com.zywlw.xys #物联校园
+  - PROCESS-NAME,com.zzcx.netcar.driver #招招司机-幸福在路上
+  - PROCESS-NAME,com.zzcx.netcar.passenger #招招乘客-幸福在路上
+  - PROCESS-NAME,comapp.sigexin.appcom #四格信
   - PROCESS-NAME,comeon.baby.laohu #健康运动好生活
-  - PROCESS-NAME,cool.dingstock.running #DIGRUN
-  - PROCESS-NAME,cshiwen.om.yuedu #拾文阅读
-  - PROCESS-NAME,csii.com.qny #黔农云
-  - PROCESS-NAME,ctrip.android.view #携程旅行
-  - PROCESS-NAME,cty.xunyueeayhome.outpro #巡悦易家
+  - PROCESS-NAME,csmyd.symn.btgv #fakeloc模拟定位
   - PROCESS-NAME,cust.matrix.gtja #国泰海通道合
-  - PROCESS-NAME,dalishang.plus #大力赏
-  - PROCESS-NAME,doctorjob.com.cn #医疗人才网
+  - PROCESS-NAME,day.quick.glance #每日快看
+  - PROCESS-NAME,dji.mimo #DJI Mimo
   - PROCESS-NAME,dongyinbazn.zj.com #动音吧&middot;极速版-极速创收版APP
-  - PROCESS-NAME,e5.ckdian.app #e5远程电脑
-  - PROCESS-NAME,em.logus #logus-记录你的MiniLog
-  - PROCESS-NAME,fans.lty.app #V次元-优质简约的术力口中文社区
-  - PROCESS-NAME,flipboard.cn #红板报
-  - PROCESS-NAME,fun.mingo.xqx #小雀幸-情感咨询事业咨询AI陪伴
-  - PROCESS-NAME,gz.lifesense.weidong #乐心健康
-  - PROCESS-NAME,hangzhounet.android.tsou.activity #杭州通
-  - PROCESS-NAME,hprt.com.hmark.release #汉码
-  - PROCESS-NAME,huanle.shequ #欢乐社区-让娱乐更有价值
-  - PROCESS-NAME,hy.huayiol #华怿在线
-  - PROCESS-NAME,info.cd120.app.doctor #华医通医生
+  - PROCESS-NAME,emmo.charge.app #EMMO小账本-记账，精致又简单
+  - PROCESS-NAME,flower.cc #花期暖-经期记录月经健康助手
+  - PROCESS-NAME,games.cbox.tanglist #糖果清单
+  - PROCESS-NAME,gaosi.com.xsm #学什么
+  - PROCESS-NAME,guoyuan.szkingdom.android.phone #国元点金
+  - PROCESS-NAME,health.body.happy #全民运动健康-健康监测
   - PROCESS-NAME,ink.zwds #紫斗君
-  - PROCESS-NAME,io.dcloud.H598B2F89 #移宝网
+  - PROCESS-NAME,io.dcloud.Gulu373 #咕噜代练
   - PROCESS-NAME,io.dcloud.H5B892C49 #新华财经
-  - PROCESS-NAME,io.dcloud.H5D4EC138 #工时记录-记加班考勤日历
   - PROCESS-NAME,io.emperor.leopard #帝豹体育
-  - PROCESS-NAME,io.fohow.com #凤凰菁选商城
-  - PROCESS-NAME,io.maitui.one #小圈漂流瓶-高颜值同城约会交友
   - PROCESS-NAME,io.moreless.tide #潮汐-睡眠监测白噪音冥想减压
-  - PROCESS-NAME,io.shouxinchengtrain.assist #手心乘车火车票助手
-  - PROCESS-NAME,last.tianjun.cc #一桌之约
-  - PROCESS-NAME,live.lixisheng #练习生
-  - PROCESS-NAME,lm.jizhang.feiyu #飞鱼记账-不用每天记账的记账APP
-  - PROCESS-NAME,lyj.PuFeiChuHaiQiFu.com #PuFei Global
-  - PROCESS-NAME,main.smart.chenzhou #郴州公交通
-  - PROCESS-NAME,me.ele.napos #淘宝闪购商家版
-  - PROCESS-NAME,me.morilove.app #Mori Companion
-  - PROCESS-NAME,me.niuke.app.gupiaozhitou #阿牛智投-股票炒股
-  - PROCESS-NAME,me.yoopu.app.songbook #有谱么-钢琴吉他等各类曲谱
+  - PROCESS-NAME,io.pailian.jiangbei #新江北
+  - PROCESS-NAME,io.zhuliang.pipphotos #果仁相册
+  - PROCESS-NAME,jizhang.cn.best #记账吧
+  - PROCESS-NAME,juhethree.five.com #换壁纸
+  - PROCESS-NAME,kangyuetechnician.app #康悦到家技师端
+  - PROCESS-NAME,lock.open.com.openlock #到家啦
+  - PROCESS-NAME,main.smart.chifeng #赤峰掌上公交
+  - PROCESS-NAME,main.smart.zaozhuang #枣庄公交
+  - PROCESS-NAME,map.cdzdwxdt.cdditu #智导卫星地图
+  - PROCESS-NAME,me.daijian.chat #待见-被人看见，彼此相见
+  - PROCESS-NAME,me.ele #淘宝闪购-点外卖更优惠
+  - PROCESS-NAME,me.mapleaf.calendar #一叶日历
   - PROCESS-NAME,me.zhj.reading #Readingo
-  - PROCESS-NAME,me.zhouzhuo810.zznote #小周便签-多功能便签
-  - PROCESS-NAME,meta.uemapp.picc #云送福
-  - PROCESS-NAME,net.afdian.afdian #爱发电
-  - PROCESS-NAME,net.bontec.wxqd.activity #爱青岛
-  - PROCESS-NAME,net.djmdjmbwtbwt.bqdtvnzb #汽车音乐畅听版
-  - PROCESS-NAME,net.hengqing.timename #拾光宝宝起名取名-父母心意之作
-  - PROCESS-NAME,net.joydao.radio #听听广播
-  - PROCESS-NAME,net.vipmro.activity #京东工品汇
-  - PROCESS-NAME,net.wpdingolu.wsjjialu #铁路高铁订票管家
+  - PROCESS-NAME,melandru.lonicera #薄荷记账-自动记账
+  - PROCESS-NAME,moc.nauxuoyoaixoaix.www #晓晓优选-小蚕霸王餐外卖返利
+  - PROCESS-NAME,my.beautyCamera #美人相机
+  - PROCESS-NAME,net.csdn.csdnplus #CSDN-程序员技术社区
+  - PROCESS-NAME,net.paperchecker.app #阳光论文-免费论文查重
   - PROCESS-NAME,net.xinhuamm.funan #阜南宝
-  - PROCESS-NAME,net.xinhuamm.mainclient #新华社
+  - PROCESS-NAME,net.yuehaowuyou.app #悦好之家-月来悦好移动办公系统
   - PROCESS-NAME,net.zhongking.api #中定比价
-  - PROCESS-NAME,net.zhuixun.app.zhc #振慧测
   - PROCESS-NAME,newairtek.com.sdnewsandroidnew #海岱
-  - PROCESS-NAME,newnew.dayhealth.upman #运动健康日日新
-  - PROCESS-NAME,oh.tuzi.sxuzxsuo #bunny feast
-  - PROCESS-NAME,onez.latin100 #拉丁一百
-  - PROCESS-NAME,online.dfan.dfanyoga #缔梵瑜伽
-  - PROCESS-NAME,online.shiyu #绘言-和 AI 伙伴共创 3D 世界
-  - PROCESS-NAME,online.zjyflq.tongzhou #砼舟
-  - PROCESS-NAME,ook.zxs.yinliooo #WAKPPU
-  - PROCESS-NAME,org.jutuina.com.tuinapro #东郊到家
+  - PROCESS-NAME,ni.he.app #盒你
+  - PROCESS-NAME,nong.china.hongvv #农捕头
+  - PROCESS-NAME,nywlsx.sxdxhg.jdvjhxm #测手相
+  - PROCESS-NAME,online.beautiful.as.salt #美如盐形象照-AI换脸写真形象照
   - PROCESS-NAME,org.octopusring.lightink #清墨-txt极简阅读器
-  - PROCESS-NAME,org.qingzhou.cn.sportshow #运动高手秀
   - PROCESS-NAME,org.wizu.mobile #竞屿
-  - PROCESS-NAME,pet.studio.com #萌宠片场
-  - PROCESS-NAME,prancent.project.rentalhouse.app #房东利器
-  - PROCESS-NAME,qiweic.huangxind #启维创新
-  - PROCESS-NAME,qjx.ske.com #色卡-调色
-  - PROCESS-NAME,qm.mingzi.fun #墨寻诗词起名
-  - PROCESS-NAME,qyk.zxns36h #招贤纳士网
-  - PROCESS-NAME,rmkj.app.dailyshanxi #群众新闻
-  - PROCESS-NAME,scwwu.com #00后处对象-00后官方交友专区
-  - PROCESS-NAME,shashiyue.app #啥时约
-  - PROCESS-NAME,shengjian.twohur.smau #跑步多多-每日运动
-  - PROCESS-NAME,so.ttq #糖糖圈
-  - PROCESS-NAME,space.overio.stikoo #Stikoo &middot; 贴纸手帐
-  - PROCESS-NAME,store.xtang.tangbaoxiang #血糖记事本-血糖记录工具
+  - PROCESS-NAME,org.yuanlue.poetry #长相思-品诗词之意 赏诗画之美
+  - PROCESS-NAME,plus.H58991839 #护理管理
+  - PROCESS-NAME,plus.H5ACD4834 #聚棉-棉花交易服务平台
+  - PROCESS-NAME,plus.H5EDB66EE #方圆地图
+  - PROCESS-NAME,pro.omnibox.omnibox #小黑 OmniBox
+  - PROCESS-NAME,pro.youqian.bill #小青账-无广告记账存钱记账本
+  - PROCESS-NAME,qyu.itan.meet #探爱-同城单身约会交友
+  - PROCESS-NAME,team.cloudberry.agent #云莓坐席-掌边云莓客服助手
   - PROCESS-NAME,tech.caicheng.judourili #句读
-  - PROCESS-NAME,tech.gwzx.live.biz #港湾优客
-  - PROCESS-NAME,tech.hqai.xiaoqi.office #小麒办公
-  - PROCESS-NAME,tech.ppfq.yxqb #优乐享-合规平台
   - PROCESS-NAME,tidemedia.app.ysp #冀视频
   - PROCESS-NAME,tidemedia.app.ztfb #昭通发布
-  - PROCESS-NAME,tina.chat #Tina小天-你的交付合伙人
-  - PROCESS-NAME,top.bigbeargd.SproutPlan #小芽计划-周计划
-  - PROCESS-NAME,top.copoai.jiz #小盼头对话式记账-智能记账
-  - PROCESS-NAME,top.ideaapp.timemark #MarkTimes
-  - PROCESS-NAME,top.jym666.guanjiamate #管家玛特
-  - PROCESS-NAME,top.opnb.km #可鸣- 自由表达，可话共鸣
-  - PROCESS-NAME,tv.acfundanmaku.video #AcFun
-  - PROCESS-NAME,uni.app.baobaozhenzhen #宝臻
-  - PROCESS-NAME,uni.app.jiachengxianhui #佳诚鲜汇
-  - PROCESS-NAME,uni.app.runfusjwy #润福同城商家端-润福商家端
-  - PROCESS-NAME,uni.app.UNI019B730 #Pottalk
+  - PROCESS-NAME,top.cyxnq.portal #草原小年轻
+  - PROCESS-NAME,top.manyfish.dictation #快乐听写-英语单词语文字词听写
+  - PROCESS-NAME,top.mmfoods.techme #喵喵轻断食
+  - PROCESS-NAME,top.mmweb.ins #INS新乐园
+  - PROCESS-NAME,tv.danmaku.bili #哔哩哔哩-弹幕番剧直播高清视频
+  - PROCESS-NAME,tv.miaotui.app #闪剪AI-一句话做视频
+  - PROCESS-NAME,tws.iflytek.headset #viaim 讯飞版-讯飞会议耳机
+  - PROCESS-NAME,umito.android.minipiano.cn #轻音钢琴
+  - PROCESS-NAME,uni.app.taomanmam #巴赫乐购
   - PROCESS-NAME,uni.app.UNI0289A02 #问卜
-  - PROCESS-NAME,uni.app.UNI0620CEB.am #到家按摩养圣-同城上门按摩预约
-  - PROCESS-NAME,uni.app.UNI0B0B3C7 #四川低空
-  - PROCESS-NAME,uni.app.UNI10D8BC1 #高球玩伴Max版
-  - PROCESS-NAME,uni.app.UNI13B01A3 #灵匠
-  - PROCESS-NAME,uni.app.UNI3710322 #芒瓜
-  - PROCESS-NAME,uni.app.UNI382C43A #聚成团
-  - PROCESS-NAME,uni.app.UNI823CAD9 #依路安-车友社交
-  - PROCESS-NAME,uni.app.UNIA90D3B0 #思睿门店通
-  - PROCESS-NAME,uni.app.UNIAA6AD3B #吉参吉品
-  - PROCESS-NAME,uni.app.UNIB8D89D8 #加美ERP
-  - PROCESS-NAME,uni.app.UNIBF946FC #航旅出行
-  - PROCESS-NAME,uni.app.UNICE08533 #99健康
-  - PROCESS-NAME,uni.app.UNIE7F72A3 #呱嗒
-  - PROCESS-NAME,uni.D8A970B #新船帮货主端
-  - PROCESS-NAME,uni.F5C0801 #新船帮船主端
-  - PROCESS-NAME,uni.hwapp #EVOS智慧环卫
-  - PROCESS-NAME,uni.hwDriverApp #EVOS智慧环卫-司机端
-  - PROCESS-NAME,uni.UNI01692AE #剧在-记录每一次现场
-  - PROCESS-NAME,uni.UNI10D5B66 #换号吧-游戏账号交易回收平台
-  - PROCESS-NAME,uni.UNI1521AD6 #优卧
+  - PROCESS-NAME,uni.app.UNI149CDBD #算力之光
+  - PROCESS-NAME,uni.app.UNI1EF9DA5 #陇明公
+  - PROCESS-NAME,uni.app.UNI20873B1 #毕然
+  - PROCESS-NAME,uni.app.UNIA80AF48 #国医杏林
+  - PROCESS-NAME,uni.app.UNIE09E0AB #PetPawLOVE
+  - PROCESS-NAME,uni.D7FFB66 #蓝师傅
+  - PROCESS-NAME,uni.fresh #零供云生鲜
+  - PROCESS-NAME,uni.lemiaoabc.user #乐喵单词-趣味单词启蒙！
   - PROCESS-NAME,uni.UNI1ECAD45 #课书房-数字教材出版与阅读
-  - PROCESS-NAME,uni.UNI20B79A6 #工业仓
-  - PROCESS-NAME,uni.UNI21DD88C #助业网
-  - PROCESS-NAME,uni.UNI3631433 #上门修机
-  - PROCESS-NAME,uni.UNI5BFB514 #智慧安卫云
-  - PROCESS-NAME,uni.UNI69D6F08 #柠檬剧场
-  - PROCESS-NAME,uni.UNI90AF571 #i管家
+  - PROCESS-NAME,uni.UNI6E421B9 #宠友圈
+  - PROCESS-NAME,uni.UNI7BCE698 #贸仲智慧平台
   - PROCESS-NAME,uni.UNI93AE3CF #电车资源
-  - PROCESS-NAME,uni.UNI9BC36AC #小树分级-时文分级阅读
-  - PROCESS-NAME,uni.UNIA3A6C65 #中铁通通
-  - PROCESS-NAME,uni.UNIDB825CA #花小手租包-奢侈品包包租赁平台
-  - PROCESS-NAME,uni.UNIF35C67E #舒医汇
-  - PROCESS-NAME,uni.UNIF5D6BA0 #往约到家-上门按摩SPA
-  - PROCESS-NAME,uni.UNIWG8C0E7B0 #龟先生
-  - PROCESS-NAME,uni.xywapp #这么派
-  - PROCESS-NAME,uno.plog.app #图像日志Plog
-  - PROCESS-NAME,vip.miaoshifu.mall #秒师傅
-  - PROCESS-NAME,wal.alllovewalk.winter.one #大家爱步走
+  - PROCESS-NAME,uni.UNI9DCF421 #小样Store
+  - PROCESS-NAME,uni.UNICDD3050 #莆田好鞋-潮流好货
+  - PROCESS-NAME,uni.UNIEAB838B #秒享换电
+  - PROCESS-NAME,uni.UNIEFB15D9 #兑卡啦
+  - PROCESS-NAME,uni.UNIEFB21A2 #明镜六壬
+  - PROCESS-NAME,uni.wuyoushangpin.com #无忧尚品
+  - PROCESS-NAME,uni.zhaopin.com #每日互动直聘
+  - PROCESS-NAME,vision.incosmos.bullionnote #小金本
   - PROCESS-NAME,wal.allpeohappy.winter.one #全民欢走
-  - PROCESS-NAME,walk.walk.early.wwcount.one #步步计
-  - PROCESS-NAME,weiweikuaisong.qs.com #伟伟快送骑士联盟
-  - PROCESS-NAME,win.erjiankaoshi.moye #二级建造师宝典-二建
-  - PROCESS-NAME,win.sharenote.cannon #一建宝典-一级建造师
-  - PROCESS-NAME,www.petdev.com #宠嗒嗒宠物搭车
-  - PROCESS-NAME,xqd.scydhc.app #小钱花
-  - PROCESS-NAME,xyz.iofree.lifenotes #人生笔记Real
-  - PROCESS-NAME,yangjibao.app #养基宝
-  - PROCESS-NAME,yesh.walsk.dayd #每日走路计步器
-  - PROCESS-NAME,yihao.shouyoushequqw.yhsysq #1号趣玩手游-玩游省多多
-  - PROCESS-NAME,yin.tian.two #气象雷达实时
-  - PROCESS-NAME,yingyu.waikan.yxsaz #英语外刊研习室
-  - PROCESS-NAME,ynurl.cyhhgu.com #彩云红河谷
-  - PROCESS-NAME,ynurl.hgylx.com #绿美泸西
-  - PROCESS-NAME,ynurl.hxys.com #好享砚山
-  - PROCESS-NAME,ynurl.jxym.com #菌乡易门
-  - PROCESS-NAME,ynurl.mlky.com #美丽开远
-  - PROCESS-NAME,ynurl.mlp.com #相约老山
-  - PROCESS-NAME,ynurl.xc.com #回归西畴
-  - PROCESS-NAME,ynurl.ysbzh.com #云上普者黑
-  - PROCESS-NAME,ynurl.yslc.com #云上陇川
-  - PROCESS-NAME,ynurl.zsrl.com #掌上瑞丽
+  - PROCESS-NAME,xiaoqi.aiya.live #小七告白
+  - PROCESS-NAME,yihao.shouyoushequqw.yhsysq #1号趣玩手游-折玩游戏
+  - PROCESS-NAME,yscx.yscx #元素潮汐-成语
   - PROCESS-NAME,yssk.qmdjrj.pppkayhy #奇门遁甲排盘
-  - PROCESS-NAME,zh.shop.ly #立联
-  - PROCESS-NAME,zhonghengl.vyuan #中恒绿源
+  - PROCESS-NAME,yue.look.speed #悦看极速版
+  - PROCESS-NAME,zaicixindong.hzy.com #再次心动
   - PROCESS-NAME,zhongxinjiantou.szkingdom.android.newphone #蜻蜓点金
+  - PROCESS-NAME,zmn.android #啄木鸟家庭维修-维修安装清洗
   - PROCESS-NAME,zs.kankan.sj #掌上看看
-  - PROCESS-NAME,zwbp.zjws.euzhaoz #EGG
   - PROCESS-NAME,com.alicom.smartdial
   - PROCESS-NAME,com.bilibili.app.in
   - PROCESS-NAME,me.gfuil.bmap

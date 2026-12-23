@@ -134,6 +134,7 @@ payload:
   - PROCESS-NAME,com.diyidan.myrzx.bilibili #牧羊人之心
   - PROCESS-NAME,com.dksgames.survive4cn.bilibili #活下去
   - PROCESS-NAME,com.dms.hxzr.bilibili #幻想之刃
+  - PROCESS-NAME,com.dongrui.greedgame.bilibili #秘境夺金（测试服）
   - PROCESS-NAME,com.dpcq.ddzl.cps #斗破苍穹：斗帝之路
   - PROCESS-NAME,com.dragonli.projectsnow.bilibili #尘白禁区
   - PROCESS-NAME,com.dreality.crazyones.bilibili #奇点时代
@@ -158,7 +159,6 @@ payload:
   - PROCESS-NAME,com.feelingtouch.zfsniper.cn.bilibili #僵尸前线3D
   - PROCESS-NAME,com.feimo.hazeworld.bilibili #苍雾世界
   - PROCESS-NAME,com.feiyou.fszx.bilibili #绯石之心
-  - PROCESS-NAME,com.feiyu.carrot3.bilibili #保卫萝卜3
   - PROCESS-NAME,com.fengchi.ldjx.bilibili #雷电：觉醒
   - PROCESS-NAME,com.fenglan.space.bilibili #群星征途2117（测试服）
   - PROCESS-NAME,com.fengyin.cdqxz.bilibili #辰东群侠传
@@ -512,7 +512,6 @@ payload:
   - PROCESS-NAME,com.netease.nshhelper.bilibili #遇见逆水寒
   - PROCESS-NAME,com.netease.nshm #逆水寒
   - PROCESS-NAME,com.netease.onmyoji.bili #阴阳师
-  - PROCESS-NAME,com.netease.party #蛋仔派对
   - PROCESS-NAME,com.netease.pes #实况足球
   - PROCESS-NAME,com.netease.pes.bilibili #实况足球（账号绑定工具）
   - PROCESS-NAME,com.netease.pm02 #天谕
@@ -590,6 +589,7 @@ payload:
   - PROCESS-NAME,com.qmaygame.mhxy.bilibili #梦幻仙语
   - PROCESS-NAME,com.qmzg2.bilibili #全民主公Ⅱ
   - PROCESS-NAME,com.qpyx.zyj.bilibili #作妖计
+  - PROCESS-NAME,com.qqgame.happymj #腾讯欢乐麻将全集
   - PROCESS-NAME,com.qqgame.hlddz #欢乐斗地主
   - PROCESS-NAME,com.qqgame.mic #英雄杀
   - PROCESS-NAME,com.qqyy.blzlmmm.bilibili #部落战联盟
