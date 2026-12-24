@@ -115,7 +115,7 @@ PROCESS-NAME,com.k7k7.goujihd.mi,{{ rule }} # 多乐够级
 PROCESS-NAME,com.k7k7.shengjihd.mi,{{ rule }} # 多乐升级
 PROCESS-NAME,com.kiloo.subwaysurf,{{ rule }} # 地铁跑酷-哈尔滨文旅联动
 PROCESS-NAME,com.kingdomrush4.mi,{{ rule }} # 王国保卫战4
-PROCESS-NAME,com.knight.union.mi,{{ rule }} # 元气骑士-电玩嘉年华开启
+PROCESS-NAME,com.knight.union.mi,{{ rule }} # 元气骑士-肉鸽地牢像素射击
 PROCESS-NAME,com.ks.jybh.mi,{{ rule }} # 解压宝盒
 PROCESS-NAME,com.kunpo.myhome.mi,{{ rule }} # 我的小家
 PROCESS-NAME,com.kurogame.haru.mi,{{ rule }} # 战双帕弥什
@@ -218,7 +218,7 @@ PROCESS-NAME,com.tencent.tmgp.NBA,{{ rule }} # 最强美职篮
 PROCESS-NAME,com.tencent.tmgp.pubgmhd,{{ rule }} # 和平精英：雪战冬日版本上线
 PROCESS-NAME,com.tencent.tmgp.qqx5,{{ rule }} # QQ炫舞
 PROCESS-NAME,com.tencent.tmgp.sgame,{{ rule }} # 王者荣耀
-PROCESS-NAME,com.tencent.tmgp.speedmobile,{{ rule }} # QQ飞车-9周年提豪车
+PROCESS-NAME,com.tencent.tmgp.speedmobile,{{ rule }} # QQ飞车
 PROCESS-NAME,com.tencent.tmgp.ttmj,{{ rule }} # 麻将来了
 PROCESS-NAME,com.tencent.tmgp.WePop,{{ rule }} # 跑跑卡丁车官方竞速版
 PROCESS-NAME,com.tencent.tmgp.wuxia,{{ rule }} # 天涯明月刀&middot;世界
@@ -257,7 +257,7 @@ PROCESS-NAME,com.xplaygame.zjgq.mi,{{ rule }} # 指尖钢琴
 PROCESS-NAME,com.yhhy.whrhx.mi,{{ rule }} # 无悔华夏-大宋
 PROCESS-NAME,com.yingxiong.dftk1.mi,{{ rule }} # 巅峰坦克
 PROCESS-NAME,com.yingxiong.dfzj.mi,{{ rule }} # 巅峰战舰
-PROCESS-NAME,com.yingxiong.hero.mi,{{ rule }} # 王牌战争-折扣季
+PROCESS-NAME,com.yingxiong.hero.mi,{{ rule }} # 王牌战争-双旦狂欢
 PROCESS-NAME,com.ynwl.ozkcmns.mi,{{ rule }} # 欧洲卡车模拟3
 PROCESS-NAME,com.ynwl.yhmnq.mi,{{ rule }} # 烟花燃放模拟器
 PROCESS-NAME,com.yodo1.ctr2.XIAOMI_01,{{ rule }} # 割绳子2
