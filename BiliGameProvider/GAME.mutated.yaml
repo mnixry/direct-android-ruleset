@@ -69,6 +69,7 @@ payload:
   - PROCESS-NAME,com.block.jungojam.cn.bilibili #集合！浆果镇（测试服）
   - PROCESS-NAME,com.bmystu.peng.bilibili #夜幕之下
   - PROCESS-NAME,com.boxgames.ysr.bilibili #冲啊原始人
+  - PROCESS-NAME,com.budapp.biyoudideshijie.bilibili #碧优蒂的世界
   - PROCESS-NAME,com.bxplus.bilibili #浩天神域
   - PROCESS-NAME,com.BYBY.CTGZ.bilibili #长藤古宅：替童（测试服）
   - PROCESS-NAME,com.caohua.dgqzywm.bilibili #帝国：权杖与文明
@@ -90,7 +91,6 @@ payload:
   - PROCESS-NAME,com.chyo.dyshz.bilibili #大洋守护者
   - PROCESS-NAME,com.cipaishe.wuhua.bilibili #物华弥新
   - PROCESS-NAME,com.clgame.atmyxjz.bilibili #奥特曼英雄决战（测试服）
-  - PROCESS-NAME,com.clgame.qmyxatm.bilibili #全民奥特曼之银河英雄
   - PROCESS-NAME,com.cm.hksjn.bilibili #花开时见你
   - PROCESS-NAME,com.cm.xttc.bilibili #星途天城
   - PROCESS-NAME,com.cmge.ccz.bilibili #新三国志曹操传

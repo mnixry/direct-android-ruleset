@@ -205,7 +205,7 @@ PROCESS-NAME,com.tencent.hyrzol,{{ rule }} # 火影忍者：忍者新世代
 PROCESS-NAME,com.tencent.jkchess,{{ rule }} # 金铲铲之战
 PROCESS-NAME,com.tencent.KiHan,{{ rule }} # 火影忍者
 PROCESS-NAME,com.tencent.lolm,{{ rule }} # 英雄联盟手游
-PROCESS-NAME,com.tencent.mf.uam,{{ rule }} # 暗区突围-终结者2联动送60抽
+PROCESS-NAME,com.tencent.mf.uam,{{ rule }} # 暗区突围-C2S1赛季1月8日开启
 PROCESS-NAME,com.tencent.pao,{{ rule }} # 天天酷跑
 PROCESS-NAME,com.tencent.qqgame.xq,{{ rule }} # 天天象棋
 PROCESS-NAME,com.tencent.tmgp.cf,{{ rule }} # 穿越火线-枪战王者（火线新生）
