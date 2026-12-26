@@ -4,6 +4,7 @@ payload:
   - PROCESS-NAME,cn.com.xingame.yrsswde #三生问道：0.1折
   - PROCESS-NAME,cn.skybox.breezegirl.bilibili #神行少女
   - PROCESS-NAME,cn.ss911.android.bilibili #推理学院
+  - PROCESS-NAME,cn.yomio.zeroera.bilibili #赤潮：零纪元（测试服）
   - PROCESS-NAME,com.A3donkeys.loveBits.bilibili #全心爱你
   - PROCESS-NAME,com.actgames.bbee.bilibili #苍翼：混沌效应
   - PROCESS-NAME,com.ahlh.dgymf.bilibili #帝国与魔法
@@ -110,6 +111,7 @@ payload:
   - PROCESS-NAME,com.cq.yyqy.bilibili #永夜起源
   - PROCESS-NAME,com.cqgame.yzzh.bilibili #勇者之海
   - PROCESS-NAME,com.crazysports.qcfy2020.bilibili #球场风云（停止合作）
+  - PROCESS-NAME,com.crazysports.syzt.bilibili #闪耀之塔（测试服）
   - PROCESS-NAME,com.crossgate.kuaishou.bilibili #魔力宝贝：旅人
   - PROCESS-NAME,com.cultivation.zmda.bilibili #我要当老祖
   - PROCESS-NAME,com.cy.wjbwz.bilibili #无尽保卫战
@@ -266,7 +268,6 @@ payload:
   - PROCESS-NAME,com.hi4fun.ldsg.bilibili #零度曙光
   - PROCESS-NAME,com.higame.bfzy.bilibili #百分之一
   - PROCESS-NAME,com.higame.cskxj.bilibili #超时空星舰
-  - PROCESS-NAME,com.higame.mmtf.bilibili #萌萌塔防
   - PROCESS-NAME,com.hlzh.cdhrx.bilibili #幻灵召唤
   - PROCESS-NAME,com.hnhy.blrpj.bilibili #不良人：破局
   - PROCESS-NAME,com.hnmj.wwqs.bilibili #无畏骑士
@@ -515,6 +516,7 @@ payload:
   - PROCESS-NAME,com.netease.pm02 #天谕
   - PROCESS-NAME,com.netease.pm03 #忘川风华录
   - PROCESS-NAME,com.netease.qrsj #七日世界
+  - PROCESS-NAME,com.netease.shql #山海奇旅（测试服）
   - PROCESS-NAME,com.netease.sjzw #世界之外
   - PROCESS-NAME,com.netease.sjzw.bilibili #世界之外（账号绑定工具）
   - PROCESS-NAME,com.netease.sky #光·遇
@@ -705,7 +707,6 @@ payload:
   - PROCESS-NAME,com.taolu.freakplanet.bilibili #妙奇星球
   - PROCESS-NAME,com.taoqipao.myrzg.bilibili #深渊之歌（测试服）
   - PROCESS-NAME,com.tbg.galaxyreavers.bilibili #银河掠夺者
-  - PROCESS-NAME,com.tbg.silentclash.bilibili #无声冲突
   - PROCESS-NAME,com.tdgame.aliya.bilibili #彼方的她
   - PROCESS-NAME,com.tech300.lxhb.bilibili #连续黑白
   - PROCESS-NAME,com.tech300.nonogram.bilibili #每天数独
@@ -719,6 +720,7 @@ payload:
   - PROCESS-NAME,com.tencent.fiftyone.yc #桃源深处有人家
   - PROCESS-NAME,com.tencent.fs.xxsd #修仙时代（测试服）
   - PROCESS-NAME,com.tencent.game.rhythmmaster #节奏大师
+  - PROCESS-NAME,com.tencent.gate #白荆回廊
   - PROCESS-NAME,com.tencent.gjyz #星际理想国（招募测试）
   - PROCESS-NAME,com.tencent.hhw #航海王：壮志雄心
   - PROCESS-NAME,com.tencent.huajing #画境长恨歌
@@ -945,6 +947,7 @@ payload:
   - PROCESS-NAME,com.yxa.ldsgzyh.bilibili #乱弹三国志
   - PROCESS-NAME,com.yxa.sgwgcbyzyh.bilibili #冲吧勇者
   - PROCESS-NAME,com.yxa.zzwqyh.bilibili #征战王权
+  - PROCESS-NAME,com.yxmxt.hardtime.bilibili #英雄冒险团
   - PROCESS-NAME,com.yy.dwslfz.bilibili #动物：森林法则
   - PROCESS-NAME,com.yy.mzlqjmzd.bilibili #美职篮奇迹梦之队
   - PROCESS-NAME,com.yy.nbalqsj.bilibili #美职篮篮球世界
