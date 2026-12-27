@@ -102,7 +102,6 @@ PROCESS-NAME,com.cmge.ssjd.bilibili,{{ rule }} # 境界-死神激斗
 PROCESS-NAME,com.cmge.trunknaruto.bilibili,{{ rule }} # 火影忍者：木叶高手
 PROCESS-NAME,com.cmge.wdyjrj.bilibili,{{ rule }} # 我的御剑日记
 PROCESS-NAME,com.cmge.xianjianshijie.bilibili,{{ rule }} # 仙剑世界
-PROCESS-NAME,com.cmge.xiaohua.bilibili,{{ rule }} # 校花梦工厂
 PROCESS-NAME,com.cmge.zsgwsb.bilibili,{{ rule }} # 真•三国无双 霸
 PROCESS-NAME,com.cmsj.gctx.bilibili,{{ rule }} # 攻城天下
 PROCESS-NAME,com.co.zjhy.bilibili,{{ rule }} # 创世战车
@@ -394,7 +393,6 @@ PROCESS-NAME,com.leniu.dpcqln.bilibili,{{ rule }} # 斗破苍穹
 PROCESS-NAME,com.leniu.lyj.bilibili,{{ rule }} # 灵妖劫
 PROCESS-NAME,com.leniu.shjx.bilibili,{{ rule }} # 山海烬墟
 PROCESS-NAME,com.leniu.yslj.bilibili,{{ rule }} # 异兽灵境
-PROCESS-NAME,com.leniu.ysqy.bilibili,{{ rule }} # 云上契约
 PROCESS-NAME,com.leniu.yzhsl.bilibili,{{ rule }} # 勇者幻兽录
 PROCESS-NAME,com.leniu.zhxx.bilibili,{{ rule }} # 真魂修仙
 PROCESS-NAME,com.leting.picatown.bilibili,{{ rule }} # 皮卡堂之梦想起源
@@ -445,6 +443,7 @@ PROCESS-NAME,com.megagame.crosscore.bilibili,{{ rule }} # 交错战线
 PROCESS-NAME,com.metek.ultraman.bilibili,{{ rule }} # 奥特曼系列OL
 PROCESS-NAME,com.mfzl.ylhy.bilibili,{{ rule }} # 魔法之路
 PROCESS-NAME,com.mfzr.starkey.bilibili,{{ rule }} # 心之钥
+PROCESS-NAME,com.mg.yszml.bilibili,{{ rule }} # 云深掌门路
 PROCESS-NAME,com.mghy.skzj.bilibili,{{ rule }} # 时空之镜
 PROCESS-NAME,com.miaorui.d7hy.bilibili,{{ rule }} # 第七幻域
 PROCESS-NAME,com.migu.mgxlzl.bilibili,{{ rule }} # 驯龙之旅
@@ -542,7 +541,6 @@ PROCESS-NAME,com.netease.yyslscn,{{ rule }} # 燕云十六声
 PROCESS-NAME,com.netease.yzs,{{ rule }} # 影之诗
 PROCESS-NAME,com.netease.yzs.bili,{{ rule }} # 影之诗（账号绑定工具）
 PROCESS-NAME,com.netkuu.tjjs.bilibili,{{ rule }} # 长生：天机降世
-PROCESS-NAME,com.nextjoy.xlgs.bilibili,{{ rule }} # 驯龙高手：旅程
 PROCESS-NAME,com.nomoga.fsandroid.bilibili,{{ rule }} # 封神幻想世界
 PROCESS-NAME,com.nsn592.bubblefish.bilibili,{{ rule }} # 萌鱼泡泡
 PROCESS-NAME,com.omnidreamgames.zcnws.bilibili,{{ rule }} # 女武神战纪
