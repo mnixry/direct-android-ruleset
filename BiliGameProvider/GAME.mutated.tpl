@@ -9,6 +9,7 @@ PROCESS-NAME,com.A3donkeys.loveBits.bilibili,{{ rule }} # 全心爱你
 PROCESS-NAME,com.actgames.bbee.bilibili,{{ rule }} # 苍翼：混沌效应
 PROCESS-NAME,com.ahlh.dgymf.bilibili,{{ rule }} # 帝国与魔法
 PROCESS-NAME,com.ahlh.dhdp.bilibili,{{ rule }} # 斗破：莫欺少年穷
+PROCESS-NAME,com.ahlh.dldldshh.bilibili,{{ rule }} # 斗罗大陆：第十魂环
 PROCESS-NAME,com.ahlh.frxxzrjp.bilibili,{{ rule }} # 凡人修仙传：人界篇
 PROCESS-NAME,com.ahlh.lqsxy.bilibili,{{ rule }} # 龙骑士学园
 PROCESS-NAME,com.ahlh.xzmsl.bilibili,{{ rule }} # 织梦森林
@@ -387,6 +388,7 @@ PROCESS-NAME,com.leiting.wjcs.bilibili,{{ rule }} # 问剑长生
 PROCESS-NAME,com.leiting.wxs.bilibili,{{ rule }} # 五行师
 PROCESS-NAME,com.leiting.xswc.bilibili,{{ rule }} # 像素危城
 PROCESS-NAME,com.leiting.yxhs.bilibili,{{ rule }} # 异象回声
+PROCESS-NAME,com.leiting.zhz.a,{{ rule }} # 甄嬛传
 PROCESS-NAME,com.leiting.zjcs.bilibili,{{ rule }} # 杖剑传说
 PROCESS-NAME,com.leiyan.mdjl.bilibili,{{ rule }} # 锚点降临
 PROCESS-NAME,com.leniu.dpcqln.bilibili,{{ rule }} # 斗破苍穹
@@ -555,7 +557,6 @@ PROCESS-NAME,com.papegames.evol.bili,{{ rule }} # 恋与制作人
 PROCESS-NAME,com.papegames.infinitynikki.bilibili,{{ rule }} # 无限暖暖
 PROCESS-NAME,com.papegames.lysk.cn.bilibili,{{ rule }} # 恋与深空
 PROCESS-NAME,com.papegames.nn4.bilibili,{{ rule }} # 闪耀暖暖
-PROCESS-NAME,com.PGSoul.BOG.bilibili,{{ rule }} # 巨龙城堡
 PROCESS-NAME,com.PGSoul.BOG2.pangu.bilibili,{{ rule }} # 古魂
 PROCESS-NAME,com.phxh.nlddev.bilibili,{{ rule }} # 雪松
 PROCESS-NAME,com.pi.czrxdfirst,{{ rule }} # 超自然行动组
@@ -677,7 +678,6 @@ PROCESS-NAME,com.styx.xzy.bilibili,{{ rule }} # 星之翼
 PROCESS-NAME,com.styx.zsgwstx.bilibili,{{ rule }} # 真・三国无双 天下
 PROCESS-NAME,com.sunborn.neuralcloud.cn.bilibili,{{ rule }} # 少女前线：云图计划
 PROCESS-NAME,com.Sunborn.SnqxExilium.bilibili,{{ rule }} # 少女前线2：追放
-PROCESS-NAME,com.sunking.as3d.bilibili,{{ rule }} # 人征塔战
 PROCESS-NAME,com.supercell.boombeach.bilibili,{{ rule }} # 海岛奇兵账号绑定工具
 PROCESS-NAME,com.sy.dldlhsdj.bilibili,{{ rule }} # 斗罗大陆：魂师对决
 PROCESS-NAME,com.sy.manor.bilibili,{{ rule }} # 新庄园时代
@@ -973,6 +973,7 @@ PROCESS-NAME,com.zhuohua.qzzm.bilibili,{{ rule }} # 全职掌门
 PROCESS-NAME,com.zhuziplay.lvmeng.op.bilibili,{{ rule }} # 绿梦：时空之声
 PROCESS-NAME,com.zhw.bqdzz.bilibili,{{ rule }} # 兵器大作战
 PROCESS-NAME,com.zihua.cxzj.bilibili,{{ rule }} # 晨曦战纪
+PROCESS-NAME,com.zjhy.frylz.bilibili,{{ rule }} # 凡人御灵传
 PROCESS-NAME,com.zlongame.cn.epicseven.bilibili,{{ rule }} # 第七史诗
 PROCESS-NAME,com.zlongame.cn.phoenix.bilibili,{{ rule }} # 龙魂旅人
 PROCESS-NAME,com.zlongame.cn.ro.bilibili,{{ rule }} # 仙境传说：新启航

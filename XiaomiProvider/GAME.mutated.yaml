@@ -24,7 +24,6 @@ payload:
   - PROCESS-NAME,com.cbest.qcmnq.mi #汽车模拟器2022
   - PROCESS-NAME,com.cbest.qmpyjpfc.mi #全民漂移：极品飞车
   - PROCESS-NAME,com.ccyiyo.story.mi #楼下的早餐店
-  - PROCESS-NAME,com.chuazhuang.mxhzs.mi #明星化妆师-美妆达人模拟
   - PROCESS-NAME,com.cis.jiangnan.mi #江南百景图
   - PROCESS-NAME,com.cmcm.arrowio_cn.mi #弓箭手大作战
   - PROCESS-NAME,com.cmplay.dancingline.mi #跳舞的线
@@ -138,7 +137,7 @@ payload:
   - PROCESS-NAME,com.martian.RoomEscape4.mi #密室逃脱影城之谜4
   - PROCESS-NAME,com.martian.sggz.mi #三国哈哈哈
   - PROCESS-NAME,com.mengmi.majiang.mi #欢乐真人麻将
-  - PROCESS-NAME,com.metek.ultraman.mi #奥特曼系列OL-豪腕刚力战士
+  - PROCESS-NAME,com.metek.ultraman.mi #奥特曼系列OL-十一周年庆
   - PROCESS-NAME,com.mfp.jelly.xiaomi #宾果消消消
   - PROCESS-NAME,com.miHoYo.bh3.mi #崩坏3-天外孑行
   - PROCESS-NAME,com.miHoYo.wd.mi #未定事件簿

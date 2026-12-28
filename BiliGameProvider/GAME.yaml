@@ -9,6 +9,7 @@ payload:
   - PROCESS-NAME,com.actgames.bbee.bilibili #苍翼：混沌效应
   - PROCESS-NAME,com.ahlh.dgymf.bilibili #帝国与魔法
   - PROCESS-NAME,com.ahlh.dhdp.bilibili #斗破：莫欺少年穷
+  - PROCESS-NAME,com.ahlh.dldldshh.bilibili #斗罗大陆：第十魂环
   - PROCESS-NAME,com.ahlh.frxxzrjp.bilibili #凡人修仙传：人界篇
   - PROCESS-NAME,com.ahlh.lqsxy.bilibili #龙骑士学园
   - PROCESS-NAME,com.ahlh.xzmsl.bilibili #织梦森林
@@ -387,6 +388,7 @@ payload:
   - PROCESS-NAME,com.leiting.wxs.bilibili #五行师
   - PROCESS-NAME,com.leiting.xswc.bilibili #像素危城
   - PROCESS-NAME,com.leiting.yxhs.bilibili #异象回声
+  - PROCESS-NAME,com.leiting.zhz.a #甄嬛传
   - PROCESS-NAME,com.leiting.zjcs.bilibili #杖剑传说
   - PROCESS-NAME,com.leiyan.mdjl.bilibili #锚点降临
   - PROCESS-NAME,com.leniu.dpcqln.bilibili #斗破苍穹
@@ -555,7 +557,6 @@ payload:
   - PROCESS-NAME,com.papegames.infinitynikki.bilibili #无限暖暖
   - PROCESS-NAME,com.papegames.lysk.cn.bilibili #恋与深空
   - PROCESS-NAME,com.papegames.nn4.bilibili #闪耀暖暖
-  - PROCESS-NAME,com.PGSoul.BOG.bilibili #巨龙城堡
   - PROCESS-NAME,com.PGSoul.BOG2.pangu.bilibili #古魂
   - PROCESS-NAME,com.phxh.nlddev.bilibili #雪松
   - PROCESS-NAME,com.pi.czrxdfirst #超自然行动组
@@ -677,7 +678,6 @@ payload:
   - PROCESS-NAME,com.styx.zsgwstx.bilibili #真・三国无双 天下
   - PROCESS-NAME,com.sunborn.neuralcloud.cn.bilibili #少女前线：云图计划
   - PROCESS-NAME,com.Sunborn.SnqxExilium.bilibili #少女前线2：追放
-  - PROCESS-NAME,com.sunking.as3d.bilibili #人征塔战
   - PROCESS-NAME,com.supercell.boombeach.bilibili #海岛奇兵账号绑定工具
   - PROCESS-NAME,com.sy.dldlhsdj.bilibili #斗罗大陆：魂师对决
   - PROCESS-NAME,com.sy.manor.bilibili #新庄园时代
@@ -973,6 +973,7 @@ payload:
   - PROCESS-NAME,com.zhuziplay.lvmeng.op.bilibili #绿梦：时空之声
   - PROCESS-NAME,com.zhw.bqdzz.bilibili #兵器大作战
   - PROCESS-NAME,com.zihua.cxzj.bilibili #晨曦战纪
+  - PROCESS-NAME,com.zjhy.frylz.bilibili #凡人御灵传
   - PROCESS-NAME,com.zlongame.cn.epicseven.bilibili #第七史诗
   - PROCESS-NAME,com.zlongame.cn.phoenix.bilibili #龙魂旅人
   - PROCESS-NAME,com.zlongame.cn.ro.bilibili #仙境传说：新启航
