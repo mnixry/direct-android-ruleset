@@ -217,7 +217,7 @@ payload:
   - PROCESS-NAME,com.gg.lostword.bilibili #东方归言录
   - PROCESS-NAME,com.ginicat.sweet.bilibili #弹力果冻
   - PROCESS-NAME,com.glkj.lhcx.bilibili #灵魂潮汐
-  - PROCESS-NAME,com.gnsbt.Shgame.bilibili #高能手办团
+  - PROCESS-NAME,com.gm.kjfzd.bilibili #开间服装店
   - PROCESS-NAME,com.goatgames.dlls.cn.bilibili #地牢猎手6
   - PROCESS-NAME,com.gx.sw.qa.fkssj.bilibili #疯狂水世界
   - PROCESS-NAME,com.gzchukai.wzlr.bilibili #王者猎人
@@ -445,7 +445,6 @@ payload:
   - PROCESS-NAME,com.metek.ultraman.bilibili #奥特曼系列OL
   - PROCESS-NAME,com.mfzl.ylhy.bilibili #魔法之路
   - PROCESS-NAME,com.mfzr.starkey.bilibili #心之钥
-  - PROCESS-NAME,com.mg.yszml.bilibili #云深掌门路
   - PROCESS-NAME,com.mghy.skzj.bilibili #时空之镜
   - PROCESS-NAME,com.miaorui.d7hy.bilibili #第七幻域
   - PROCESS-NAME,com.migu.mgxlzl.bilibili #驯龙之旅
@@ -496,7 +495,6 @@ payload:
   - PROCESS-NAME,com.netease.l28 #星绘友晴天（测试服）
   - PROCESS-NAME,com.netease.ldxy #乱斗西游2
   - PROCESS-NAME,com.netease.lglr #星际猎人
-  - PROCESS-NAME,com.netease.lrs #狼人杀
   - PROCESS-NAME,com.netease.lsdmx #灵兽大冒险
   - PROCESS-NAME,com.netease.ma167 #歧路旅人：大陆的霸者
   - PROCESS-NAME,com.netease.ma84.bilibili #游戏王：决斗链接
@@ -570,7 +568,6 @@ payload:
   - PROCESS-NAME,com.playwhale.bilibili #守望英雄
   - PROCESS-NAME,com.pook.foodgame.bilibili #爆炒江湖
   - PROCESS-NAME,com.popcap.pvz2cthd.bilibili #植物大战僵尸2
-  - PROCESS-NAME,com.potian.aotu.bilibili #凹凸世界：彩虹收藏家
   - PROCESS-NAME,com.project.Mooncn #代号：Moon
   - PROCESS-NAME,com.pwrd.mzlite.bilibili #梦幻新诛仙：轻享
   - PROCESS-NAME,com.pwrd.p5x.bilibili #女神异闻录：夜幕魅影
@@ -618,6 +615,7 @@ payload:
   - PROCESS-NAME,com.seasun.jxqy0.bilibili #剑侠情缘·零
   - PROCESS-NAME,com.seasun.jxsj3.bilibili #剑侠世界3
   - PROCESS-NAME,com.seasungame.jxsj4.bilibili #剑侠世界4：无限
+  - PROCESS-NAME,com.seayoo.ab2.bilibili #愤怒的小鸟：经典归来
   - PROCESS-NAME,com.seayoo.ggd.bilibili #鹅鸭杀
   - PROCESS-NAME,com.seayoo.zero.bilibili #不朽箴言
   - PROCESS-NAME,com.senlin.wdzz.bilibili #我的战争
@@ -718,7 +716,6 @@ payload:
   - PROCESS-NAME,com.tencent.fiftyone.yc #桃源深处有人家
   - PROCESS-NAME,com.tencent.fs.xxsd #修仙时代（测试服）
   - PROCESS-NAME,com.tencent.game.rhythmmaster #节奏大师
-  - PROCESS-NAME,com.tencent.gate #白荆回廊
   - PROCESS-NAME,com.tencent.gjyz #星际理想国（招募测试）
   - PROCESS-NAME,com.tencent.hhw #航海王：壮志雄心
   - PROCESS-NAME,com.tencent.huajing #画境长恨歌
@@ -927,6 +924,7 @@ payload:
   - PROCESS-NAME,com.youzu.xdmbj.bilibili #新盗墓笔记
   - PROCESS-NAME,com.yq.ssdl.ssdl_bilibili #史诗大陆
   - PROCESS-NAME,com.yql.yqdys.bilibili #一起当勇士
+  - PROCESS-NAME,com.ys.lmtg.bilibili #黎明特攻
   - PROCESS-NAME,com.ys.wsdzg.bilibili #我是大主公
   - PROCESS-NAME,com.ysys.djxy.bilibili #刀剑仙域
   - PROCESS-NAME,com.yuemian.fzhd.zggj2.bilibili #海岛勇士

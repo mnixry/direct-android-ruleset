@@ -214,10 +214,11 @@ PROCESS-NAME,com.tencent.tmgp.hjol,{{ rule }} # 红警OL
 PROCESS-NAME,com.tencent.tmgp.jnbg2,{{ rule }} # 纪念碑谷2
 PROCESS-NAME,com.tencent.tmgp.lv,{{ rule }} # 光与夜之恋
 PROCESS-NAME,com.tencent.tmgp.NBA,{{ rule }} # 最强美职篮
-PROCESS-NAME,com.tencent.tmgp.pubgmhd,{{ rule }} # 和平精英：雪战冬日版本上线
+PROCESS-NAME,com.tencent.tmgp.pubgmhd,{{ rule }} # 和平精英：1.1起保底领20连抽
 PROCESS-NAME,com.tencent.tmgp.qqx5,{{ rule }} # QQ炫舞
-PROCESS-NAME,com.tencent.tmgp.sgame,{{ rule }} # 王者荣耀
+PROCESS-NAME,com.tencent.tmgp.sgame,{{ rule }} # 王者荣耀-S46赛季 八方大吉
 PROCESS-NAME,com.tencent.tmgp.speedmobile,{{ rule }} # QQ飞车
+PROCESS-NAME,com.tencent.tmgp.tstl,{{ rule }} # 天龙八部手游
 PROCESS-NAME,com.tencent.tmgp.ttmj,{{ rule }} # 麻将来了
 PROCESS-NAME,com.tencent.tmgp.WePop,{{ rule }} # 跑跑卡丁车官方竞速版
 PROCESS-NAME,com.tencent.tmgp.wuxia,{{ rule }} # 天涯明月刀&middot;世界
