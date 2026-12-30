@@ -10,7 +10,6 @@ payload:
   - PROCESS-NAME,cn.beichenstudio.gravebound #掘坟求财
   - PROCESS-NAME,cn.budapp.biyoudideshijie #碧优蒂的世界
   - PROCESS-NAME,cn.canjuanjianghu.webshell #残卷江湖
-  - PROCESS-NAME,cn.chiyue.changjie #赤月长街
   - PROCESS-NAME,cn.daodebt.playtest #道友，该还钱了
   - PROCESS-NAME,cn.domesequence.ecology #生态链之穹顶序列
   - PROCESS-NAME,cn.dxyx.wangyueche #开个网约车
@@ -28,22 +27,26 @@ payload:
   - PROCESS-NAME,cn.manzhen.slowframe #慢帧
   - PROCESS-NAME,cn.meadow.triples #咩谷叠叠乐
   - PROCESS-NAME,cn.milkday.homebook #这家没我得散
+  - PROCESS-NAME,cn.mistarchive.case06 #答辩前夜
+  - PROCESS-NAME,cn.mistarchive.case07 #雪夜镖局
   - PROCESS-NAME,cn.moyun.swordarray.taptap #墨韵剑阵
   - PROCESS-NAME,cn.neigongjianghu.game #内功江湖
   - PROCESS-NAME,cn.nightsoup.detective.t1174596 #海龟汤 · 深夜推理社
   - PROCESS-NAME,cn.onegogame.mozhenshoucheng #墨阵守城
-  - PROCESS-NAME,cn.overfit.modelsurvivor #模型幸存者
   - PROCESS-NAME,cn.qingwu.tiandao #众生修仙，我即天道
   - PROCESS-NAME,cn.qingyun.sanhe #青云
   - PROCESS-NAME,cn.qinyue.nanchi #南池旧闻
+  - PROCESS-NAME,cn.rustfall.riftexpedition.mobile #锈潮防线·裂隙远征
   - PROCESS-NAME,cn.sanguo.mingjianglu.godotpreview #列阵三国
   - PROCESS-NAME,cn.shanhezhi.hanfield #山河志
   - PROCESS-NAME,cn.shuyu.dawnbattle #数域-破晓之战
+  - PROCESS-NAME,cn.studio1000xun.qitan #这根本不是奇潭
   - PROCESS-NAME,cn.sunline.gp #逐日线
   - PROCESS-NAME,cn.taptap.miwu.shelter #余雾
   - PROCESS-NAME,cn.tianhe.wuxianxiuxian.lite #无限修真
   - PROCESS-NAME,cn.vstudio.eel.ipay #英雄别浪（Future Battle）
   - PROCESS-NAME,cn.wuguang.nextdawn #下一站，天亮
+  - PROCESS-NAME,cn.wuhairandeng.game #雾灯航记
   - PROCESS-NAME,cn.xianyue.soundwalker #音波行者
   - PROCESS-NAME,cn.xingwan.drive #沙漠狂飙极速飞车
   - PROCESS-NAME,cn.yichou.game #一抽定命
@@ -55,6 +58,7 @@ payload:
   - PROCESS-NAME,com.Afterburn.Railbound.gamet #轨道连结
   - PROCESS-NAME,com.afterthetide.island #退潮之后
   - PROCESS-NAME,com.AikesiGame.CAC #我想成为创造者
+  - PROCESS-NAME,com.aimowei.xiezuo.tanke #铁脉协防
   - PROCESS-NAME,com.aistory.miaozi #喵子别动！
   - PROCESS-NAME,com.akls.hxndl.qhzwdjq #拳王之我的街区
   - PROCESS-NAME,com.akls.sdxxk.jxzxc #极限自行车
@@ -73,9 +77,11 @@ payload:
   - PROCESS-NAME,com.anzheng.game.xxx #消消侠
   - PROCESS-NAME,com.aomplr.cdcxox #绒灯夜渡
   - PROCESS-NAME,com.apexbay.racing #急弯竞速-最后的自由
+  - PROCESS-NAME,com.apocalypseracer.lastdrive #末日疾驰
   - PROCESS-NAME,com.app.chinaHero #华夏古战略
   - PROCESS-NAME,com.arktools.famu #伐木工大亨3D
   - PROCESS-NAME,com.ashenthrone.game #星陨之地
+  - PROCESS-NAME,com.ashfall.dawn2031 #黎明：2031
   - PROCESS-NAME,com.aurorapulse.game #激光脉冲
   - PROCESS-NAME,com.avgplus.g2749a1c3 #要来只小猫吗
   - PROCESS-NAME,com.ayih.xiangsumaoganhai #像素小猫赶海
@@ -83,7 +89,6 @@ payload:
   - PROCESS-NAME,com.babelnucleus.neverrealm #Never Realm
   - PROCESS-NAME,com.bailing.frostvalley #疯狂雪世界
   - PROCESS-NAME,com.bailixisheng.chaoshikongguaidao #超时空怪盗
-  - PROCESS-NAME,com.bairi.liehuang #百日猎荒
   - PROCESS-NAME,com.baiwufengcheng.game #雾城之谜
   - PROCESS-NAME,com.baiyunworks.azureone #青鸟
   - PROCESS-NAME,com.banana.football.fake #斗球学园
@@ -95,16 +100,18 @@ payload:
   - PROCESS-NAME,com.battalionroyale.game #修真大逃杀
   - PROCESS-NAME,com.bazxgame.duola.android #朵拉的露营餐车
   - PROCESS-NAME,com.bearbunny.shaonianyou #少年游之世外行纪
+  - PROCESS-NAME,com.bengbuzhu.paotuan #奶娃严苛的训练
   - PROCESS-NAME,com.benmingxinggui.game #本命星轨
+  - PROCESS-NAME,com.betweenanomalies.hauntedchannel #怪谈频道
   - PROCESS-NAME,com.bilibili.lumi.cn #闪耀吧！噜咪
   - PROCESS-NAME,com.bilibili.mfgy #魔法工艺
   - PROCESS-NAME,com.bilibili.star.bili #梦想协奏曲！少女乐团派对！
   - PROCESS-NAME,com.bilibili.warmsnow #暖雪
-  - PROCESS-NAME,com.birdmath.app #小鸟数学
   - PROCESS-NAME,com.blackeightbattle.demo #台球快打
   - PROCESS-NAME,com.BlackIsle.Xanadu #黑白之地
   - PROCESS-NAME,com.BlackLightStudio.CluckmechOasis #鸡械绿洲
   - PROCESS-NAME,com.blizzard.wtcg.hearthstone #炉石传说
+  - PROCESS-NAME,com.blockdefense #街区防御
   - PROCESS-NAME,com.bloodmoon.survival #丧尸末日：血月求生
   - PROCESS-NAME,com.blsstudio.cleverclasp.taptap #巧匠拆金扣
   - PROCESS-NAME,com.blsstudio.lastcue.taptap #一杆清台王
@@ -121,6 +128,7 @@ payload:
   - PROCESS-NAME,com.buyi.feisheng #修仙生存指南
   - PROCESS-NAME,com.BXZZ.MixProject11 #不朽之争
   - PROCESS-NAME,com.caaaat.teamrpgidle #秘境佣兵团
+  - PROCESS-NAME,com.caihongdao.xiaoyangaichicao #小羊爱吃草
   - PROCESS-NAME,com.campbound.godot #方块物语：小小世界
   - PROCESS-NAME,com.campusnight.mobile #最后一次点名
   - PROCESS-NAME,com.candlemangames.wuxingyou.taptap #五行游
@@ -129,6 +137,7 @@ payload:
   - PROCESS-NAME,com.canglan.jiange #沧澜剑歌
   - PROCESS-NAME,com.canjian.wentian #残剑问天
   - PROCESS-NAME,com.cannedfishgame.gwybl #王国佣兵录
+  - PROCESS-NAME,com.canshuang.wenjianlu #残霜问剑录
   - PROCESS-NAME,com.canxiang.jiyuan #残响纪元
   - PROCESS-NAME,com.capecosmic.phoenotopia.gamet #不死鸟传说
   - PROCESS-NAME,com.capeworld.milkfrog #蛙蛙玩铲车
@@ -137,10 +146,10 @@ payload:
   - PROCESS-NAME,com.cbdzz.tt #纯白大作战
   - PROCESS-NAME,com.cellmarket.game #余烬囤货日
   - PROCESS-NAME,com.changanshangtu.game #长安商途·一纸契书
+  - PROCESS-NAME,com.changshengnian.game #长生念
   - PROCESS-NAME,com.chanyi.dawulin #大武林
   - PROCESS-NAME,com.chaoaixue.android.roadking #公路之王游戏
   - PROCESS-NAME,com.chaoti.cityhero #超级都市英雄
-  - PROCESS-NAME,com.chaowen.qingyuqi #青玉棋阵
   - PROCESS-NAME,com.chaowu.jianghu #超武江湖
   - PROCESS-NAME,com.chcstudio.neonzerorampage #霓虹：零界暴走
   - PROCESS-NAME,com.chenchen.wasteland #末世据点
@@ -152,6 +161,7 @@ payload:
   - PROCESS-NAME,com.ChingYing #剑影寻光
   - PROCESS-NAME,com.chipempire.prototype #晶芯帝国
   - PROCESS-NAME,com.chishau.mizpah #Mizpah
+  - PROCESS-NAME,com.chmd.jianghu #群侠江湖
   - PROCESS-NAME,com.chongsheng.shenyan #这局，我来落子
   - PROCESS-NAME,com.chuanbai.cbgj.cn #纯白轨迹
   - PROCESS-NAME,com.chun.chufangdazuozhan #我不叫厨神
@@ -186,6 +196,7 @@ payload:
   - PROCESS-NAME,com.dafeiyu.pinballabyss #大肥鱼：弹珠深渊
   - PROCESS-NAME,com.dagoujiao.bark #大狗大狗叫叫叫
   - PROCESS-NAME,com.danji.mud #侠客志MUD
+  - PROCESS-NAME,com.daoyou.qingliubao #道友请留包
   - PROCESS-NAME,com.dawnwatch.fortress #要塞守望
   - PROCESS-NAME,com.dayong.feihua #飞花大会
   - PROCESS-NAME,com.dcslad4.ad1b #地城狩猎
@@ -198,7 +209,6 @@ payload:
   - PROCESS-NAME,com.dianhun.remeberM3G #梦三国
   - PROCESS-NAME,com.dianshaxiuxian.game #点杀修仙
   - PROCESS-NAME,com.dianyou.sgdpx #水果店排序
-  - PROCESS-NAME,com.dianyou.zhengjiu #拯救游戏
   - PROCESS-NAME,com.dibiaozhixia.game #地表之下
   - PROCESS-NAME,com.dicetower.mosswood #骰灵塔
   - PROCESS-NAME,com.dingdingyu.fangcun #方寸山水志
@@ -213,7 +223,6 @@ payload:
   - PROCESS-NAME,com.doveflowers.fairycomedy1 #精灵戏剧：复读机不会获得幸福
   - PROCESS-NAME,com.dpcq.ddzl.dpcqddzltapggsb37zgx2.ddzltap #斗破苍穹：斗帝之路
   - PROCESS-NAME,com.drew.zaopendaolao #澡盆打捞队
-  - PROCESS-NAME,com.driftandcast.game #Drift and Cast
   - PROCESS-NAME,com.dsh.hoshifurizaka #星降坂夜想曲
   - PROCESS-NAME,com.dsh.siliconworkshop #硅基工坊
   - PROCESS-NAME,com.dsh.train #列车求生
@@ -243,8 +252,6 @@ payload:
   - PROCESS-NAME,com.epieplay.bcportal #桥梁工程师：传送门
   - PROCESS-NAME,com.eternalnight.express #永夜号：无尽铁道
   - PROCESS-NAME,com.evernights.island #永夜孤岛
-  - PROCESS-NAME,com.example.doomsdayconvoy #末日车队：20天求生
-  - PROCESS-NAME,com.example.echoes #EchoEs
   - PROCESS-NAME,com.example.HumanBugCleaning #人类Bug清除计划
   - PROCESS-NAME,com.example.tiantai30 #天台三十天
   - PROCESS-NAME,com.fanfan.marblego #弹球出击
@@ -278,8 +285,8 @@ payload:
   - PROCESS-NAME,com.FourFire.InfiniteSoul #无尽之炼
   - PROCESS-NAME,com.FourthFront.Magibrick #魔幻砖域
   - PROCESS-NAME,com.frank.beforetendays.protected #寒冬前十天
-  - PROCESS-NAME,com.FrogForce #奶蛙特种兵
   - PROCESS-NAME,com.frostcrown.expedition.playtest #霜冠远征
+  - PROCESS-NAME,com.frxx.xiuxianlu.test.qa #云阙拾遗
   - PROCESS-NAME,com.fudao.fangkuai #我的宠物方块世界
   - PROCESS-NAME,com.funplus.dreamdetective #梦境侦探
   - PROCESS-NAME,com.furry.shechumusic #节奏比兜
@@ -313,14 +320,15 @@ payload:
   - PROCESS-NAME,com.GrimArc.swordcombat.halfsword #半剑
   - PROCESS-NAME,com.gudeng.biaohang #孤灯镖行
   - PROCESS-NAME,com.gudong.yexinglu #古董夜行录
+  - PROCESS-NAME,com.gufeng.emberfort #命运弃子
   - PROCESS-NAME,com.gugu.twinshadows #影子双生
   - PROCESS-NAME,com.gugugu.heavyfront #雷霆炮火：重装前线
   - PROCESS-NAME,com.GUIDumCenalCompany.TurtrstoRE #TurtrstoRE
   - PROCESS-NAME,com.guijia.lasthearth.landscape #短剧末日求生模拟器
   - PROCESS-NAME,com.gumustudio.mangtan #盲探
-  - PROCESS-NAME,com.gunfire.corridor #枪火回廊
   - PROCESS-NAME,com.guyin.flyingcarracing #老马的飞行汽车竞速
   - PROCESS-NAME,com.guyungame.tt #古云传奇
+  - PROCESS-NAME,com.gymc.dd #诡域迷城
   - PROCESS-NAME,com.gzll.gj.tp #够僵
   - PROCESS-NAME,com.gzlt.dxctx.tp #大侠闯天下
   - PROCESS-NAME,com.gzt.tanggong #盛世宫宴：神都
@@ -333,6 +341,7 @@ payload:
   - PROCESS-NAME,com.hanque.sanguo.mi #免疫细胞：觉醒
   - PROCESS-NAME,com.hanzichuangqianguan.game #汉字闯千关游戏软件
   - PROCESS-NAME,com.haodimi.koushan #叩山
+  - PROCESS-NAME,com.haoxiangshiluobojing.aimakegame #上班做游戏
   - PROCESS-NAME,com.haoxin.TPS #无尽守卫
   - PROCESS-NAME,com.happy.robot.inc.pigeonpop #疯狂的鸽子
   - PROCESS-NAME,com.happyelements.silverpalace #白银之城
@@ -359,14 +368,12 @@ payload:
   - PROCESS-NAME,com.hnyg.lymz.topon #恋影迷踪
   - PROCESS-NAME,com.hnyg.syzl.topon #神域之恋
   - PROCESS-NAME,com.homzy.zqsnfy #竹书纪年三国志风云录
-  - PROCESS-NAME,com.hongguoyuan.defense3d #红果园保卫战
   - PROCESS-NAME,com.hongyun.modu.sanjing #墨渡三境
   - PROCESS-NAME,com.hookshooter.game #肉钩突击
   - PROCESS-NAME,com.horusgame #Horus
   - PROCESS-NAME,com.hottagames.yh.laohu #异环
   - PROCESS-NAME,com.hp.yyqy.gn #永夜起源
   - PROCESS-NAME,com.hpgs.afterinc #劫后公司
-  - PROCESS-NAME,com.htmlpack.game509eec2c #山门
   - PROCESS-NAME,com.HuaGame.TheTongueofDoge #舔狗之路
   - PROCESS-NAME,com.huancai.qianskej #幻彩播放器
   - PROCESS-NAME,com.huanqistudio.neonfantasy #霓虹幻想
@@ -388,7 +395,6 @@ payload:
   - PROCESS-NAME,com.ikk.lanternbaykart #灯塔湾卡丁车
   - PROCESS-NAME,com.ilongyuan.fxbp.ly #放学别跑
   - PROCESS-NAME,com.immortaljourney.cardgame #征服者：不朽之旅
-  - PROCESS-NAME,com.indie.saolei25d #结伴扫雷
   - PROCESS-NAME,com.infinityvalley.iva #无限谷
   - PROCESS-NAME,com.inkbeat.tingzhao #听招 · 第三声
   - PROCESS-NAME,com.inkblade.crimsoneclipse #墨烬斩
@@ -399,7 +405,7 @@ payload:
   - PROCESS-NAME,com.iyloft.LovinHouse2AndroidM3839Online #落樱2：千乐之章
   - PROCESS-NAME,com.izhaohe.heroes_taptap #召唤与合成
   - PROCESS-NAME,com.izhaohe.zhaohe2 #召唤与合成2
-  - PROCESS-NAME,com.jadebench.stones.lantern #开石小铺 · 灯市
+  - PROCESS-NAME,com.izlude.sgpz #三国：棋逢对手
   - PROCESS-NAME,com.JAGames.TalesoftheClan #我本布衣：世家录
   - PROCESS-NAME,com.janse.emberdash #熔火狂飙
   - PROCESS-NAME,com.jcgame.siqugongfang #四驱工坊
@@ -438,9 +444,9 @@ payload:
   - PROCESS-NAME,com.KaleidZenith.Diffusion #扩散模型：Diffusion
   - PROCESS-NAME,com.kangparty.islandparty #梦幻派对
   - PROCESS-NAME,com.kelaite.stardemo #克拉特星
+  - PROCESS-NAME,com.kelechaoren.maomaokaochuan #猫猫烤串
   - PROCESS-NAME,com.kiwigames.idle.dessert.cafe.android.cn #幸福甜点咖啡店
   - PROCESS-NAME,com.kjfzd.ts4 #开间服装店
-  - PROCESS-NAME,com.kongjiang.yihao #空降飞机大战
   - PROCESS-NAME,com.kongzhong.xom.android #创世战车
   - PROCESS-NAME,com.kunpo.bit #比特小队
   - PROCESS-NAME,com.kurogame.haru.hero #战双帕弥什
@@ -482,14 +488,11 @@ payload:
   - PROCESS-NAME,com.lilyharbor.isles #铃兰群岛
   - PROCESS-NAME,com.ling.shenji.zuyuelunpan #租约轮盘
   - PROCESS-NAME,com.lingbaopaidui.cnpongs #灵宝派对
-  - PROCESS-NAME,com.lingdian.sheizaiqiaomen #谁在敲门
-  - PROCESS-NAME,com.linggan.cardstory #灵感牌物语
   - PROCESS-NAME,com.lingjiangchuan.game #灵匠小传
   - PROCESS-NAME,com.lingxigames.hysg.cn #荒原曙光
   - PROCESS-NAME,com.lingxigames.lqsn.cn.tap #篮球少女：飞跃巅峰
   - PROCESS-NAME,com.lingxigames.rocs.tap #仙境传说：重生
   - PROCESS-NAME,com.linjingshouwei.forestguard.preview105 #林境守卫
-  - PROCESS-NAME,com.linshuang.qushiren #驱尸人
   - PROCESS-NAME,com.LiquidMeowGames.MessyUp #萌宠拆拆乐
   - PROCESS-NAME,com.liuliyao.kilnledger #琉璃窑手记
   - PROCESS-NAME,com.liuming.yongzhuixiazhi #永追之夏
@@ -521,7 +524,6 @@ payload:
   - PROCESS-NAME,com.mangofun.skzj #时空之镜
   - PROCESS-NAME,com.manjuu.promilia #蓝色星原：旅谣
   - PROCESS-NAME,com.mantianxing.feituxinjiyuan #废土：新纪元
-  - PROCESS-NAME,com.mantou.shudusanguo #数独三国
   - PROCESS-NAME,com.maobuyongshangban2 #猫不用上班2
   - PROCESS-NAME,com.maodie.yuanzhuo #圆桌联赛
   - PROCESS-NAME,com.MaoDuo.ApologizeSimulator #道歉模拟器
@@ -529,13 +531,13 @@ payload:
   - PROCESS-NAME,com.martian.cqwzlx.taptap #重启未知旅行
   - PROCESS-NAME,com.maseai.msplanet #麦思星球
   - PROCESS-NAME,com.matchacat.yangyiduoyun #养一朵云
+  - PROCESS-NAME,com.meiqian.cafe #像素咖啡主理人
   - PROCESS-NAME,com.memproject.mem #M·E·M
   - PROCESS-NAME,com.mengmeng.dilaoyongzhe #像素地牢大冒险
   - PROCESS-NAME,com.mengpotang.mistsurvival #迷雾岛屿求生
   - PROCESS-NAME,com.mengpotang.ZombieTide #尸潮如水：生存
   - PROCESS-NAME,com.mengyousanjie.offline #梦游三界
   - PROCESS-NAME,com.meowsoft.hbemerald #隐匿按钮：绿宝石
-  - PROCESS-NAME,com.meowwooftower.playtest #喵汪塔·罐头战争
   - PROCESS-NAME,com.merlin.gudaoqibing #孤岛奇兵
   - PROCESS-NAME,com.meta.box.party #233派对
   - PROCESS-NAME,com.mfxz.jzt.taptap #魔法星座
@@ -556,7 +558,6 @@ payload:
   - PROCESS-NAME,com.mojiang.wangchuan #忘川行
   - PROCESS-NAME,com.momo.catjournal #猫娘记账本
   - PROCESS-NAME,com.moumoubin.pengpengpeng #碰碰碰：再孵亿只！
-  - PROCESS-NAME,com.mountainpost.game #山河驿路
   - PROCESS-NAME,com.moutai.heartecho #我爱消消呀
   - PROCESS-NAME,com.moxian.xianchao #墨色仙朝
   - PROCESS-NAME,com.moxley.yesterday #昨日来信
@@ -566,6 +567,7 @@ payload:
   - PROCESS-NAME,com.mpexternal.stickfighttjl #激射火柴人
   - PROCESS-NAME,com.msz.moshi #末世重生
   - PROCESS-NAME,com.muccy.zhzt #藏狐侦探
+  - PROCESS-NAME,com.muqi.earwars #耳朵大战
   - PROCESS-NAME,com.muyangyu.yuanqi #胡思乱想武侠：缘启
   - PROCESS-NAME,com.mybg.Byron #黑白悟道
   - PROCESS-NAME,com.MYYZCompany.ZQQDZZ #走亲戚大作战
@@ -602,7 +604,6 @@ payload:
   - PROCESS-NAME,com.nineyou.lwdr.cn #龙王大人
   - PROCESS-NAME,com.ningning.bacteriophage #噬菌者
   - PROCESS-NAME,com.nob3s23.game #NO.B3S23
-  - PROCESS-NAME,com.nobi.djjhm #刀剑江湖梦
   - PROCESS-NAME,com.northbound.rail #这火车不对劲
   - PROCESS-NAME,com.nsxy.qy #女神学园
   - PROCESS-NAME,com.nxdxw.yywx #逆袭的仙王
@@ -614,20 +615,19 @@ payload:
   - PROCESS-NAME,com.orangesounds.soup2 #神明也没猜到结局（TapTap测试版）
   - PROCESS-NAME,com.ourshow2003.addaye #大爷模拟器
   - PROCESS-NAME,com.paiyufun.sectgame.taptap #开派大祖师
+  - PROCESS-NAME,com.papabox.zl.tt #纸楼
   - PROCESS-NAME,com.papegames.infinitynikki #无限暖暖
   - PROCESS-NAME,com.pasture.niuniu.mizhen #牧场谜阵
   - PROCESS-NAME,com.pathea.portia.TapTap #波西亚时光
   - PROCESS-NAME,com.pdgames.BloomingVerses #诗韵生花
   - PROCESS-NAME,com.PeacockStudio.KongfuPunchLite #功夫之拳2
-  - PROCESS-NAME,com.peitao.amethystknight2 #紫水晶骑士物语 怪兽篇
   - PROCESS-NAME,com.pelican.angrypelican #愤怒的鹈鹕
   - PROCESS-NAME,com.pengpeng.motoh5 #碰碰摩托
   - PROCESS-NAME,com.perconuwent.shadowtroupe #借影戏班
   - PROCESS-NAME,com.pgs.promptarena #算力竞技场：枪火地牢
-  - PROCESS-NAME,com.phaselink.game #相鳞：回环协议
   - PROCESS-NAME,com.phoebe.memorycafe #Memory Café
-  - PROCESS-NAME,com.phxh.taptap.nld #雪松
   - PROCESS-NAME,com.PigeonGames.Phigros #Phigros
+  - PROCESS-NAME,com.pike.xianzhiwendao #仙之问道
   - PROCESS-NAME,com.pinewatch.legion #松岬守望
   - PROCESS-NAME,com.pipisi.xhzl.gamet #行荒之路
   - PROCESS-NAME,com.pixelevolution.game #像素进化
@@ -643,11 +643,12 @@ payload:
   - PROCESS-NAME,com.pwrd.mzlite.laohu #梦幻新诛仙：轻享
   - PROCESS-NAME,com.qhgy.game.gw #奇幻果园
   - PROCESS-NAME,com.qhud.trafficgame #海边公路
+  - PROCESS-NAME,com.qianjia.buildrealm #极简王国建造
+  - PROCESS-NAME,com.qianjia.timbertrek #极简砍树建造
   - PROCESS-NAME,com.qianlight.wzzyarpg #王者之役
   - PROCESS-NAME,com.qianqian.bihu #千千庇护
   - PROCESS-NAME,com.qiesite.SoulDrawer #灵魂画手
   - PROCESS-NAME,com.qifeng.shandao #山道拉力
-  - PROCESS-NAME,com.qingxi.yanyu #回到古代 觉醒无限火力系统
   - PROCESS-NAME,com.qiu.zhubi #执笔封神
   - PROCESS-NAME,com.qiuqiu.sandousanjie #三斗三界
   - PROCESS-NAME,com.qiyuan.fangzhou #启元星舰方舟
@@ -676,7 +677,6 @@ payload:
   - PROCESS-NAME,com.riftbureau.app #卡牌潜入
   - PROCESS-NAME,com.riftworks.riftdefense.test #裂隙防线：星际开拓者
   - PROCESS-NAME,com.rimblade.bambooduel #竹雨刀决
-  - PROCESS-NAME,com.ringzero.game #零号星环
   - PROCESS-NAME,com.riverlight.hundredchoices #人生的一百次选择
   - PROCESS-NAME,com.rivetplay.screwshop #打螺丝·彩板工坊
   - PROCESS-NAME,com.roadbound.survival.player #公路求生：逃离黑雾
@@ -705,6 +705,8 @@ payload:
   - PROCESS-NAME,com.sgzm.shhzc.game #守护花之窗
   - PROCESS-NAME,com.sgzm.zhzgl.game #甄嬛传：归来
   - PROCESS-NAME,com.shandagames.shelter #辐射：避难所Online
+  - PROCESS-NAME,com.shanhaiwendao.game #山海问道：残卷
+  - PROCESS-NAME,com.shanhewenxian.pixelxiantu #山河问仙录
   - PROCESS-NAME,com.shanshan.qikan.demo #边境骑砍
   - PROCESS-NAME,com.shbq.gyzw.ppyx #光阴之外
   - PROCESS-NAME,com.she #快穿系统 · 生存三十天
@@ -728,7 +730,6 @@ payload:
   - PROCESS-NAME,com.sitgd.ghostdormitory #诡异入侵，我在学校宿舍求生
   - PROCESS-NAME,com.sjjx.wxbz #神迹觉醒
   - PROCESS-NAME,com.skyranger.opera #影子戏班
-  - PROCESS-NAME,com.skytide.arcade #逆潮空域
   - PROCESS-NAME,com.slay.xiuxian #杀戮修仙
   - PROCESS-NAME,com.smashup.fan #大杀四方
   - PROCESS-NAME,com.sofunny.Sausage #香肠派对
@@ -763,12 +764,15 @@ payload:
   - PROCESS-NAME,com.surprisingstudio.fakehero #冒牌英雄
   - PROCESS-NAME,com.sxycd.dzxl #斗阵序列
   - PROCESS-NAME,com.sxyz.igame.quickgame #上行勇者
+  - PROCESS-NAME,com.syx.ckhy #抽卡荒野
   - PROCESS-NAME,com.syx.cssfl #长生刷符箓
-  - PROCESS-NAME,com.syx.jhctx #江湖闯天下
+  - PROCESS-NAME,com.syx.mjgjyz #秘境挂机勇者
   - PROCESS-NAME,com.syx.sydclz #深渊地城领主
+  - PROCESS-NAME,com.syx.tsqb #弹射奇兵
   - PROCESS-NAME,com.syx.yxhgj #勇者会刷怪
   - PROCESS-NAME,com.syyx.nuoya.idle #诺亚传说口袋版
   - PROCESS-NAME,com.szml.fzgsj #风之国世界
+  - PROCESS-NAME,com.taibai.rainforestnotes #雨林手记：求生
   - PROCESS-NAME,com.taixu.immortal #渡劫失败，修为永存
   - PROCESS-NAME,com.tangyuanyuan.RewovenSelf #重织之我
   - PROCESS-NAME,com.TantrumNetwork.wzmsjlj #我在末世捡垃圾
@@ -802,8 +806,10 @@ payload:
   - PROCESS-NAME,com.teshen.zhengqishijie #蒸汽世界
   - PROCESS-NAME,com.tiancang.dadaochangsheng #大道长生
   - PROCESS-NAME,com.tianchen.game #FallenNote
+  - PROCESS-NAME,com.tiandao.evolution #天道进化
   - PROCESS-NAME,com.tiaoyin.game #跳音
   - PROCESS-NAME,com.tide.terminal #智械暴走，而我称霸全球
+  - PROCESS-NAME,com.tidecrew.arena #浪花突击队
   - PROCESS-NAME,com.tingjun.yujianjiaxiao #御剑驾校
   - PROCESS-NAME,com.tingyuge.zhenglifangjian #整理房间
   - PROCESS-NAME,com.tiwohuijia.guitu #替我回家
@@ -816,16 +822,15 @@ payload:
   - PROCESS-NAME,com.tpystuio.pj45 #重制十七岁
   - PROCESS-NAME,com.treasure.game.v8 #珍藏
   - PROCESS-NAME,com.tthd.stick #奋战火柴人：影子武士
-  - PROCESS-NAME,com.tuantuandao.seasons #团团岛
   - PROCESS-NAME,com.tuanzhan.bunengshu #团战不能输
   - PROCESS-NAME,com.tuanzi.castlestrategy #远征棋途
-  - PROCESS-NAME,com.tucyan.deepsurge #深潮
   - PROCESS-NAME,com.tunshi.zuan #吞食天地二合一
   - PROCESS-NAME,com.tusu.qianyiwenlu #奇案异闻录
   - PROCESS-NAME,com.tutcomics.amarvelouscupid #奇怪的丘比特
   - PROCESS-NAME,com.txjdxu.rfykol #蜜果弹弹龙
   - PROCESS-NAME,com.tyrell.eve #EVE
   - PROCESS-NAME,com.tz.cpyr.qxds #潜行大师
+  - PROCESS-NAME,com.tzxxz.cn #桃枝小仙宗
   - PROCESS-NAME,com.tzyz.gmzz #诡秘之主
   - PROCESS-NAME,com.ultralisk.gamemsxw #末世小屋
   - PROCESS-NAME,com.undergroundniche.RhythmKnight #坑位骑士
@@ -845,15 +850,17 @@ payload:
   - PROCESS-NAME,com.wangmin.chuangguandaka.xiaozhan #闯关打卡小站啊
   - PROCESS-NAME,com.wangmin.yiluchuangguanyilugea #一路闯关一路歌啊游戏软件
   - PROCESS-NAME,com.wangsidi.sanguo #三国纪元
+  - PROCESS-NAME,com.wangtengli.mistharbor.demo #雾港撤离
   - PROCESS-NAME,com.wanjie.simulator #万界模拟器
+  - PROCESS-NAME,com.wanjun.guard #万军守关
   - PROCESS-NAME,com.wanshijianzhong.app #万世剑冢
   - PROCESS-NAME,com.wanxiu.cn.yaocuotu.andriod #妖错图
   - PROCESS-NAME,com.wasteland.lone4 #新废土孤旅
   - PROCESS-NAME,com.wasteland.overclock #废土超频
-  - PROCESS-NAME,com.waxsoldiers.expedition #蜡笔小兵
   - PROCESS-NAME,com.wbxxm.wbxxm #吾辈小熊猫
+  - PROCESS-NAME,com.weida.hecheng2048 #合成2048大挑战
+  - PROCESS-NAME,com.weida.jiezoujianshen #节奏健身
   - PROCESS-NAME,com.weixunjie.nuoche #挪车
-  - PROCESS-NAME,com.weixunjie.saolei #扫雷
   - PROCESS-NAME,com.weixunjie.xbssyxzmnq #小兵三十一选择模拟器
   - PROCESS-NAME,com.weixunjie.xiuxianxiaoyouxi #休闲小游戏
   - PROCESS-NAME,com.weixunjie.yijianyouxi #一箭游戏
@@ -888,7 +895,6 @@ payload:
   - PROCESS-NAME,com.wuyue.zuinanxiaoxiaoya #最难消消呀
   - PROCESS-NAME,com.wwsg.ychz #语出画中
   - PROCESS-NAME,com.wxbz.lyjx #烈焰觉醒
-  - PROCESS-NAME,com.wyquxx.wx04 #我要去修行
   - PROCESS-NAME,com.x.yimoo.official #伊莫
   - PROCESS-NAME,com.xaqxay.xkxbx #侠客行不行
   - PROCESS-NAME,com.xd.bloonstd.taptap #气球塔防6
@@ -905,6 +911,7 @@ payload:
   - PROCESS-NAME,com.xianfanren.xiuxianlu #仙·凡人修仙录
   - PROCESS-NAME,com.xianrouge.game #散修下洞天
   - PROCESS-NAME,com.xianzhannetwork.tiantianxiaochuchuangnanguan #天天消除闯难关
+  - PROCESS-NAME,com.xianzhannetwork.zuinanxiaochutiaozhan #最难消除挑战
   - PROCESS-NAME,com.xiao.xinghefengyin #星核封印
   - PROCESS-NAME,com.Xiaocai.ChaseCrashCar #追撞飞车
   - PROCESS-NAME,com.xiaofeistudio.pianhang #偏航计划
@@ -915,12 +922,12 @@ payload:
   - PROCESS-NAME,com.xiaoyao.darkmaze #黑暗迷宫
   - PROCESS-NAME,com.xiaoyinya.TauLink #时羁之律TauLink
   - PROCESS-NAME,com.xiaoyuanjunlin.inkline #零点重印
-  - PROCESS-NAME,com.ximu.bianjingshiyue #边境誓约
   - PROCESS-NAME,com.ximumu.loophero #循环勇士
   - PROCESS-NAME,com.xinchengstudio.polanche #落魄车神再就业
   - PROCESS-NAME,com.xinghui.lifepage #浮生一页·星回
   - PROCESS-NAME,com.xingnang.jianghu #行囊江湖
   - PROCESS-NAME,com.xingxiao.pier #午夜第七码头
+  - PROCESS-NAME,com.xingyoupai.shanhaidungeon #山海经地牢
   - PROCESS-NAME,com.xingyuhengxu.game #星域恒序
   - PROCESS-NAME,com.xinhuogame.littlenightmares #小小梦魇
   - PROCESS-NAME,com.xinqi.aiildo #月光茧
@@ -938,8 +945,10 @@ payload:
   - PROCESS-NAME,com.xmjwy.yjcmn.taptap #养鸡场模拟
   - PROCESS-NAME,com.xmrkp.dmlt.gw01 #向末日开炮
   - PROCESS-NAME,com.xmxb.bqsjwz.taptap #弓箭手闯关游戏
+  - PROCESS-NAME,com.xmxb.gjssrddj.taptap #弓箭手双人大对决
+  - PROCESS-NAME,com.xmxb.jjdwmnq.taptap #狙击动物模拟器
   - PROCESS-NAME,com.xmxb.pkdz.taptap #跑酷蛋仔
-  - PROCESS-NAME,com.xmxq.alchemage.taptap #炼金与魔法
+  - PROCESS-NAME,com.xmxq.alchemage.taptap #炼金与魔法Re
   - PROCESS-NAME,com.xrstudio.acedestiny #王牌命途
   - PROCESS-NAME,com.xttc.sy #星途天城
   - PROCESS-NAME,com.xuangames.fire233.yunmeng #云梦华裳
@@ -955,12 +964,10 @@ payload:
   - PROCESS-NAME,com.xyecai.nuclearwinter #核冬拾荒
   - PROCESS-NAME,com.xzgame.atm.toufang #奥特曼：超时空英雄
   - PROCESS-NAME,com.xzy.styx #星之翼
-  - PROCESS-NAME,com.yagoustudio.pickstars #拾星之旅
   - PROCESS-NAME,com.yangward.fablebeastnotes #幻兽笔记
   - PROCESS-NAME,com.yanyin.lianghuai #盐引·两淮
   - PROCESS-NAME,com.yaopo.game #妖魄
   - PROCESS-NAME,com.yby.nirvana1 #镇魂街王者归来
-  - PROCESS-NAME,com.YCFS.game #四字成言
   - PROCESS-NAME,com.ycorb.zichengdaxia #字成大侠
   - PROCESS-NAME,com.yes.xxgame.zkmp #孟婆你等着
   - PROCESS-NAME,com.yeshi.guard #夜市守关
@@ -974,7 +981,6 @@ payload:
   - PROCESS-NAME,com.yinghuo.camp #萤火营地
   - PROCESS-NAME,com.yingluo.xiantu #樱落仙途
   - PROCESS-NAME,com.yinhan.skzh.yinhan #时空召唤
-  - PROCESS-NAME,com.YiQiu.ShaMoCar #沙漠行车
   - PROCESS-NAME,com.yisheng.wenshanjian #问山剑
   - PROCESS-NAME,com.yishigutu.app #异世蛊途
   - PROCESS-NAME,com.yixiangpai.heroduel #决战英雄牌
@@ -985,12 +991,12 @@ payload:
   - PROCESS-NAME,com.ylhd.bibots.gbt #超能机器人
   - PROCESS-NAME,com.ylhd.yxzs.gb #英雄之时
   - PROCESS-NAME,com.yojoy.sheepfarm.android #牧场秃了
-  - PROCESS-NAME,com.yoka.igame #西游奇妙冒险
   - PROCESS-NAME,com.yongchang.shouwang #守城望海志
   - PROCESS-NAME,com.yongwuzhijing.racer #总会更快一点
   - PROCESS-NAME,com.you.yuansusanxiongmei #元素三兄妹
   - PROCESS-NAME,com.youdian.qqppx #球球排排序
   - PROCESS-NAME,com.youdian.saoleijd #扫雷A
+  - PROCESS-NAME,com.youdian.srhdsctz #双人海岛生存挑战
   - PROCESS-NAME,com.youdianxiangfa.lingyou #灵幽日记
   - PROCESS-NAME,com.youximi.pmwcn02 #口袋新旅途
   - PROCESS-NAME,com.youxing.tgzyz.ttgb #太古诛妖传
@@ -999,16 +1005,13 @@ payload:
   - PROCESS-NAME,com.youzgame.sgxy #拾光小院
   - PROCESS-NAME,com.youzu.bs #荒野乱斗账号绑定工具
   - PROCESS-NAME,com.YQMT.client_dev #希望城
-  - PROCESS-NAME,com.yuanqi.zombiekill #僵尸杀杀杀
   - PROCESS-NAME,com.yugang.nonepicentralregion #非震中区
-  - PROCESS-NAME,com.yujin.shenyuan #余烬深渊
   - PROCESS-NAME,com.yulecoast.fishing #渔乐大亨
   - PROCESS-NAME,com.yulin.yujin #雨林余烬
   - PROCESS-NAME,com.yunbu.badmintonleague.iapppay #羽毛球高高手游戏软件 1.1.3023
   - PROCESS-NAME,com.yunding.snowland #一起去滑雪
   - PROCESS-NAME,com.yunhaitianlong.shifang #十方数阵
   - PROCESS-NAME,com.yunque.wendao.endless #云阙问道：幸存者
-  - PROCESS-NAME,com.yunshang.shiguang #云上拾光
   - PROCESS-NAME,com.yunshang.xiongshou #云上凶手
   - PROCESS-NAME,com.yunshi.darklord #长夜守卫者
   - PROCESS-NAME,com.yunxiu.wengu #云岫问蛊
@@ -1053,6 +1056,7 @@ payload:
   - PROCESS-NAME,com.zq.fsscjpdfs #飞速赛车：极品巅峰赛
   - PROCESS-NAME,com.zqlewan.pastoral #田园画境
   - PROCESS-NAME,com.ZQSStudio.BroLife #卡牌模拟老哥的生活
+  - PROCESS-NAME,com.zx.minigames #极简游戏大全
   - PROCESS-NAME,com.zygbjtc.tfd #出发吧妖怪
   - PROCESS-NAME,com.zyy.mori #末世流浪车队
   - PROCESS-NAME,com.zz.mm #弈剑行
@@ -1074,6 +1078,7 @@ payload:
   - PROCESS-NAME,game.taptap.herohangup #全民挂机·勇者归来（TapTap 测试版）
   - PROCESS-NAME,game.taptap.inokana.Anoawa #Anoawa（TapTap测试版）
   - PROCESS-NAME,game.taptap.land #圈地大作战
+  - PROCESS-NAME,game.taptap.mailang.mhxj #魔法仙境（TapTap 测试版）
   - PROCESS-NAME,game.taptap.NanMing.TheNamelessRealm #无名之域（TapTap 测试版）
   - PROCESS-NAME,game.taptap.xieyingengyouxi #谐音梗游戏
   - PROCESS-NAME,game.taptap.xmfunny.gr #夺金联盟（TapTap测试版）
@@ -1095,19 +1100,15 @@ payload:
   - PROCESS-NAME,io.tripoly.earclean #你是来掏耳屎的吧
   - PROCESS-NAME,kuangkuang.game.dingliu #倪帝蔷来了
   - PROCESS-NAME,MonsterCraft.Factory.com #怪兽工厂
-  - PROCESS-NAME,net.hxyou.cinderwatch.complete #星火孤堡
   - PROCESS-NAME,net.spacecan.juicyrealm.android.TapTap #恶果之地
-  - PROCESS-NAME,org.borderjourney.swifthero #再打一波就回村
   - PROCESS-NAME,org.codexgames.velocityride.ue #疾速无界
   - PROCESS-NAME,org.dusk.mycard #美人杀
   - PROCESS-NAME,org.jinmo.duanjianxing.beta #刀下留名
-  - PROCESS-NAME,org.lanternwatch.sanguo #三国守城：塔防战略录
   - PROCESS-NAME,org.liewu.wanshen #墨刃无双
   - PROCESS-NAME,org.minijvm.wushuang #无双战意
   - PROCESS-NAME,org.ruralextraction.village #我在农村搜打撤
   - PROCESS-NAME,org.sanguoqizhanlu.qa196 #三国骑战录
   - PROCESS-NAME,org.shoubaidu.shanhai.local50 #守白渡·山海
-  - PROCESS-NAME,org.starwing.dawn #群星战机
   - PROCESS-NAME,org.zmovo.guyanshanhe #蛊衍山河
   - PROCESS-NAME,sleepfly.nowood #偷袭武林老同志
   - PROCESS-NAME,studio.borrowedwhite.paper.preview #借白
@@ -1119,6 +1120,7 @@ payload:
   - PROCESS-NAME,studio.fogport.deadair #零点失声
   - PROCESS-NAME,studio.freezingmartyr.fireisland #FREEZING MARTYR
   - PROCESS-NAME,studio.gemen.fire #不是鸽们
+  - PROCESS-NAME,studio.misthearth.wildember #雾野拾火
   - PROCESS-NAME,studio.mistline.trail #山脊: 山地速降
   - PROCESS-NAME,studio.qinghuang.guidenglu.trial #青篁谷·归灯录
   - PROCESS-NAME,studio.westlake.ringworkshop #喵喵解环
@@ -1127,7 +1129,6 @@ payload:
   - PROCESS-NAME,tide.blade2 #刃潮
   - PROCESS-NAME,top.gcrdev.neonapex #NEON APEX
   - PROCESS-NAME,top.lingma.xiuxian.city #我在修仙界建座城
-  - PROCESS-NAME,top.seegood.toapp.handong #寒冬生存
   - PROCESS-NAME,top.webcat.xapp782258 #警戒线
   - PROCESS-NAME,win.moumoubin.wanjie #万界行者
   - PROCESS-NAME,www.mota.com #萌塔物语

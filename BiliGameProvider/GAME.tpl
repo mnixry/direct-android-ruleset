@@ -39,6 +39,7 @@ PROCESS-NAME,com.baitian.color.bilibili,{{ rule }} # 乱涂彩世界
 PROCESS-NAME,com.baitian.fx.bt.bilibili,{{ rule }} # 拂晓
 PROCESS-NAME,com.baitian.szx.lxywq.bilibili,{{ rule }} # 螺旋圆舞曲
 PROCESS-NAME,com.bamboowind.ztx1.bilibili,{{ rule }} # 三国志之九州战（测试服）
+PROCESS-NAME,com.BangBang.yxfz.bilibili,{{ rule }} # 异星方舟
 PROCESS-NAME,com.bantu.sglbcs.bilibili,{{ rule }} # 三国吕布传说
 PROCESS-NAME,com.bantu.sgzlbz.bilibili,{{ rule }} # 三国志吕布传
 PROCESS-NAME,com.bantu.trssgshz.bilibili,{{ rule }} # 同人圣三国蜀汉传
@@ -166,7 +167,7 @@ PROCESS-NAME,com.fengyin.cdqxz.bilibili,{{ rule }} # 辰东群侠传
 PROCESS-NAME,com.ffi.sjzg.bilibili,{{ rule }} # 世界之光
 PROCESS-NAME,com.fh.rpg.tdgame.bilibili,{{ rule }} # 永恒的宇宙之光
 PROCESS-NAME,com.firewick.p42.bilibili,{{ rule }} # 新月同行
-PROCESS-NAME,com.fivexgames.g15002003.bilibili,{{ rule }} # 漫画群星：大集结（测试服）
+PROCESS-NAME,com.fivexgames.g15002003.bilibili,{{ rule }} # 漫画群星：大集结
 PROCESS-NAME,com.fjb.fuyazhihun.bilibili,{{ rule }} # 芙娅之魂
 PROCESS-NAME,com.forgame.mmxd.bilibili,{{ rule }} # 美美小店
 PROCESS-NAME,com.frxxcrjpws37zgx16.ggws,{{ rule }} # 凡人修仙传：人界篇-新版本
@@ -359,6 +360,7 @@ PROCESS-NAME,com.jy.wdxzyh.bilibili,{{ rule }} # 武道仙宗
 PROCESS-NAME,com.jyqznbp.bilibili,{{ rule }} # 酋长你别跑
 PROCESS-NAME,com.kaixuan.ayzj.bilibili,{{ rule }} # 暗影战姬
 PROCESS-NAME,com.keiwangai.mfkwg.bilibili,{{ rule }} # 魔法祈幻界
+PROCESS-NAME,com.kgame.catssoup.bilibili,{{ rule }} # 猫咪和汤
 PROCESS-NAME,com.kiif.huijin.bilibili,{{ rule }} # 辉烬
 PROCESS-NAME,com.kingdomrush4.bilibili,{{ rule }} # 王国保卫战4
 PROCESS-NAME,com.kingnet.gundam.bilibili,{{ rule }} # 敢达 争锋对决

@@ -39,6 +39,7 @@ payload:
   - PROCESS-NAME,com.baitian.fx.bt.bilibili #拂晓
   - PROCESS-NAME,com.baitian.szx.lxywq.bilibili #螺旋圆舞曲
   - PROCESS-NAME,com.bamboowind.ztx1.bilibili #三国志之九州战（测试服）
+  - PROCESS-NAME,com.BangBang.yxfz.bilibili #异星方舟
   - PROCESS-NAME,com.bantu.sglbcs.bilibili #三国吕布传说
   - PROCESS-NAME,com.bantu.sgzlbz.bilibili #三国志吕布传
   - PROCESS-NAME,com.bantu.trssgshz.bilibili #同人圣三国蜀汉传
@@ -166,7 +167,7 @@ payload:
   - PROCESS-NAME,com.ffi.sjzg.bilibili #世界之光
   - PROCESS-NAME,com.fh.rpg.tdgame.bilibili #永恒的宇宙之光
   - PROCESS-NAME,com.firewick.p42.bilibili #新月同行
-  - PROCESS-NAME,com.fivexgames.g15002003.bilibili #漫画群星：大集结（测试服）
+  - PROCESS-NAME,com.fivexgames.g15002003.bilibili #漫画群星：大集结
   - PROCESS-NAME,com.fjb.fuyazhihun.bilibili #芙娅之魂
   - PROCESS-NAME,com.forgame.mmxd.bilibili #美美小店
   - PROCESS-NAME,com.frxxcrjpws37zgx16.ggws #凡人修仙传：人界篇-新版本
@@ -359,6 +360,7 @@ payload:
   - PROCESS-NAME,com.jyqznbp.bilibili #酋长你别跑
   - PROCESS-NAME,com.kaixuan.ayzj.bilibili #暗影战姬
   - PROCESS-NAME,com.keiwangai.mfkwg.bilibili #魔法祈幻界
+  - PROCESS-NAME,com.kgame.catssoup.bilibili #猫咪和汤
   - PROCESS-NAME,com.kiif.huijin.bilibili #辉烬
   - PROCESS-NAME,com.kingdomrush4.bilibili #王国保卫战4
   - PROCESS-NAME,com.kingnet.gundam.bilibili #敢达 争锋对决
