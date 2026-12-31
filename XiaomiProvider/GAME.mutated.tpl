@@ -169,7 +169,7 @@ PROCESS-NAME,com.pdragon.junqi.mi,{{ rule }} # 军棋
 PROCESS-NAME,com.pdragon.new2048.mi,{{ rule }} # 新2048
 PROCESS-NAME,com.pdragon.weiqi.mi,{{ rule }} # 围棋
 PROCESS-NAME,com.pkwan.op.mi,{{ rule }} # 航海王：燃烧意志
-PROCESS-NAME,com.playrix.township.chukong.mi,{{ rule }} # 梦想城镇-12周年狂欢
+PROCESS-NAME,com.playrix.township.chukong.mi,{{ rule }} # 梦想城镇-哈比小羊联动
 PROCESS-NAME,com.pokemon.awakening.mi,{{ rule }} # 口袋觉醒
 PROCESS-NAME,com.popcap.pvz2cthdxm,{{ rule }} # 植物大战僵尸2-禅境花园
 PROCESS-NAME,com.qidian.dldl.mi,{{ rule }} # 新斗罗大陆-海神贺八载
