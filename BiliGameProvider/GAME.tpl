@@ -242,7 +242,7 @@ PROCESS-NAME,com.habby.danke.bilibili,{{ rule }} # 弹壳特攻队
 PROCESS-NAME,com.hanjiasongshu.dr22.bilibili,{{ rule }} # 对决！剑之川
 PROCESS-NAME,com.hanjiasongshu.jianghux2.bilibili,{{ rule }} # 汉家江湖
 PROCESS-NAME,com.happyelements.silverpalace.bilibili,{{ rule }} # 白银之城
-PROCESS-NAME,com.happyelements.vproject.he,{{ rule }} # 他予回声（招募测试）
+PROCESS-NAME,com.happyelements.vproject.he,{{ rule }} # 他予回声（测试服）
 PROCESS-NAME,com.hardtime.yzmj.bilibili,{{ rule }} # 勇者秘境
 PROCESS-NAME,com.hasu.deemo2.bilibili,{{ rule }} # 花雨旋律
 PROCESS-NAME,com.hbjjw.tfzhs.bilibili,{{ rule }} # 塔防召唤师
@@ -515,6 +515,7 @@ PROCESS-NAME,com.netease.pes.bilibili,{{ rule }} # 实况足球（账号绑定�
 PROCESS-NAME,com.netease.pm02,{{ rule }} # 天谕
 PROCESS-NAME,com.netease.pm03,{{ rule }} # 忘川风华录
 PROCESS-NAME,com.netease.qrsj,{{ rule }} # 七日世界
+PROCESS-NAME,com.netease.qrzd.bili,{{ rule }} # 永远的7日之都
 PROCESS-NAME,com.netease.shql,{{ rule }} # 山海奇旅（测试服）
 PROCESS-NAME,com.netease.sjzw,{{ rule }} # 世界之外
 PROCESS-NAME,com.netease.sjzw.bilibili,{{ rule }} # 世界之外（账号绑定工具）
@@ -534,6 +535,7 @@ PROCESS-NAME,com.netease.wowsb,{{ rule }} # 战舰世界闪击战
 PROCESS-NAME,com.netease.wyclx,{{ rule }} # 一梦江湖
 PROCESS-NAME,com.netease.yhtj,{{ rule }} # 萤火突击
 PROCESS-NAME,com.netease.yhtj.bilibili,{{ rule }} # 萤火突击（账号绑定工具）
+PROCESS-NAME,com.netease.yqyn.bilibili,{{ rule }} # 一起优诺
 PROCESS-NAME,com.netease.ywzh,{{ rule }} # 遗忘之海
 PROCESS-NAME,com.netease.yyq,{{ rule }} # 妖妖棋（测试服）
 PROCESS-NAME,com.netease.yysbwp,{{ rule }} # 阴阳师：百闻牌
@@ -568,6 +570,7 @@ PROCESS-NAME,com.playrix.township.chukong.bilibili,{{ rule }} # 梦想城镇
 PROCESS-NAME,com.playwhale.bilibili,{{ rule }} # 守望英雄
 PROCESS-NAME,com.pook.foodgame.bilibili,{{ rule }} # 爆炒江湖
 PROCESS-NAME,com.popcap.pvz2cthd.bilibili,{{ rule }} # 植物大战僵尸2
+PROCESS-NAME,com.popcap.pvz2cthdbknf,{{ rule }} # 植物大战僵尸2（先遣服）
 PROCESS-NAME,com.project.Mooncn,{{ rule }} # 代号：Moon
 PROCESS-NAME,com.pwrd.mzlite.bilibili,{{ rule }} # 梦幻新诛仙：轻享
 PROCESS-NAME,com.pwrd.p5x.bilibili,{{ rule }} # 女神异闻录：夜幕魅影
@@ -741,7 +744,6 @@ PROCESS-NAME,com.tencent.ro,{{ rule }} # 仙境传说：爱如初见
 PROCESS-NAME,com.tencent.sgzywl,{{ rule }} # 三国志异闻录
 PROCESS-NAME,com.tencent.sqsd,{{ rule }} # 石器时代：觉醒
 PROCESS-NAME,com.tencent.supernba2024,{{ rule }} # 热血美职篮
-PROCESS-NAME,com.tencent.tikistar,{{ rule }} # 奥星热浪（招募测试）
 PROCESS-NAME,com.tencent.tmaoe,{{ rule }} # 重返帝国
 PROCESS-NAME,com.tencent.tmgp.cf,{{ rule }} # 穿越火线-枪战王者
 PROCESS-NAME,com.tencent.tmgp.cod,{{ rule }} # 使命召唤手游

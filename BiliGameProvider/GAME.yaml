@@ -242,7 +242,7 @@ payload:
   - PROCESS-NAME,com.hanjiasongshu.dr22.bilibili #对决！剑之川
   - PROCESS-NAME,com.hanjiasongshu.jianghux2.bilibili #汉家江湖
   - PROCESS-NAME,com.happyelements.silverpalace.bilibili #白银之城
-  - PROCESS-NAME,com.happyelements.vproject.he #他予回声（招募测试）
+  - PROCESS-NAME,com.happyelements.vproject.he #他予回声（测试服）
   - PROCESS-NAME,com.hardtime.yzmj.bilibili #勇者秘境
   - PROCESS-NAME,com.hasu.deemo2.bilibili #花雨旋律
   - PROCESS-NAME,com.hbjjw.tfzhs.bilibili #塔防召唤师
@@ -515,6 +515,7 @@ payload:
   - PROCESS-NAME,com.netease.pm02 #天谕
   - PROCESS-NAME,com.netease.pm03 #忘川风华录
   - PROCESS-NAME,com.netease.qrsj #七日世界
+  - PROCESS-NAME,com.netease.qrzd.bili #永远的7日之都
   - PROCESS-NAME,com.netease.shql #山海奇旅（测试服）
   - PROCESS-NAME,com.netease.sjzw #世界之外
   - PROCESS-NAME,com.netease.sjzw.bilibili #世界之外（账号绑定工具）
@@ -534,6 +535,7 @@ payload:
   - PROCESS-NAME,com.netease.wyclx #一梦江湖
   - PROCESS-NAME,com.netease.yhtj #萤火突击
   - PROCESS-NAME,com.netease.yhtj.bilibili #萤火突击（账号绑定工具）
+  - PROCESS-NAME,com.netease.yqyn.bilibili #一起优诺
   - PROCESS-NAME,com.netease.ywzh #遗忘之海
   - PROCESS-NAME,com.netease.yyq #妖妖棋（测试服）
   - PROCESS-NAME,com.netease.yysbwp #阴阳师：百闻牌
@@ -568,6 +570,7 @@ payload:
   - PROCESS-NAME,com.playwhale.bilibili #守望英雄
   - PROCESS-NAME,com.pook.foodgame.bilibili #爆炒江湖
   - PROCESS-NAME,com.popcap.pvz2cthd.bilibili #植物大战僵尸2
+  - PROCESS-NAME,com.popcap.pvz2cthdbknf #植物大战僵尸2（先遣服）
   - PROCESS-NAME,com.project.Mooncn #代号：Moon
   - PROCESS-NAME,com.pwrd.mzlite.bilibili #梦幻新诛仙：轻享
   - PROCESS-NAME,com.pwrd.p5x.bilibili #女神异闻录：夜幕魅影
@@ -741,7 +744,6 @@ payload:
   - PROCESS-NAME,com.tencent.sgzywl #三国志异闻录
   - PROCESS-NAME,com.tencent.sqsd #石器时代：觉醒
   - PROCESS-NAME,com.tencent.supernba2024 #热血美职篮
-  - PROCESS-NAME,com.tencent.tikistar #奥星热浪（招募测试）
   - PROCESS-NAME,com.tencent.tmaoe #重返帝国
   - PROCESS-NAME,com.tencent.tmgp.cf #穿越火线-枪战王者
   - PROCESS-NAME,com.tencent.tmgp.cod #使命召唤手游
