@@ -4,6 +4,7 @@ PROCESS-NAME,ai.askquin,{{ rule }} # Quin-AI塔罗占卜情感运势
 PROCESS-NAME,ai.firegrain.yaowise,{{ rule }} # 爻知-AI六爻解卦&middot;运势推演
 PROCESS-NAME,ai.lightmeta.lumaq,{{ rule }} # LumaQ 相机-氛围感人像相机
 PROCESS-NAME,ai.looki.lifelog,{{ rule }} # Looki-AI Lifelog
+PROCESS-NAME,ai.powerlaw.mework,{{ rule }} # MeWork
 PROCESS-NAME,ai.zuoye.app,{{ rule }} # 爱作业
 PROCESS-NAME,aihuishou.aihuishouapp,{{ rule }} # 爱回收
 PROCESS-NAME,air.com.bbfriend.ddsz,{{ rule }} # 哆哆识字
@@ -19,6 +20,7 @@ PROCESS-NAME,app.podcast.cosmos,{{ rule }} # 小宇宙
 PROCESS-NAME,app.sanfengkangpin.com,{{ rule }} # 三丰康品
 PROCESS-NAME,app.shouwen.com,{{ rule }} # 首问-奇门问事AI
 PROCESS-NAME,app.SUICHENG,{{ rule }} # 随程-会员制旅游平台
+PROCESS-NAME,app.top.zhsm,{{ rule }} # 测量计数扫描通-拍照计数扫描
 PROCESS-NAME,app.yiqisaiapp.yld,{{ rule }} # 一起赛
 PROCESS-NAME,app.zhendong.reamicro,{{ rule }} # 阅微
 PROCESS-NAME,art.shiy,{{ rule }} # 拾英
@@ -44,7 +46,8 @@ PROCESS-NAME,cheerrun.cn,{{ rule }} # Cheer运动
 PROCESS-NAME,cloud.shenshou.parentApp_android,{{ rule }} # 神兽管家-家长端
 PROCESS-NAME,cmb.pb,{{ rule }} # 招商银行
 PROCESS-NAME,cmccwm.mobilemusic,{{ rule }} # 咪咕音乐-免费听歌换彩铃
-PROCESS-NAME,cn.authbox.aisg,{{ rule }} # 素柜AI穿搭
+PROCESS-NAME,cn.adazon.atui,{{ rule }} # 阿推-开享精彩生活
+PROCESS-NAME,cn.apollo.ytl,{{ rule }} # 云泰尔
 PROCESS-NAME,cn.banshenggua.aichang,{{ rule }} # 爱唱
 PROCESS-NAME,cn.bbnews.bengbufabu,{{ rule }} # 蚌埠发布
 PROCESS-NAME,cn.bdqn.pictureview,{{ rule }} # 手机图库
@@ -56,6 +59,7 @@ PROCESS-NAME,cn.boxstar.boxnote,{{ rule }} # BoxNote
 PROCESS-NAME,cn.boyakids.m,{{ rule }} # 博雅小学堂
 PROCESS-NAME,cn.buding.martin,{{ rule }} # 微车
 PROCESS-NAME,cn.caocaokeji.user,{{ rule }} # 曹操出行
+PROCESS-NAME,cn.cayin.control.dmp_control,{{ rule }} # Cayin Control
 PROCESS-NAME,cn.cbct.seefm,{{ rule }} # 听见广播
 PROCESS-NAME,cn.cddmi.zefili,{{ rule }} # 知扉里
 PROCESS-NAME,cn.cdtianji.app,{{ rule }} # 八字先生-算命八字排盘测算
@@ -68,6 +72,7 @@ PROCESS-NAME,cn.colorv,{{ rule }} # 彩视
 PROCESS-NAME,cn.com.caijing.activity,{{ rule }} # 财经网
 PROCESS-NAME,cn.com.cmbc.newmbank,{{ rule }} # 民生银行
 PROCESS-NAME,cn.com.enorth.jinyun,{{ rule }} # 津云
+PROCESS-NAME,cn.com.ethank.mobilehotel,{{ rule }} # 尚美旅行家
 PROCESS-NAME,cn.com.fao.newsms,{{ rule }} # 金谷快讯
 PROCESS-NAME,cn.com.fcmonline.app,{{ rule }} # FCM Mobile
 PROCESS-NAME,cn.com.gjzq.yjb.kh,{{ rule }} # 国金证券开户
@@ -107,13 +112,10 @@ PROCESS-NAME,cn.edaijia.android.client,{{ rule }} # e代驾
 PROCESS-NAME,cn.edu.hebtu.shidaren,{{ rule }} # 诗达人
 PROCESS-NAME,cn.edu.zjicm.wordsnet_d,{{ rule }} # 知米背单词
 PROCESS-NAME,cn.egame.terminal.cloud5g,{{ rule }} # 天翼云游戏
-PROCESS-NAME,cn.eledot.weddingdiary,{{ rule }} # 婚礼手帐
 PROCESS-NAME,cn.emagsoftware.gamehall,{{ rule }} # 咪咕游戏
 PROCESS-NAME,cn.emoney.level2,{{ rule }} # 益盟操盘手经典版
-PROCESS-NAME,cn.eol.kaoyan,{{ rule }} # 掌上考研-找考研真题查招录数据
 PROCESS-NAME,cn.eslash.reader.app,{{ rule }} # E点不难-智能阅读，一点不难
 PROCESS-NAME,cn.etouch.ecalendar,{{ rule }} # 中华万年历
-PROCESS-NAME,cn.fvmwq.qkk,{{ rule }} # 球快看-体育赛事直播
 PROCESS-NAME,cn.ganchaoli.jijian,{{ rule }} # 计件小本
 PROCESS-NAME,cn.gkekj.qudongxing,{{ rule }} # 趣动星-趣味运动攒星星
 PROCESS-NAME,cn.gov.pbc.dcep,{{ rule }} # 数字人民币
@@ -130,7 +132,6 @@ PROCESS-NAME,cn.iald.ruzhubao,{{ rule }} # 入住宝
 PROCESS-NAME,cn.ibabyzone.music,{{ rule }} # 胎教盒子
 PROCESS-NAME,cn.idashi.app,{{ rule }} # 大师一百
 PROCESS-NAME,cn.ifast.mobile.hybrid.ifa,{{ rule }} # 奕丰
-PROCESS-NAME,cn.intofun.ankeni,{{ rule }} # 安可尼
 PROCESS-NAME,cn.ishansong,{{ rule }} # 闪送
 PROCESS-NAME,cn.itheme.tech,{{ rule }} # 手机主题
 PROCESS-NAME,cn.ixiban.ebblin,{{ rule }} # 汐伴
@@ -142,6 +143,7 @@ PROCESS-NAME,cn.jjpengcheng.wallpaper,{{ rule }} # 动态壁纸
 PROCESS-NAME,cn.jrfamily.admin,{{ rule }} # 金融之家APP
 PROCESS-NAME,cn.jsb.china,{{ rule }} # 江苏银行
 PROCESS-NAME,cn.kaoshi100.view,{{ rule }} # 考试100
+PROCESS-NAME,cn.kkhuacai.app,{{ rule }} # 开开华彩-一起变年轻
 PROCESS-NAME,cn.knet.eqxiu,{{ rule }} # 易企秀
 PROCESS-NAME,cn.kpgansu.platform,{{ rule }} # 科普甘肃
 PROCESS-NAME,cn.kuwo.kwmusichd,{{ rule }} # 酷我音乐HD
@@ -152,8 +154,8 @@ PROCESS-NAME,cn.longmaster.pengpeng,{{ rule }} # 语玩
 PROCESS-NAME,cn.maimate.sqc,{{ rule }} # 三千词
 PROCESS-NAME,cn.mama.activity,{{ rule }} # 妈妈网轻聊
 PROCESS-NAME,cn.mama.pregnant,{{ rule }} # 妈妈网孕育-备孕怀孕育儿助手
+PROCESS-NAME,cn.memebuy.app,{{ rule }} # Memebuy-用你的热爱定制生活好物
 PROCESS-NAME,cn.microants.merchants,{{ rule }} # 义采宝义乌小商品批发网
-PROCESS-NAME,cn.mil.kjzfw.zfapp,{{ rule }} # 空军招飞智能助手
 PROCESS-NAME,cn.mimilive.xianyu,{{ rule }} # 爆聊
 PROCESS-NAME,cn.missevan,{{ rule }} # 猫耳FM
 PROCESS-NAME,cn.mopon.film.xflh,{{ rule }} # 幸福看
@@ -179,7 +181,7 @@ PROCESS-NAME,cn.shareyourhealth.eggeyes,{{ rule }} # 蛋壳之眼-教练更专�
 PROCESS-NAME,cn.shareyourhealth.eggfitness_flutter,{{ rule }} # 蛋壳跟练-女性体态塑身训练
 PROCESS-NAME,cn.shengmimi.callshow,{{ rule }} # 视频铃声
 PROCESS-NAME,cn.shuangshuangfei,{{ rule }} # 找对象
-PROCESS-NAME,cn.sltv.boran,{{ rule }} # Boran
+PROCESS-NAME,cn.shumaitech.shunshou,{{ rule }} # 顺手
 PROCESS-NAME,cn.snsports.banma,{{ rule }} # 斑马邦
 PROCESS-NAME,cn.soulapp.android,{{ rule }} # Soul
 PROCESS-NAME,cn.soulmatrix.boyfriend,{{ rule }} # 第八日心跳-AI陪伴
@@ -191,7 +193,6 @@ PROCESS-NAME,cn.tianya.light,{{ rule }} # 天涯社区
 PROCESS-NAME,cn.v6.sixrooms,{{ rule }} # 石榴直播-视频直播聊天交友
 PROCESS-NAME,cn.vcinema.cinema,{{ rule }} # 南瓜电影
 PROCESS-NAME,cn.viveco.zhizhugongjiang,{{ rule }} # 智筑工匠
-PROCESS-NAME,cn.walmart.app,{{ rule }} # 沃尔玛
 PROCESS-NAME,cn.wangxiao.app,{{ rule }} # 中大网校
 PROCESS-NAME,cn.wangxiao.cpazhuntiku,{{ rule }} # 注册会计师准题库
 PROCESS-NAME,cn.wangxiao.gwyzhuntiku,{{ rule }} # 公务员准题库
@@ -204,11 +205,12 @@ PROCESS-NAME,cn.wps.moffice_eng,{{ rule }} # WPS Office
 PROCESS-NAME,cn.wsds.gamemaster,{{ rule }} # 迅游手游加速器
 PROCESS-NAME,cn.wuyaheshui.sulatu,{{ rule }} # 苏拉图-家长版
 PROCESS-NAME,cn.wyz.quanquan,{{ rule }} # 半拍
-PROCESS-NAME,cn.xhd.newchannel,{{ rule }} # 新航道
 PROCESS-NAME,cn.xiaochuankeji.tieba,{{ rule }} # 最右
 PROCESS-NAME,cn.xiaofengkj.fitpro,{{ rule }} # FitPro
 PROCESS-NAME,cn.xibianren.banxing,{{ rule }} # 伴行助手
 PROCESS-NAME,cn.xmjiafu.app,{{ rule }} # 浣侠派单-家政派单接单
+PROCESS-NAME,cn.xqsk.hn.jiaxin,{{ rule }} # 姓趣家信
+PROCESS-NAME,cn.xsdsoft.fenziqian,{{ rule }} # 人情记账本礼簿-份子钱
 PROCESS-NAME,cn.xuexi.android,{{ rule }} # 学习强国
 PROCESS-NAME,cn.yayrun.android,{{ rule }} # 跑鸭&middot;RunYay
 PROCESS-NAME,cn.yishoujin.ones,{{ rule }} # 翠绿金业
@@ -219,6 +221,7 @@ PROCESS-NAME,cn.yuejiu.youban,{{ rule }} # 老来有伴
 PROCESS-NAME,cn.yundong.uu,{{ rule }} # 小耳窝
 PROCESS-NAME,cn.zepeto.main,{{ rule }} # 崽崽ZEPETO
 PROCESS-NAME,cn.zhilianda.identification.photo,{{ rule }} # 寸照制作-证件照制作
+PROCESS-NAME,cn.zuline.zhuxiaoyu,{{ rule }} # 筑小寓
 PROCESS-NAME,cn.zymk.comic,{{ rule }} # 知音漫客
 PROCESS-NAME,co.kcxiailion.cdsfi,{{ rule }} # ChoYK-chocho
 PROCESS-NAME,co.runner.app,{{ rule }} # 悦跑圈
@@ -262,7 +265,6 @@ PROCESS-NAME,com.alibaba.intl.android.apps.poseidon,{{ rule }} # Alibaba.com
 PROCESS-NAME,com.alibaba.wireless,{{ rule }} # 阿里巴巴
 PROCESS-NAME,com.alicloud.databox,{{ rule }} # 阿里云盘
 PROCESS-NAME,com.alimama.moon,{{ rule }} # 淘宝联盟
-PROCESS-NAME,com.alink.app,{{ rule }} # Deskora-远程办公
 PROCESS-NAME,com.aliyun.tongyi,{{ rule }} # 千问
 PROCESS-NAME,com.allin.social,{{ rule }} # 唯医骨科
 PROCESS-NAME,com.ancda.parents,{{ rule }} # 掌心宝贝
@@ -275,6 +277,7 @@ PROCESS-NAME,com.android.clock.sd,{{ rule }} # 山东农信
 PROCESS-NAME,com.android.dazhihui,{{ rule }} # 大智慧
 PROCESS-NAME,com.android.haitong,{{ rule }} # 国泰海通通财
 PROCESS-NAME,com.android.icredit,{{ rule }} # 企查查
+PROCESS-NAME,com.android.miaoa.achai,{{ rule }} # 阿柴记账-自动记账超方便
 PROCESS-NAME,com.android.mobile.diandao,{{ rule }} # 点到-上门按摩放松健康调理
 PROCESS-NAME,com.android.tutuerge,{{ rule }} # 兔兔儿歌
 PROCESS-NAME,com.android.ultimate.reader,{{ rule }} # 格物阅读
@@ -283,13 +286,14 @@ PROCESS-NAME,com.android36kr.app,{{ rule }} # 36氪
 PROCESS-NAME,com.Android56,{{ rule }} # 56视频
 PROCESS-NAME,com.androidesk,{{ rule }} # 安卓壁纸
 PROCESS-NAME,com.androidesk.livewallpaper,{{ rule }} # 安卓动态壁纸
-PROCESS-NAME,com.anguomob.applock,{{ rule }} # 安果应用锁
 PROCESS-NAME,com.anguomob.avatar.emoticons,{{ rule }} # 头像表情包
 PROCESS-NAME,com.anguomob.decompression,{{ rule }} # 减压大师
 PROCESS-NAME,com.anguomob.drawing.tool,{{ rule }} # 画图图画软件
-PROCESS-NAME,com.anguomob.level,{{ rule }} # 九折水瓶
+PROCESS-NAME,com.anguomob.linux.cmd,{{ rule }} # Linux终端命令行
 PROCESS-NAME,com.anguomob.menstruation,{{ rule }} # 安果月经
+PROCESS-NAME,com.anguomob.periodic.table.android,{{ rule }} # 安果元素周期表
 PROCESS-NAME,com.anguomob.sketch.tool,{{ rule }} # 安果素描
+PROCESS-NAME,com.anguomob.video.player,{{ rule }} # 安果播放器
 PROCESS-NAME,com.anhuioss.simpleime,{{ rule }} # Simple IME
 PROCESS-NAME,com.anjiu.buff.yingyongbao,{{ rule }} # BUFF手游
 PROCESS-NAME,com.anjuke.android.app,{{ rule }} # 安居客
@@ -332,11 +336,10 @@ PROCESS-NAME,com.appsys.goodname,{{ rule }} # 易经起名取名
 PROCESS-NAME,com.Apricotforest_epocket,{{ rule }} # 医口袋
 PROCESS-NAME,com.arc_asgard.bohu,{{ rule }} # 伯虎光影
 PROCESS-NAME,com.artron.toutiao,{{ rule }} # 艺术头条
-PROCESS-NAME,com.askermeta.idolcome,{{ rule }} # AC生活-精品水果农产品特卖
+PROCESS-NAME,com.arvato.sephora.app,{{ rule }} # 丝芙兰
 PROCESS-NAME,com.asl.dtsports,{{ rule }} # DTsports
 PROCESS-NAME,com.astralring.ring,{{ rule }} # 星界-正念陪伴AI
 PROCESS-NAME,com.aswind.libdesktoppet,{{ rule }} # 桌面萌宠
-PROCESS-NAME,com.atlascopco.airlink,{{ rule }} # Atlas Copco SMARTLINK-智联星
 PROCESS-NAME,com.atyun.innoPen,{{ rule }} # 茵诺胰岛素笔
 PROCESS-NAME,com.autohome.usedcar,{{ rule }} # 二手车之家-看车选车买车卖车
 PROCESS-NAME,com.autonavi.minimap,{{ rule }} # 高德地图
@@ -400,24 +403,23 @@ PROCESS-NAME,com.beespal.app,{{ rule }} # 君丰国际快递集运转运
 PROCESS-NAME,com.beidou.yun,{{ rule }} # 北斗融媒
 PROCESS-NAME,com.benben.tianyuanliujuan,{{ rule }} # 田园刘娟
 PROCESS-NAME,com.bench.yylc,{{ rule }} # 盈盈
-PROCESS-NAME,com.benefm.flutter_heart_health,{{ rule }} # 善心国手医生端
 PROCESS-NAME,com.benqu.paji,{{ rule }} # Paji 相机-告别假脸,只美一点点
 PROCESS-NAME,com.benqu.wuta,{{ rule }} # 无他相机
 PROCESS-NAME,com.beoka.ces,{{ rule }} # beoka sleep
 PROCESS-NAME,com.bertadata.qxb,{{ rule }} # 启信宝
+PROCESS-NAME,com.bet007.mobile.new007,{{ rule }} # 球探足球-体育比分直播
 PROCESS-NAME,com.bfire.da.nui,{{ rule }} # 微分身双开
-PROCESS-NAME,com.bibangtool.app,{{ rule }} # 币帮
 PROCESS-NAME,com.bilibili.app.blue,{{ rule }} # 哔哩哔哩概念
 PROCESS-NAME,com.bilibili.comic,{{ rule }} # 哔哩哔哩漫画
 PROCESS-NAME,com.bilibili.studio,{{ rule }} # 必剪
 PROCESS-NAME,com.biligyar.izdax,{{ rule }} # izdax翻译
 PROCESS-NAME,com.bingo.yeliao,{{ rule }} # 十点聊天
+PROCESS-NAME,com.birdglass.niaoboli,{{ rule }} # 鸟玻璃-手机就能玩魔术
 PROCESS-NAME,com.bjbyhd.voiceback,{{ rule }} # 保益悦听
 PROCESS-NAME,com.bjut.cyl.findnurse,{{ rule }} # 金牌护士
 PROCESS-NAME,com.bjyinshiguang.petstar,{{ rule }} # 喵汪星球
 PROCESS-NAME,com.bjys.android.xmap,{{ rule }} # 子午地图-高清街景罗盘卫星地图
 PROCESS-NAME,com.bl.aixzd,{{ rule }} # 创作树
-PROCESS-NAME,com.blabla.watchdog.admin,{{ rule }} # 守护宝家长端-手机管控防沉迷
 PROCESS-NAME,com.black.unique,{{ rule }} # 全球购骑士特权
 PROCESS-NAME,com.blink.academy.nomo,{{ rule }} # NOMO CAM
 PROCESS-NAME,com.blueding.jy,{{ rule }} # 布丁快看-看视频领现金
@@ -454,7 +456,6 @@ PROCESS-NAME,com.bz.ziti.diy,{{ rule }} # paper壁纸大全
 PROCESS-NAME,com.c2vl.kgamebox,{{ rule }} # 狼人杀
 PROCESS-NAME,com.ca.fantuan.customer,{{ rule }} # 饭团外卖
 PROCESS-NAME,com.cafego.android,{{ rule }} # 咖啡云游
-PROCESS-NAME,com.caidian.zhangben,{{ rule }} # 彩店账本-彩票店主记账协作工具
 PROCESS-NAME,com.caigetuxun.app.gugu,{{ rule }} # 咕咕行
 PROCESS-NAME,com.caijing,{{ rule }} # 财经杂志
 PROCESS-NAME,com.caimi.gdd,{{ rule }} # 好人好股
@@ -492,7 +493,6 @@ PROCESS-NAME,com.cffex.htqh,{{ rule }} # 海通期货期海通行
 PROCESS-NAME,com.cfy.xqwxt,{{ rule }} # 象棋微学堂
 PROCESS-NAME,com.cg.xlxl.stock,{{ rule }} # 晨光财经终端
 PROCESS-NAME,com.cgbchina.xpt,{{ rule }} # 广发银行
-PROCESS-NAME,com.chagee.application.cn,{{ rule }} # 霸王茶姬
 PROCESS-NAME,com.chan.cwallpaper,{{ rule }} # 图凌
 PROCESS-NAME,com.changba,{{ rule }} # 唱吧
 PROCESS-NAME,com.change.doujia,{{ rule }} # 兜夹
@@ -502,7 +502,6 @@ PROCESS-NAME,com.changliaohudong.live,{{ rule }} # 畅聊直播-全新社交互�
 PROCESS-NAME,com.changshuo.ui,{{ rule }} # 畅说108
 PROCESS-NAME,com.chanyou.ai.comicvideo,{{ rule }} # AI漫剧
 PROCESS-NAME,com.chaopin.android,{{ rule }} # 超拼网
-PROCESS-NAME,com.chaoshiye.shanxing,{{ rule }} # 1212闪醒
 PROCESS-NAME,com.chaoxing.mobile,{{ rule }} # 学习通
 PROCESS-NAME,com.chaozh.iReaderFree,{{ rule }} # 掌阅
 PROCESS-NAME,com.chaozh.iReaderFree15,{{ rule }} # 油梨
@@ -533,6 +532,7 @@ PROCESS-NAME,com.chinamworld.main,{{ rule }} # 中国建设银行
 PROCESS-NAME,com.chinaso.toutiao,{{ rule }} # 中国搜索
 PROCESS-NAME,com.chinasoft.mall,{{ rule }} # 好享购物
 PROCESS-NAME,com.chinatelecom.bestpayclient,{{ rule }} # 翼支付
+PROCESS-NAME,com.chinatower.tthd,{{ rule }} # 铁塔换电
 PROCESS-NAME,com.chineseall.microbookroom,{{ rule }} # 微书房
 PROCESS-NAME,com.chineseall.singlebook,{{ rule }} # 中文书城
 PROCESS-NAME,com.chipsea.btcontrol,{{ rule }} # OKOK
@@ -573,13 +573,11 @@ PROCESS-NAME,com.cnki.pot,{{ rule }} # 知缶
 PROCESS-NAME,com.cns.mc.activity,{{ rule }} # 中国新闻网
 PROCESS-NAME,com.codingending.mindlib,{{ rule }} # ILLU-记录每个人的灵感
 PROCESS-NAME,com.codoon.gps,{{ rule }} # 咕咚
-PROCESS-NAME,com.coisland.tool,{{ rule }} # 协作岛
 PROCESS-NAME,com.color.by.coloring.wallpaper.android,{{ rule }} # 涂个壁纸
 PROCESS-NAME,com.comic.isaman,{{ rule }} # 飒漫画
 PROCESS-NAME,com.comic.manhuatai,{{ rule }} # 漫画台
 PROCESS-NAME,com.community.cape,{{ rule }} # 海角社区
 PROCESS-NAME,com.community.qx,{{ rule }} # 呱呱
-PROCESS-NAME,com.conwin.jaalarm,{{ rule }} # 智能处警
 PROCESS-NAME,com.cooby.news,{{ rule }} # 华人头条
 PROCESS-NAME,com.coolapk.market,{{ rule }} # 酷安
 PROCESS-NAME,com.cootek.crazyreader,{{ rule }} # 疯读小说
@@ -588,11 +586,13 @@ PROCESS-NAME,com.covoiceroompm.project,{{ rule }} # CO语音
 PROCESS-NAME,com.cp.cn.wanchuan,{{ rule }} # 商务印书馆人文社科知识服务平台
 PROCESS-NAME,com.cpic.maker,{{ rule }} # 太享贷
 PROCESS-NAME,com.cpic.sxbxxe,{{ rule }} # 太平洋保险
+PROCESS-NAME,com.crrc.photovoltaic,{{ rule }} # 绿能智慧运维APP
 PROCESS-NAME,com.crv.wanjia,{{ rule }} # 华润万家
 PROCESS-NAME,com.csair.mbp,{{ rule }} # 南方航空
 PROCESS-NAME,com.csii_qzbank,{{ rule }} # 泉州银行
 PROCESS-NAME,com.csii.changjiang.mobilebank,{{ rule }} # 江苏长江商业银行
 PROCESS-NAME,com.csii.gdnx.mobilebank,{{ rule }} # 广东农信
+PROCESS-NAME,com.csii.LeShanBank,{{ rule }} # 乐山商业银行
 PROCESS-NAME,com.csii.zybk.ui,{{ rule }} # 中原银行
 PROCESS-NAME,com.cssl_yxgs.quiitr,{{ rule }} # 净心-多巴胺戒断与精力管理
 PROCESS-NAME,com.csszh.realscenemap,{{ rule }} # 寰球实景卫星地图-实景导航
@@ -612,6 +612,7 @@ PROCESS-NAME,com.cxzapp.yidianling,{{ rule }} # 壹点灵
 PROCESS-NAME,com.cyclotron.in,{{ rule }} # 点点穿书-互动小说
 PROCESS-NAME,com.cyjh.ddyun,{{ rule }} # 多多云手机
 PROCESS-NAME,com.czh.pedometer,{{ rule }} # 天天走路-运动走路计步
+PROCESS-NAME,com.czh.zhihuischool,{{ rule }} # 智汇学堂
 PROCESS-NAME,com.da.zsdq,{{ rule }} # 掌尚大庆
 PROCESS-NAME,com.dabinyouzhi.dabinzaixianketang,{{ rule }} # 大斌在线课堂
 PROCESS-NAME,com.dachen.medicalcircle,{{ rule }} # 医生圈
@@ -630,7 +631,6 @@ PROCESS-NAME,com.dangdang.reader,{{ rule }} # 当当云阅读
 PROCESS-NAME,com.danielstudio.app.wowtu,{{ rule }} # 煎蛋
 PROCESS-NAME,com.daofeng.zuhaowan,{{ rule }} # 租号玩
 PROCESS-NAME,com.daojia.jz.app,{{ rule }} # 天鹅到家-保姆月嫂保洁家政服务
-PROCESS-NAME,com.dapengshufa.app,{{ rule }} # 大鹏书法-书法字典、书法集字
 PROCESS-NAME,com.daqidao.braintrainer,{{ rule }} # 大脑反应训练-专注力、记忆力训练
 PROCESS-NAME,com.daqo.wallpaper,{{ rule }} # 多多壁纸铃声
 PROCESS-NAME,com.darkmatter.pixtext,{{ rule }} # 改字P图-改字体证件文件截图
@@ -644,6 +644,7 @@ PROCESS-NAME,com.dealmoon.android,{{ rule }} # 北美省钱快报
 PROCESS-NAME,com.dechuan.xc,{{ rule }} # 寻城
 PROCESS-NAME,com.dedao.juvenile,{{ rule }} # 少年得到
 PROCESS-NAME,com.deepseek.chat,{{ rule }} # DeepSeek
+PROCESS-NAME,com.demlution.aawangfu,{{ rule }} # 东方链
 PROCESS-NAME,com.dengziwl.bk,{{ rule }} # 光影边框
 PROCESS-NAME,com.desktop.pendant,{{ rule }} # 银河壁纸多多
 PROCESS-NAME,com.devuni.flashlight,{{ rule }} # 超级手电筒
@@ -651,6 +652,7 @@ PROCESS-NAME,com.dewmobile.kuaiya,{{ rule }} # 快牙
 PROCESS-NAME,com.deyi.client,{{ rule }} # 得意生活
 PROCESS-NAME,com.dgls.pulse,{{ rule }} # 心跳同行-女性向陪伴感健康管理
 PROCESS-NAME,com.dgtang.live,{{ rule }} # 登贵堂
+PROCESS-NAME,com.dh.auction,{{ rule }} # 小当竞拍
 PROCESS-NAME,com.dhs.tennis,{{ rule }} # 捕球乒乓-CATCH PINGPONG
 PROCESS-NAME,com.diandian.walk,{{ rule }} # 巅巅徒步
 PROCESS-NAME,com.dianfafa.assistant.store.android,{{ rule }} # 发发助手
@@ -660,12 +662,12 @@ PROCESS-NAME,com.dida.help,{{ rule }} # 滴答滴
 PROCESS-NAME,com.didago.dida,{{ rule }} # 滴答滴顺风车
 PROCESS-NAME,com.didago.travel,{{ rule }} # 滴答滴出行
 PROCESS-NAME,com.didapinche.booking,{{ rule }} # 嘀嗒出行
-PROCESS-NAME,com.didiglobal.express.driver,{{ rule }} # 滴滴送货司机-招募骑手、货运司机
 PROCESS-NAME,com.didikee.gifparser,{{ rule }} # GIF助手
 PROCESS-NAME,com.diershoubing.erbing,{{ rule }} # 二柄
 PROCESS-NAME,com.digitalgd.dgyss,{{ rule }} # 粤省事
 PROCESS-NAME,com.diguayouxi,{{ rule }} # 当乐
 PROCESS-NAME,com.dingchebao,{{ rule }} # 订车宝
+PROCESS-NAME,com.dingsiling.riderFlutterApp,{{ rule }} # 丁司令骑手端
 PROCESS-NAME,com.dingtai.wxhn.activity,{{ rule }} # 新湖南
 PROCESS-NAME,com.dingYZ.dingyzwater,{{ rule }} # 微脉水印相机
 PROCESS-NAME,com.dinoenglish.yyb,{{ rule }} # E英语宝
@@ -676,6 +678,7 @@ PROCESS-NAME,com.djbox.product,{{ rule }} # DJ音乐盒-车载串烧DJ视频交�
 PROCESS-NAME,com.djswp.as,{{ rule }} # 手机管家清理垃圾
 PROCESS-NAME,com.dk.chat.app,{{ rule }} # DKChat
 PROCESS-NAME,com.dl.dacheng,{{ rule }} # 大成基金
+PROCESS-NAME,com.dlxk.wzx,{{ rule }} # 万字侠
 PROCESS-NAME,com.docin.zlibrary.ui.android,{{ rule }} # 豆丁书房
 PROCESS-NAME,com.dongfanghn.com,{{ rule }} # Only婚恋
 PROCESS-NAME,com.dongqiudi.news,{{ rule }} # 懂球帝-球迷优选 &middot; 大赛标配
@@ -704,6 +707,7 @@ PROCESS-NAME,com.duanjuwang.vid,{{ rule }} # 影视大全（免费播）
 PROCESS-NAME,com.duapps.recorder,{{ rule }} # 小熊录屏
 PROCESS-NAME,com.dudiangushi.dudiangushi,{{ rule }} # 每天读点故事
 PROCESS-NAME,com.dudu.www,{{ rule }} # 嘟嘟开黑-语音交友恋爱陪伴
+PROCESS-NAME,com.duhangkj.live,{{ rule }} # 香晴直播
 PROCESS-NAME,com.duitang.main,{{ rule }} # 堆糖
 PROCESS-NAME,com.duke.view,{{ rule }} # 读刻-免费AI短剧
 PROCESS-NAME,com.duocai.quickview,{{ rule }} # 多彩快看
@@ -722,8 +726,8 @@ PROCESS-NAME,com.duwo.reading,{{ rule }} # 伴鱼绘本
 PROCESS-NAME,com.duxiaoman.umoney,{{ rule }} # 有钱花
 PROCESS-NAME,com.duxiaoman.wallet,{{ rule }} # 度小满
 PROCESS-NAME,com.dw.btime,{{ rule }} # 亲宝宝
+PROCESS-NAME,com.dx.life,{{ rule }} # 东星生活
 PROCESS-NAME,com.dx.x1myapplication,{{ rule }} # 电销外呼电话
-PROCESS-NAME,com.dxqu.yxyl,{{ rule }} # 悦行云联
 PROCESS-NAME,com.dxznjy.dxzhiyun,{{ rule }} # 鼎星星
 PROCESS-NAME,com.dylan.moment,{{ rule }} # 片羽集照片日记软件-记录生活
 PROCESS-NAME,com.dz.hmjc,{{ rule }} # 河马剧场
@@ -731,7 +735,6 @@ PROCESS-NAME,com.dzhong.fhjc,{{ rule }} # 繁花剧场-全网热门短剧
 PROCESS-NAME,com.dzjzytq.jrzftq,{{ rule }} # 大字精准语播天气-语音播报
 PROCESS-NAME,com.dzqh.online11,{{ rule }} # 东方证券期货
 PROCESS-NAME,com.dzwww.sd.android,{{ rule }} # 海报新闻
-PROCESS-NAME,com.eagerstudy.android,{{ rule }} # 渴学夫
 PROCESS-NAME,com.eastday.listen_news,{{ rule }} # 翱翔
 PROCESS-NAME,com.eastedge.zhuzhounews,{{ rule }} # 掌上株洲
 PROCESS-NAME,com.eastmoney.android.berlin,{{ rule }} # 东方财富
@@ -740,6 +743,7 @@ PROCESS-NAME,com.eastmoney.android.tokyo,{{ rule }} # 妙想炒股
 PROCESS-NAME,com.eastmoney.app.qihuobao,{{ rule }} # 东方财富期货宝
 PROCESS-NAME,com.eastsoft.intelligentEnergy,{{ rule }} # Eastsoft 智慧能源
 PROCESS-NAME,com.easy.wallpaper,{{ rule }} # 番茄动态壁纸
+PROCESS-NAME,com.easysay.learningpth,{{ rule }} # 普通话考试-2027大纲普考普测
 PROCESS-NAME,com.ebnews,{{ rule }} # 亿邦
 PROCESS-NAME,com.eceic.app.gnShop,{{ rule }} # 国能e商
 PROCESS-NAME,com.ecej.ui,{{ rule }} # e城e家
@@ -761,10 +765,10 @@ PROCESS-NAME,com.eno.xyzq.page,{{ rule }} # 兴业证券-知己理财股票基�
 PROCESS-NAME,com.enotary.cloud,{{ rule }} # 公证云
 PROCESS-NAME,com.enya.enyamusic,{{ rule }} # 恩雅音乐
 PROCESS-NAME,com.eonering.app,{{ rule }} # 聚感健康
-PROCESS-NAME,com.epatient.master.staff,{{ rule }} # 医陪伴员工版
 PROCESS-NAME,com.erdukongjian.shortvideo,{{ rule }} # 我是牛马
 PROCESS-NAME,com.ergo.lovelink,{{ rule }} # 安顾爱家
 PROCESS-NAME,com.erhesoftware.xunfou,{{ rule }} # 训否-3D肌肉图谱与健身训练
+PROCESS-NAME,com.erp.ly,{{ rule }} # 烈阳ERP
 PROCESS-NAME,com.eryanet.motorcycle,{{ rule }} # 领骑摩托
 PROCESS-NAME,com.esbook.reader,{{ rule }} # 宜搜小说-小说电子书阅读神器
 PROCESS-NAME,com.essdcbz.nyxx,{{ rule }} # 多彩壁纸
@@ -772,6 +776,7 @@ PROCESS-NAME,com.estrongs.android.pop,{{ rule }} # ES文件浏览器
 PROCESS-NAME,com.eusoft.dehelper,{{ rule }} # 德语助手
 PROCESS-NAME,com.eusoft.eudic,{{ rule }} # 欧路词典
 PROCESS-NAME,com.eusoft.frhelper,{{ rule }} # 法语助手
+PROCESS-NAME,com.eusoft.ting.de,{{ rule }} # 每日德语听力
 PROCESS-NAME,com.eusoft.ting.en,{{ rule }} # 每日英语听力
 PROCESS-NAME,com.eusoft.ting.fr,{{ rule }} # 每日法语听力
 PROCESS-NAME,com.evanesc.mrzlfu,{{ rule }} # 每日走满福
@@ -779,12 +784,13 @@ PROCESS-NAME,com.everimaging.photoeffectstudio,{{ rule }} # Fotor
 PROCESS-NAME,com.evideo.duochang.phone,{{ rule }} # 多唱
 PROCESS-NAME,com.exam8.yijian,{{ rule }} # 一建万题库
 PROCESS-NAME,com.example.dada114,{{ rule }} # 达达印刷人-达达印刷
+PROCESS-NAME,com.example.flutter_app_parents,{{ rule }} # 师幼空间-家长端
+PROCESS-NAME,com.example.flutter_app_teacher,{{ rule }} # 师幼空间-教师端
 PROCESS-NAME,com.example.flutter_tiktok,{{ rule }} # 夕与年
 PROCESS-NAME,com.example.htprfund,{{ rule }} # 华泰柏瑞基金-随时随地为您服务
 PROCESS-NAME,com.example.miaoyingx,{{ rule }} # 妙音国学-让国学流行起来
 PROCESS-NAME,com.example.pixel,{{ rule }} # 画像素
 PROCESS-NAME,com.example.raccoon.dialogwidget,{{ rule }} # 万象小组件
-PROCESS-NAME,com.example.smartgencloud,{{ rule }} # 智云平台
 PROCESS-NAME,com.excean.dualaid,{{ rule }} # 微双开分身
 PROCESS-NAME,com.excean.gspace,{{ rule }} # OurPlay
 PROCESS-NAME,com.excean.masaid,{{ rule }} # 微分身版
@@ -796,6 +802,7 @@ PROCESS-NAME,com.faceic,{{ rule }} # faceIC
 PROCESS-NAME,com.fajuohw.sfhuifhuiehuww,{{ rule }} # 星悦达-app
 PROCESS-NAME,com.faloo.BookReader4Android,{{ rule }} # 飞卢小说
 PROCESS-NAME,com.fangame.videoenhance,{{ rule }} # 高清视频修复
+PROCESS-NAME,com.fangju.ligu,{{ rule }} # 哩咕
 PROCESS-NAME,com.fanhuan,{{ rule }} # 返还网
 PROCESS-NAME,com.fanjiao,{{ rule }} # 饭角
 PROCESS-NAME,com.fanli.android.apps,{{ rule }} # 返利
@@ -811,7 +818,6 @@ PROCESS-NAME,com.feeyo.vz.pro.cdm,{{ rule }} # 飞常准业内版
 PROCESS-NAME,com.feheadline.news,{{ rule }} # 财经头条
 PROCESS-NAME,com.feisu.fiberstore,{{ rule }} # 飞速FS
 PROCESS-NAME,com.feiteng.lieyou,{{ rule }} # 猎游
-PROCESS-NAME,com.feizhu.dubbinglite,{{ rule }} # 抖英英语
 PROCESS-NAME,com.fenbi.android.gaozhong,{{ rule }} # 猿题库
 PROCESS-NAME,com.fenbi.android.leo,{{ rule }} # 小猿AI
 PROCESS-NAME,com.fenbi.android.servant,{{ rule }} # 粉笔
@@ -826,7 +832,6 @@ PROCESS-NAME,com.fengyuncx.driver.optimal,{{ rule }} # 风韵优行司机
 PROCESS-NAME,com.fenqile.fenqile,{{ rule }} # 分期乐
 PROCESS-NAME,com.fenxiang.storyline,{{ rule }} # 围观短剧-好看短剧免费看
 PROCESS-NAME,com.ffgamestudio.fast12306,{{ rule }} # 掌上火车票-语音购票
-PROCESS-NAME,com.fhnotary.ExistingEvidence,{{ rule }} # 凤凰存证-存证宝
 PROCESS-NAME,com.fiberhome.exmobi.client.gaeaclientandroidedn7262,{{ rule }} # 天然工坊
 PROCESS-NAME,com.fifedu.kyxl,{{ rule }} # FiF口语（教师）
 PROCESS-NAME,com.financial.quantgroup,{{ rule }} # 羊小咩
@@ -886,7 +891,6 @@ PROCESS-NAME,com.gaoxiangyuntu.app,{{ rule }} # 羔享云途
 PROCESS-NAME,com.gator.mm,{{ rule }} # 美女图集大全
 PROCESS-NAME,com.gau.go.launcherex.theme.droidglass,{{ rule }} # 玻璃主题包
 PROCESS-NAME,com.gcable.wangjie.e79fde184e61397d64e7f8771101300c,{{ rule }} # 云浮通
-PROCESS-NAME,com.gctlbattery.bsm,{{ rule }} # 骐骥换电
 PROCESS-NAME,com.gdpl.yanzhumax,{{ rule }} # 颜主max-图片社交 &middot; 视频聊天
 PROCESS-NAME,com.gdwx.cnwest,{{ rule }} # 陕西头条
 PROCESS-NAME,com.geihui,{{ rule }} # 给惠网
@@ -935,13 +939,10 @@ PROCESS-NAME,com.gtgj.view,{{ rule }} # 高铁管家
 PROCESS-NAME,com.gtja.futures,{{ rule }} # 国泰君安期货
 PROCESS-NAME,com.guagua.finance,{{ rule }} # 呱呱财经
 PROCESS-NAME,com.guagua.qiqi,{{ rule }} # 齐齐直播
-PROCESS-NAME,com.guanchen.qihongjuliu,{{ rule }} # 启泓聚流
-PROCESS-NAME,com.guancheng.njbochi,{{ rule }} # 冠乘
 PROCESS-NAME,com.guangdaqihuo.mhdxh,{{ rule }} # 光大期货
 PROCESS-NAME,com.guangde.gdst,{{ rule }} # 广德生态
 PROCESS-NAME,com.guanling.talents,{{ rule }} # 冠领英才-冠领
 PROCESS-NAME,com.gudsen.mozapithouse,{{ rule }} # MOZA Racing
-PROCESS-NAME,com.guixue.shici,{{ rule }} # 诗词灵境-穿越时空学唐诗宋词
 PROCESS-NAME,com.guosen.android,{{ rule }} # 国信金太阳
 PROCESS-NAME,com.guotai.dazhihui,{{ rule }} # 国泰海通君弘
 PROCESS-NAME,com.guotouanxin.mhdxh,{{ rule }} # 国投期货-正规官方平台
@@ -957,6 +958,7 @@ PROCESS-NAME,com.gyy.medical,{{ rule }} # 广誉远互联网医院
 PROCESS-NAME,com.gzfns.ecar,{{ rule }} # 车e估企业版
 PROCESS-NAME,com.gzhuaiyun.psp,{{ rule }} # 红白PSP模拟器-wii/ngc/dc
 PROCESS-NAME,com.gzhuaiyun.retro,{{ rule }} # 红白模拟器-FC街机GBA
+PROCESS-NAME,com.gzqtyj5.adapp,{{ rule }} # AI一键修图抠图
 PROCESS-NAME,com.haidilao,{{ rule }} # 海底捞
 PROCESS-NAME,com.haier.uhome.uplus,{{ rule }} # 海尔智家
 PROCESS-NAME,com.hainanrs.ejia,{{ rule }} # 健康e家
@@ -974,13 +976,13 @@ PROCESS-NAME,com.hanweb.android.sdzwfw.activity,{{ rule }} # 爱山东
 PROCESS-NAME,com.hanweb.android.zhejiang.activity,{{ rule }} # 浙里办
 PROCESS-NAME,com.haobuhao.kuaitutu,{{ rule }} # 快兔兔AI扫描王
 PROCESS-NAME,com.haodf.android,{{ rule }} # 好大夫在线
-PROCESS-NAME,com.haozan.shentu,{{ rule }} # 神图
 PROCESS-NAME,com.happigo.activity,{{ rule }} # 快乐购
 PROCESS-NAME,com.happylife.multimedia.image,{{ rule }} # 相片集
 PROCESS-NAME,com.happyteam.dubbingshow,{{ rule }} # 配音秀
 PROCESS-NAME,com.hasmash.photoby,{{ rule }} # 边框水印大师
 PROCESS-NAME,com.hazq.huiying.android,{{ rule }} # 华安证券
 PROCESS-NAME,com.hbip.trade,{{ rule }} # 甘丹优品
+PROCESS-NAME,com.hbjt.fasthold.android,{{ rule }} # 橙柿互动
 PROCESS-NAME,com.hbrb.jiyun,{{ rule }} # 冀云
 PROCESS-NAME,com.hbslft.snmine,{{ rule }} # 智磷通
 PROCESS-NAME,com.hbxy.qcyldq,{{ rule }} # 汽车音乐大全-音乐听歌播放器
@@ -990,7 +992,6 @@ PROCESS-NAME,com.hcyh.scanner,{{ rule }} # 扫描仪全能王
 PROCESS-NAME,com.healio.healio,{{ rule }} # 元气管家
 PROCESS-NAME,com.hebei.xiongying,{{ rule }} # 雄鹰药药
 PROCESS-NAME,com.heiyan.reader,{{ rule }} # 黑岩阅读
-PROCESS-NAME,com.hellotalk.hellowords,{{ rule }} # HelloWords-背单词学日语韩语
 PROCESS-NAME,com.hengyue.ytj,{{ rule }} # 甜蜜守护
 PROCESS-NAME,com.hesh.five,{{ rule }} # 365小时光-小时光看黄历查运势
 PROCESS-NAME,com.hexin.android.bank,{{ rule }} # 同花顺爱基金
@@ -1011,6 +1012,7 @@ PROCESS-NAME,com.hfjqx.zipjyqnw,{{ rule }} # zip解压全能王
 PROCESS-NAME,com.hftv.wxdl,{{ rule }} # 大连云
 PROCESS-NAME,com.hfwgsj.mobile,{{ rule }} # 微观世界
 PROCESS-NAME,com.hfxy.editfreevideos,{{ rule }} # 剪辑免费视频
+PROCESS-NAME,com.hh.admin,{{ rule }} # AshtonBOX-阿什顿
 PROCESS-NAME,com.hh.wallpaper.a,{{ rule }} # 全民免费壁纸
 PROCESS-NAME,com.hhwy.yoa,{{ rule }} # 道亨云办公
 PROCESS-NAME,com.hichip,{{ rule }} # CamHi
@@ -1051,6 +1053,7 @@ PROCESS-NAME,com.honghesoft.calligrapher,{{ rule }} # 大书法家
 PROCESS-NAME,com.honghusaas.hongyangyouxing.driver,{{ rule }} # 弘扬优行
 PROCESS-NAME,com.honghusaas.jiji.driver,{{ rule }} # 吉及约车司机
 PROCESS-NAME,com.hongju.aishang,{{ rule }} # 情趣店
+PROCESS-NAME,com.hongyong.carejlb,{{ rule }} # 经期记录宝
 PROCESS-NAME,com.hotata.keyoolot,{{ rule }} # 好太太智联
 PROCESS-NAME,com.HotelZhiDing.zhiding365,{{ rule }} # 直订
 PROCESS-NAME,com.house.star,{{ rule }} # 房源星
@@ -1062,20 +1065,24 @@ PROCESS-NAME,com.hqf.app.yuanqi,{{ rule }} # 趣玩桌面壁纸
 PROCESS-NAME,com.hr.ui,{{ rule }} # 行业找工作
 PROCESS-NAME,com.hrz.quick,{{ rule }} # 红人装极速版
 PROCESS-NAME,com.hs.stkdt.android,{{ rule }} # 省团开店通
+PROCESS-NAME,com.hstj.qutu,{{ rule }} # 趣图壁纸
 PROCESS-NAME,com.htffund.mobile.ec.ui,{{ rule }} # 汇添富现金宝
 PROCESS-NAME,com.htinns,{{ rule }} # 华住会
 PROCESS-NAME,com.huaban.android,{{ rule }} # 花瓣
 PROCESS-NAME,com.huabenapp,{{ rule }} # 话本小说
 PROCESS-NAME,com.huacncloud.huachuanglife,{{ rule }} # 华创生活
+PROCESS-NAME,com.huafu.carbon,{{ rule }} # 碳和云
 PROCESS-NAME,com.huajiao,{{ rule }} # 花椒直播
 PROCESS-NAME,com.hualongxiang,{{ rule }} # 化龙巷
 PROCESS-NAME,com.huankaifa.tpjwz,{{ rule }} # 图片加文字
 PROCESS-NAME,com.huanqiu.news,{{ rule }} # 环球时报
 PROCESS-NAME,com.huati,{{ rule }} # 葫芦侠3楼
+PROCESS-NAME,com.huatong.smartlink,{{ rule }} # 华通智眠-记录睡眠陪你安然入睡
 PROCESS-NAME,com.huawei.hwid,{{ rule }} # HMS Core
 PROCESS-NAME,com.huawei.intelligent,{{ rule }} # 智慧助手·今天
 PROCESS-NAME,com.huawei.search,{{ rule }} # 智慧搜索
 PROCESS-NAME,com.huawei.smarthome,{{ rule }} # 智慧生活
+PROCESS-NAME,com.huawei.wear.guard,{{ rule }} # 智能关怀
 PROCESS-NAME,com.huaxiaorong.photographer,{{ rule }} # 花小容摄影师端
 PROCESS-NAME,com.huaxiaorong.user,{{ rule }} # 花小容
 PROCESS-NAME,com.huayu.ok,{{ rule }} # 恋她
@@ -1100,15 +1107,12 @@ PROCESS-NAME,com.hundsun.stockwinner.paqh,{{ rule }} # 平安期货
 PROCESS-NAME,com.hundsun.stockwinner.yhqh,{{ rule }} # 银河期货专业版
 PROCESS-NAME,com.hundsun.winner.pazq,{{ rule }} # 平安证券
 PROCESS-NAME,com.huodao.hdphone,{{ rule }} # 找靓机
-PROCESS-NAME,com.huoladuoDriverAndroid.android,{{ rule }} # 货拉多司机端
-PROCESS-NAME,com.huoyizhao.merchant,{{ rule }} # 货易找商家版-帮你更容易找货源
 PROCESS-NAME,com.hupu.games,{{ rule }} # 虎扑
 PROCESS-NAME,com.hupu.shihuo,{{ rule }} # 识货
 PROCESS-NAME,com.huxiu,{{ rule }} # 虎嗅
 PROCESS-NAME,com.huxiupro,{{ rule }} # 妙投
 PROCESS-NAME,com.huyun.ybb,{{ rule }} # 运帮帮
 PROCESS-NAME,com.hw.okm,{{ rule }} # 二三里
-PROCESS-NAME,com.hwaikt.xg,{{ rule }} # 红外空调遥控
 PROCESS-NAME,com.hx.mall,{{ rule }} # 华西证券益理财
 PROCESS-NAME,com.hxak.liangongbao,{{ rule }} # 链工宝
 PROCESS-NAME,com.hy.hygsh,{{ rule }} # 黑岩品悦
@@ -1119,8 +1123,8 @@ PROCESS-NAME,com.hyj.app,{{ rule }} # 合悦家-合悦家生活技巧
 PROCESS-NAME,com.hypershell.hypershell,{{ rule }} # Hypershell+
 PROCESS-NAME,com.hyyl.app,{{ rule }} # 鸿运智慧工地管理系统
 PROCESS-NAME,com.hzbank.flame.xxb,{{ rule }} # 薪易宝
-PROCESS-NAME,com.hzcj.wnsjyk,{{ rule }} # 万能手机遥控免费版助手-极速
 PROCESS-NAME,com.hzdx.esb.estimate,{{ rule }} # 二手车辆估价速查
+PROCESS-NAME,com.hzwx.roundtablepad,{{ rule }} # 圆桌星球
 PROCESS-NAME,com.hzzqgn.bjxzndh,{{ rule }} # 卫星导航无忧
 PROCESS-NAME,com.i61.draw.live,{{ rule }} # 画啦啦美术课堂
 PROCESS-NAME,com.ianlon.uphoto,{{ rule }} # 映目云影
@@ -1142,6 +1146,7 @@ PROCESS-NAME,com.icoolme.android.weather,{{ rule }} # 最美天气
 PROCESS-NAME,com.id10000,{{ rule }} # 智企
 PROCESS-NAME,com.idaodan.clean.master,{{ rule }} # 雪豹速清
 PROCESS-NAME,com.idotools.rings,{{ rule }} # 多多铃声
+PROCESS-NAME,com.iepple.fscan,{{ rule }} # 宜小集快递柜
 PROCESS-NAME,com.ifanr.activitys,{{ rule }} # 爱范儿
 PROCESS-NAME,com.ifeimo.audiorecord,{{ rule }} # 录音大师
 PROCESS-NAME,com.ifeimo.videoeditor,{{ rule }} # 视频剪辑大师
@@ -1150,6 +1155,7 @@ PROCESS-NAME,com.ifeng.fhdt,{{ rule }} # 凤凰FM
 PROCESS-NAME,com.ifeng.news2,{{ rule }} # 凤凰新闻
 PROCESS-NAME,com.ifeng.newvideo,{{ rule }} # 凤凰视频
 PROCESS-NAME,com.ifext.news,{{ rule }} # 凤凰新闻极速版
+PROCESS-NAME,com.iflypix.snapduck,{{ rule }} # 拍照鸭-照片滤镜专家
 PROCESS-NAME,com.iflytek.elpmobile.smartlearning,{{ rule }} # 智学网
 PROCESS-NAME,com.iflytek.inputmethod,{{ rule }} # 讯飞输入法
 PROCESS-NAME,com.iflytek.ringdiyclient,{{ rule }} # 酷音铃声
@@ -1193,6 +1199,7 @@ PROCESS-NAME,com.ishansong,{{ rule }} # 闪送员
 PROCESS-NAME,com.ishowedu.child.peiyin,{{ rule }} # 少儿趣配音
 PROCESS-NAME,com.ishowedu.peiyin,{{ rule }} # 英语趣配音
 PROCESS-NAME,com.ishugui,{{ rule }} # 点众快看小说
+PROCESS-NAME,com.isolarcloud.manager,{{ rule }} # 阳光云
 PROCESS-NAME,com.iss.dezhoubank,{{ rule }} # 德州银行
 PROCESS-NAME,com.iss.dongyingbank,{{ rule }} # 东营银行
 PROCESS-NAME,com.iss.jiningbank,{{ rule }} # 济宁银行
@@ -1218,7 +1225,6 @@ PROCESS-NAME,com.iyuba.music,{{ rule }} # 听歌学英语
 PROCESS-NAME,com.iyuba.voa,{{ rule }} # VOA慢速英语
 PROCESS-NAME,com.iznet.thailandtong,{{ rule }} # 三毛游
 PROCESS-NAME,com.jabil.jabile,{{ rule }} # JABIL-E
-PROCESS-NAME,com.jaify.pai,{{ rule }} # 杰峰派
 PROCESS-NAME,com.jchl.travelcam,{{ rule }} # 旅拍相机-复古胶片旅游打卡神器
 PROCESS-NAME,com.jckj.cocoai,{{ rule }} # 椰子设计-视频图片超清抠图拼图
 PROCESS-NAME,com.jcxny.jcapp,{{ rule }} # 鲸充
@@ -1239,7 +1245,6 @@ PROCESS-NAME,com.jhss.youguu,{{ rule }} # 优顾炒股
 PROCESS-NAME,com.jiadi.quannengsaomiaowang,{{ rule }} # 合同扫描王
 PROCESS-NAME,com.jiahk.meihua1,{{ rule }} # 加画框
 PROCESS-NAME,com.jiai.app,{{ rule }} # 际爱
-PROCESS-NAME,com.jiancheng.gaoshandtdh,{{ rule }} # 高山地图导航-精准导航
 PROCESS-NAME,com.jiandanxinli.smileback,{{ rule }} # 简单心理-专业心理咨询
 PROCESS-NAME,com.jianke.doctor,{{ rule }} # 健客医生-在线问诊购药健康平台
 PROCESS-NAME,com.jianyou.swatch,{{ rule }} # 智能守护5
@@ -1268,7 +1273,6 @@ PROCESS-NAME,com.jinguxun.app,{{ rule }} # 金股讯-助您抢占投资先机！
 PROCESS-NAME,com.jingyao.easybike,{{ rule }} # 哈啰
 PROCESS-NAME,com.jingzhou,{{ rule }} # 荆州社区
 PROCESS-NAME,com.JinJin.qingji,{{ rule }} # 青记
-PROCESS-NAME,com.jinqikeji.cygnus_app_hybrid,{{ rule }} # Glowe阁楼
 PROCESS-NAME,com.jinrijieya.app,{{ rule }} # 金日解压-便宜同城上门按摩平台
 PROCESS-NAME,com.jinxin.namibox,{{ rule }} # 纳米盒
 PROCESS-NAME,com.jinxun.pianooo,{{ rule }} # 钢琴考级学习-钢琴
@@ -1278,12 +1282,10 @@ PROCESS-NAME,com.jisi.qiantang,{{ rule }} # 即思
 PROCESS-NAME,com.jiuxianapk.ui,{{ rule }} # 酒仙
 PROCESS-NAME,com.jiuyan.infashion,{{ rule }} # in
 PROCESS-NAME,com.jiweinet.jwnet,{{ rule }} # 集微
-PROCESS-NAME,com.jixinghao.zjsjqd,{{ rule }} # 记性好APP
 PROCESS-NAME,com.jj.fantasyAIPainting,{{ rule }} # 灵幻AI
 PROCESS-NAME,com.jjwxc.reader,{{ rule }} # 晋江小说阅读
 PROCESS-NAME,com.jk.roundtable.app,{{ rule }} # 圆桌人脉
 PROCESS-NAME,com.jm.fxw,{{ rule }} # 发型屋
-PROCESS-NAME,com.jmlide.ywshop,{{ rule }} # 批菜网
 PROCESS-NAME,com.jnyj,{{ rule }} # 数智建工
 PROCESS-NAME,com.job.android,{{ rule }} # 前程无忧51Job
 PROCESS-NAME,com.joey.fui,{{ rule }} # 一幅相框
@@ -1303,6 +1305,7 @@ PROCESS-NAME,com.jsbc.ailitchi,{{ rule }} # ai荔枝-2027江苏卫视跨年演�
 PROCESS-NAME,com.jsbc.lznews,{{ rule }} # 荔枝新闻
 PROCESS-NAME,com.jscoin.app,{{ rule }} # 集氏生活
 PROCESS-NAME,com.jsmcc,{{ rule }} # 中国移动江苏
+PROCESS-NAME,com.jsscn.cn,{{ rule }} # 鸡省省
 PROCESS-NAME,com.jst.cosmetology,{{ rule }} # 美修-美容护肤
 PROCESS-NAME,com.jsyx3a.cloudgame,{{ rule }} # 极速云游-ESCloudGame
 PROCESS-NAME,com.jsz.jincai_plus,{{ rule }} # 壹号净菜
@@ -1326,29 +1329,25 @@ PROCESS-NAME,com.jy.mos,{{ rule }} # 国航远洋移动航运管理系统
 PROCESS-NAME,com.jy.recorder,{{ rule }} # 录屏精灵
 PROCESS-NAME,com.jyinns.hotel.view,{{ rule }} # 礼住
 PROCESS-NAME,com.jynet.mwledgerly,{{ rule }} # 木蛙记账-你的专属存钱搭子
-PROCESS-NAME,com.jywzb.gxyy,{{ rule }} # 解压我最棒
 PROCESS-NAME,com.jyyx.fuli,{{ rule }} # 九妖游戏
 PROCESS-NAME,com.jz.androidacts.superiscreen,{{ rule }} # xScreen超级桌面
 PROCESS-NAME,com.jzyd.coupon,{{ rule }} # 省钱快报
 PROCESS-NAME,com.jzzs.ParentsHelper,{{ rule }} # 安全教育平台
-PROCESS-NAME,com.kaiwu.opensense,{{ rule }} # OpenSense-开物集
 PROCESS-NAME,com.kankanews.kankanxinwen,{{ rule }} # 看看新闻
 PROCESS-NAME,com.kanlixiang.android,{{ rule }} # 看理想
 PROCESS-NAME,com.kanxin.app,{{ rule }} # 看芯-即时看新品
 PROCESS-NAME,com.kaoba.testpaper,{{ rule }} # 考霸刷题宝-小初高刷题题库
-PROCESS-NAME,com.kaola.pet,{{ rule }} # 佩佩宠圈-宠物AI智能平台
 PROCESS-NAME,com.karwan.karwan,{{ rule }} # Karwan-中维双语地图导航
-PROCESS-NAME,com.kehan.kehan_social_app_android,{{ rule }} # 己陌
 PROCESS-NAME,com.kejiadrive.app,{{ rule }} # 可驾
 PROCESS-NAME,com.kekeclient_,{{ rule }} # 可可英语
 PROCESS-NAME,com.kevinstudio.test,{{ rule }} # 转盘做决定
 PROCESS-NAME,com.keyi.kydys,{{ rule }} # 科医医护端
 PROCESS-NAME,com.keyi.saomiaoyi,{{ rule }} # 扫描仪
 PROCESS-NAME,com.keyue.widget,{{ rule }} # 百变桌面小组件
-PROCESS-NAME,com.kiddonova.tbt,{{ rule }} # 童不同AI-幼儿家庭AI育儿管家
 PROCESS-NAME,com.Kingdee.Express,{{ rule }} # 快递100
 PROCESS-NAME,com.kingdee.zhihuiji,{{ rule }} # 智慧记进销存
 PROCESS-NAME,com.kingsoft,{{ rule }} # 金山词霸
+PROCESS-NAME,com.kk.poem,{{ rule }} # 古诗词典-古文诗词阅读
 PROCESS-NAME,com.kkworld.livo,{{ rule }} # Livo-一个能自己活着的AI世界
 PROCESS-NAME,com.klook,{{ rule }} # Klook客路旅行
 PROCESS-NAME,com.kluas.vectormm,{{ rule }} # 私密相册保险箱-美女图片
@@ -1360,7 +1359,6 @@ PROCESS-NAME,com.komoxo.octopusime,{{ rule }} # 章鱼输入法
 PROCESS-NAME,com.kongdang.flutter,{{ rule }} # 找点球-英超西甲欧冠&middot;即时比分
 PROCESS-NAME,com.koudai.weidian.buyer,{{ rule }} # 微店
 PROCESS-NAME,com.koudai.weishop,{{ rule }} # 微店店长版
-PROCESS-NAME,com.ks.kaishustory,{{ rule }} # 凯叔讲故事
 PROCESS-NAME,com.ksb.app,{{ rule }} # 开锁豹
 PROCESS-NAME,com.ksjoy.compress,{{ rule }} # 图片压缩助手
 PROCESS-NAME,com.kt.mobile.stu,{{ rule }} # 5G高效课堂家长
@@ -1368,7 +1366,6 @@ PROCESS-NAME,com.ktcl.mindback,{{ rule }} # MindBack-你的AI记录伙伴
 PROCESS-NAME,com.ktls.fileinfo,{{ rule }} # 存储空间清理
 PROCESS-NAME,com.kuaiduizuoye.scan,{{ rule }} # 快对AI
 PROCESS-NAME,com.kuaikan.comic,{{ rule }} # 快看漫画-快看，你的漫画乐园
-PROCESS-NAME,com.kuailu.conference.android,{{ rule }} # 快鹭会议-AI智能会议系统
 PROCESS-NAME,com.kuaishou.nebula,{{ rule }} # 快手极速版
 PROCESS-NAME,com.kuangxiang.novel,{{ rule }} # 欢乐书客
 PROCESS-NAME,com.kuangxiangciweimao.novel,{{ rule }} # 刺猬猫阅读
@@ -1382,13 +1379,13 @@ PROCESS-NAME,com.kugou.playerHD,{{ rule }} # 酷狗音乐HD
 PROCESS-NAME,com.kugou.viper,{{ rule }} # VIPER HiFi-上亿正版HiFi音源
 PROCESS-NAME,com.kunlunbaichuan.huacai,{{ rule }} # 爱玩你画我猜-你的画画聊天搭子
 PROCESS-NAME,com.kuolie.lucky,{{ rule }} # 谷多多-塔罗八字运势感情事业
+PROCESS-NAME,com.kutesmart.kuxiaozhi,{{ rule }} # KTOS
 PROCESS-NAME,com.kwai.hisense,{{ rule }} # 回森
 PROCESS-NAME,com.kwai.kling,{{ rule }} # 可灵AI-点燃你的想象力
 PROCESS-NAME,com.kwai.livepartner,{{ rule }} # 快手直播伴侣
 PROCESS-NAME,com.kwai.thanos,{{ rule }} # 噗叽
 PROCESS-NAME,com.kwai.videoeditor,{{ rule }} # 快影
 PROCESS-NAME,com.kwl.bhtapp,{{ rule }} # 保互通
-PROCESS-NAME,com.kxy.ydg,{{ rule }} # 易电够
 PROCESS-NAME,com.kywy.android,{{ rule }} # 新东方大学考试
 PROCESS-NAME,com.lab1327.sigma,{{ rule }} # Sigma
 PROCESS-NAME,com.labicast.app,{{ rule }} # 蜡笔投屏-手机无线投屏到电视
@@ -1401,12 +1398,12 @@ PROCESS-NAME,com.lanjinger.choiassociatedpress,{{ rule }} # 财联社
 PROCESS-NAME,com.lanjingren.ivwen,{{ rule }} # 美篇
 PROCESS-NAME,com.lanshan.trainer_app,{{ rule }} # 兰杉康训师
 PROCESS-NAME,com.lanshan.yzy,{{ rule }} # 兰杉康复
-PROCESS-NAME,com.lanyangshengwu.chentu,{{ rule }} # 蓝洋生物
 PROCESS-NAME,com.laoyouzhibo.app,{{ rule }} # 老柚
 PROCESS-NAME,com.laoyuegou.android,{{ rule }} # 捞月狗
 PROCESS-NAME,com.larus.nova,{{ rule }} # 豆包
+PROCESS-NAME,com.lazycatfasting,{{ rule }} # 懒猫轻断食-不节食运动无痛减肥
 PROCESS-NAME,com.lbdjorder,{{ rule }} # 鲁班到家-上门维修安装清洗
-PROCESS-NAME,com.lchr.diaoyu,{{ rule }} # 钓鱼人-看天气、找钓场、买渔具
+PROCESS-NAME,com.lchr.diaoyu,{{ rule }} # 钓鱼人
 PROCESS-NAME,com.lcoreai.kouyu,{{ rule }} # 咚乐口语-咚咚口语，你的口语私教
 PROCESS-NAME,com.ld.dianquan,{{ rule }} # 雷电云手机
 PROCESS-NAME,com.ld.spriteld,{{ rule }} # 律动健康
@@ -1418,13 +1415,11 @@ PROCESS-NAME,com.lehai.ui,{{ rule }} # 乐嗨直播
 PROCESS-NAME,com.leisu.sports,{{ rule }} # 雷速体育
 PROCESS-NAME,com.leisure.math,{{ rule }} # 数学函数图形计算器
 PROCESS-NAME,com.leixun.taofen8,{{ rule }} # 淘粉吧
-PROCESS-NAME,com.lelinakej.qmqsy,{{ rule }} # 全免去水印
 PROCESS-NAME,com.lelovelife.android.bookbox,{{ rule }} # 乐记-珍藏书影时光
 PROCESS-NAME,com.lemon.faceu,{{ rule }} # Faceu激萌
 PROCESS-NAME,com.lemon.lv,{{ rule }} # 剪映
 PROCESS-NAME,com.lemon.u_course.talent,{{ rule }} # 柠檬文才学堂
 PROCESS-NAME,com.lemonka.dramamaster,{{ rule }} # 戏曲荟萃-大师经典
-PROCESS-NAME,com.lemonvp.dramagather,{{ rule }} # 戏曲经典-大师名家选段
 PROCESS-NAME,com.lemonyan.collageyu,{{ rule }} # 拼图语-图片拼接
 PROCESS-NAME,com.leo.astro,{{ rule }} # 爱占星-星座运势
 PROCESS-NAME,com.leqi.idpicture,{{ rule }} # 智能证件照
@@ -1439,6 +1434,7 @@ PROCESS-NAME,com.lft.turn,{{ rule }} # 导学号
 PROCESS-NAME,com.lfvlb.xwzhtc,{{ rule }} # 货车运货司机
 PROCESS-NAME,com.lgnsmartapp.www,{{ rule }} # 荒野灯塔
 PROCESS-NAME,com.lgzgykc.xddt,{{ rule }} # 熊多多
+PROCESS-NAME,com.lh.online.client.student,{{ rule }} # 勇哥数学
 PROCESS-NAME,com.lhzl.maswear,{{ rule }} # MasWear
 PROCESS-NAME,com.lianai.cp,{{ rule }} # 恋爱CP
 PROCESS-NAME,com.lianaibiji.dev,{{ rule }} # 恋爱记
@@ -1455,6 +1451,7 @@ PROCESS-NAME,com.liba.android,{{ rule }} # 篱笆社区
 PROCESS-NAME,com.liblib.libtv,{{ rule }} # LibTV-专业AI视频生成创作工具
 PROCESS-NAME,com.licaimofang.app,{{ rule }} # 理财魔方
 PROCESS-NAME,com.lietou.mishu,{{ rule }} # 猎聘
+PROCESS-NAME,com.lightbird.anime,{{ rule }} # 光鸟动漫
 PROCESS-NAME,com.limaxue.app,{{ rule }} # 立马学
 PROCESS-NAME,com.lime.wallpaper,{{ rule }} # 青柠壁纸
 PROCESS-NAME,com.liminqiaojiang.master,{{ rule }} # 利民巧匠工程师版
@@ -1467,18 +1464,21 @@ PROCESS-NAME,com.lingxie.app,{{ rule }} # 灵谐
 PROCESS-NAME,com.lingxinstudio.ukuleleplayer,{{ rule }} # 掌上尤克里里-演奏和弦及调音器
 PROCESS-NAME,com.lingyi.sky,{{ rule }} # 多准天气-自动语音播报
 PROCESS-NAME,com.lingyue.zebraloan,{{ rule }} # 洋钱罐借款
+PROCESS-NAME,com.linlong.new.ssa,{{ rule }} # 如来神涨
 PROCESS-NAME,com.lion.market,{{ rule }} # 虫虫助手
 PROCESS-NAME,com.lipuzhisheng.hjfslp,{{ rule }} # AR罗盘指南针
 PROCESS-NAME,com.lipuzhisheng.rhythm,{{ rule }} # 架子鼓节奏编辑器
 PROCESS-NAME,com.liquid.poros,{{ rule }} # 进圈
 PROCESS-NAME,com.lite.ddcs,{{ rule }} # 点点穿书极速版
 PROCESS-NAME,com.litou.littleluck,{{ rule }} # 小幸运-泛心理星座情感咨询
+PROCESS-NAME,com.liuan.videowallpaper,{{ rule }} # 视频壁纸
 PROCESS-NAME,com.liulishuo.engzo,{{ rule }} # 流利说-英语
 PROCESS-NAME,com.live.jcliveproject,{{ rule }} # 今映直播
 PROCESS-NAME,com.livesports.goldsphere,{{ rule }} # 金球视界-每一份热爱都有主场
 PROCESS-NAME,com.lixiangdong.idphotomaker,{{ rule }} # 精美电子证件照-智能证件照制作
 PROCESS-NAME,com.lixiangdong.mediaplayer,{{ rule }} # 万能电影播放器
 PROCESS-NAME,com.lixiangdong.songcutter,{{ rule }} # 音频剪辑-音乐剪辑&amp;人声伴奏提取
+PROCESS-NAME,com.lixue.poem,{{ rule }} # 诗词集韵
 PROCESS-NAME,com.lizhiweike.lihua,{{ rule }} # 梨花声音研修院
 PROCESS-NAME,com.ljmobile.zlj.rom.release,{{ rule }} # 授权管理软件搬家
 PROCESS-NAME,com.lkgood.thepalacemuseumdaily,{{ rule }} # 每日故宫
@@ -1515,7 +1515,6 @@ PROCESS-NAME,com.lx.linyzhiyi,{{ rule }} # 灵言智译
 PROCESS-NAME,com.lxkj.dmhw,{{ rule }} # 呆萌价
 PROCESS-NAME,com.lxtj.fengdian.jq,{{ rule }} # 仹佃点击器
 PROCESS-NAME,com.lyb.customer,{{ rule }} # 冷运宝货主版
-PROCESS-NAME,com.lycw.cwsy,{{ rule }} # 鸰沄宠物翻译
 PROCESS-NAME,com.lyh.talkphoto,{{ rule }} # 让照片会说话
 PROCESS-NAME,com.lyt.wlhy.hz,{{ rule }} # 路运通
 PROCESS-NAME,com.lyx.piano,{{ rule }} # 钢琴节奏键盘大师
@@ -1523,7 +1522,6 @@ PROCESS-NAME,com.lzjzxh.jinfumanager,{{ rule }} # 今服管家-家政门店管�
 PROCESS-NAME,com.m4399.gamecenter,{{ rule }} # 4399游戏盒
 PROCESS-NAME,com.macrovideo.v380,{{ rule }} # V380
 PROCESS-NAME,com.mafowo.transoword,{{ rule }} # 单词不用背-看看就学会
-PROCESS-NAME,com.magene.onelapMatch,{{ rule }} # 顽鹿竞技
 PROCESS-NAME,com.maia.maiababywork,{{ rule }} # 迈亚育婴师
 PROCESS-NAME,com.maihan.tredian,{{ rule }} # 淘最热点
 PROCESS-NAME,com.maijun.inputmethod,{{ rule }} # 语音输入法
@@ -1531,7 +1529,6 @@ PROCESS-NAME,com.maipu.tourist,{{ rule }} # 小鹿导游
 PROCESS-NAME,com.maiyawx.playlet,{{ rule }} # 麦萌短剧-全网热门短剧无限看
 PROCESS-NAME,com.maka.app,{{ rule }} # MAKA设计
 PROCESS-NAME,com.mandi.randomturntable,{{ rule }} # 万能小转盘-摇骰子抽签真心话
-PROCESS-NAME,com.mango.voa,{{ rule }} # VOA
 PROCESS-NAME,com.manmanbuy.bijia,{{ rule }} # 慢慢买-查历史价格全网比价软件
 PROCESS-NAME,com.manyi.mobile.gsetc,{{ rule }} # 高速ETC
 PROCESS-NAME,com.maohuilan.dadur,{{ rule }} # Dadur
@@ -1550,11 +1547,11 @@ PROCESS-NAME,com.mbh.app,{{ rule }} # 迈宝赫Club
 PROCESS-NAME,com.mcdonalds.gma.cn,{{ rule }} # 麦当劳
 PROCESS-NAME,com.md.yuhetong,{{ rule }} # 易到科技
 PROCESS-NAME,com.mdd.dronefine,{{ rule }} # 无人机之家-查机型看参数比价格
+PROCESS-NAME,com.mdd.evtolfine,{{ rule }} # 车飞飞-飞行汽车查型号参数价格
 PROCESS-NAME,com.mdd.robotbaodian,{{ rule }} # 机器人宝典-查机型看参数比价格
 PROCESS-NAME,com.mebo.qhk,{{ rule }} # 人体再生复原
 PROCESS-NAME,com.mediabox.voicechanger,{{ rule }} # 安卓变声器
 PROCESS-NAME,com.medicool.doctorip,{{ rule }} # 珍立拍
-PROCESS-NAME,com.meedi.midi,{{ rule }} # Meedi
 PROCESS-NAME,com.meelive.ingkee,{{ rule }} # 映客直播
 PROCESS-NAME,com.meet.pianolearn,{{ rule }} # 钢琴教练
 PROCESS-NAME,com.meetstudio.app.Zither,{{ rule }} # 魔幻古筝
@@ -1562,6 +1559,7 @@ PROCESS-NAME,com.meiduo.zbshop,{{ rule }} # 美多优选-您的幸福生活管�
 PROCESS-NAME,com.meijialove.activity,{{ rule }} # 美甲帮
 PROCESS-NAME,com.meirishenzhan.evrzwnj,{{ rule }} # 每日伸展
 PROCESS-NAME,com.meitianmeihuimtmh.app,{{ rule }} # 喵小盒
+PROCESS-NAME,com.meitu.dancer,{{ rule }} # MoveShot
 PROCESS-NAME,com.meitu.makeup,{{ rule }} # 美妆相机
 PROCESS-NAME,com.meitu.meipaimv,{{ rule }} # 美拍
 PROCESS-NAME,com.meitu.meiyancamera,{{ rule }} # 美颜相机
@@ -1569,11 +1567,11 @@ PROCESS-NAME,com.meitu.picchi,{{ rule }} # Picchi
 PROCESS-NAME,com.meitu.poster,{{ rule }} # 美图设计室
 PROCESS-NAME,com.meitu.wheecam,{{ rule }} # 潮自拍
 PROCESS-NAME,com.meitu.wink,{{ rule }} # Wink
-PROCESS-NAME,com.meiyinet.compass,{{ rule }} # 风水罗盘
 PROCESS-NAME,com.meiying.meiyingyun,{{ rule }} # 美影云
 PROCESS-NAME,com.melot.meshow,{{ rule }} # KK
 PROCESS-NAME,com.memory.me,{{ rule }} # 英语魔方秀
 PROCESS-NAME,com.mendon.riza,{{ rule }} # 日杂相机
+PROCESS-NAME,com.mesh.hzcsmartmarket,{{ rule }} # 华灯智控
 PROCESS-NAME,com.messi.cantonese.study,{{ rule }} # 粤语说
 PROCESS-NAME,com.messi.languagehelper,{{ rule }} # 中英互译
 PROCESS-NAME,com.meta.box,{{ rule }} # 233乐园
@@ -1586,7 +1584,6 @@ PROCESS-NAME,com.miaochong.yhmall,{{ rule }} # 1号宠药
 PROCESS-NAME,com.miaoda.appdzlmcoa0qn7l,{{ rule }} # 清雅直播
 PROCESS-NAME,com.midea.ai.appliances,{{ rule }} # 美的美居
 PROCESS-NAME,com.midea.vm.washer,{{ rule }} # U净
-PROCESS-NAME,com.midoo.ai,{{ rule }} # Midoo学英语-实时纠错
 PROCESS-NAME,com.miduoduo.mobile,{{ rule }} # 米好多好物-米好多
 PROCESS-NAME,com.midust.creator,{{ rule }} # 聚星阁
 PROCESS-NAME,com.mifeng.ui,{{ rule }} # 蜜疯直播
@@ -1600,8 +1597,6 @@ PROCESS-NAME,com.mindcomic.world.app,{{ rule }} # 漫想世界
 PROCESS-NAME,com.mingchang.daxishi,{{ rule }} # 大洗事师傅
 PROCESS-NAME,com.mingyangtek.andpptsje,{{ rule }} # AiPPT设计鹅
 PROCESS-NAME,com.minitools.miniwidget,{{ rule }} # 心动主题壁纸
-PROCESS-NAME,com.minitools.pdfscan,{{ rule }} # PDF扫描王-扫描文字识别pdf转换
-PROCESS-NAME,com.mirenyuyin.app,{{ rule }} # 迷人-年轻人语音互动交友平台
 PROCESS-NAME,com.missu.bill,{{ rule }} # 女生记账
 PROCESS-NAME,com.missu.girlscalendar,{{ rule }} # 女生日历
 PROCESS-NAME,com.mistong.ewt360,{{ rule }} # 升学e网通
@@ -1611,6 +1606,7 @@ PROCESS-NAME,com.mmbox.xbrowser.pro,{{ rule }} # X浏览器
 PROCESS-NAME,com.mmote.play,{{ rule }} # 买萌陪玩
 PROCESS-NAME,com.mmy.baike,{{ rule }} # 米面油百科-米面油
 PROCESS-NAME,com.mnr.app,{{ rule }} # i自然
+PROCESS-NAME,com.mobile.dispatch,{{ rule }} # 浪潮消防管理领导驾驶舱平台
 PROCESS-NAME,com.mobile.myeye,{{ rule }} # 监控眼
 PROCESS-NAME,com.MobileTicket,{{ rule }} # 铁路12306
 PROCESS-NAME,com.mobivans.onestrokecharge,{{ rule }} # 预记智能账本
@@ -1626,6 +1622,7 @@ PROCESS-NAME,com.motoband,{{ rule }} # 摩托邦
 PROCESS-NAME,com.motomorini.app,{{ rule }} # 摩托莫里尼
 PROCESS-NAME,com.moutai.mall,{{ rule }} # i茅台
 PROCESS-NAME,com.moutian.moutianshuiyinwang,{{ rule }} # 水印王
+PROCESS-NAME,com.moyoung.danote.danote_flutter,{{ rule }} # Da Memo
 PROCESS-NAME,com.mozhe.pome,{{ rule }} # POME-认识想认识的人/正版提问箱
 PROCESS-NAME,com.mrkj.sm,{{ rule }} # 知命
 PROCESS-NAME,com.mrtscience.app,{{ rule }} # 没人疼-没人疼
@@ -1636,9 +1633,9 @@ PROCESS-NAME,com.mt.mtxx.mtxx,{{ rule }} # 美图秀秀-视频/图片/Live人像
 PROCESS-NAME,com.mtime,{{ rule }} # 时光网
 PROCESS-NAME,com.mumuyuedu.mmydreader,{{ rule }} # 沐沐悦读-耽美bl腐漫画
 PROCESS-NAME,com.mupan.F1.schedule,{{ rule }} # F1赛程
-PROCESS-NAME,com.music.android.goat,{{ rule }} # 海绵音乐
 PROCESS-NAME,com.music.qishui,{{ rule }} # 汽水铃声
 PROCESS-NAME,com.mx.browser,{{ rule }} # 傲游浏览器
+PROCESS-NAME,com.mxbc.luckycup,{{ rule }} # 幸运咖
 PROCESS-NAME,com.mxyk.mingyuntianqi,{{ rule }} # 沐霖雨天气
 PROCESS-NAME,com.my.peiyin,{{ rule }} # 配音文字转语音
 PROCESS-NAME,com.mybank.android.phone,{{ rule }} # 网商银行
@@ -1669,6 +1666,7 @@ PROCESS-NAME,com.nbbank,{{ rule }} # 宁波银行
 PROCESS-NAME,com.ncbank.mobile,{{ rule }} # 宁波通商银行
 PROCESS-NAME,com.ncpaclassic,{{ rule }} # 大剧院·古典
 PROCESS-NAME,com.nd.android.pandareader,{{ rule }} # 熊猫看书
+PROCESS-NAME,com.nd.enaea.android.edu.study.commune,{{ rule }} # 中教网院
 PROCESS-NAME,com.neil,{{ rule }} # 返利助手
 PROCESS-NAME,com.neisha.ppzu,{{ rule }} # 内啥
 PROCESS-NAME,com.nest.nesticket,{{ rule }} # 鸟巢
@@ -1705,6 +1703,7 @@ PROCESS-NAME,com.nillu.kuaiqu.ui,{{ rule }} # 快去水印
 PROCESS-NAME,com.nineteenlou.nineteenlou,{{ rule }} # 19楼
 PROCESS-NAME,com.nineton.handwriteime,{{ rule }} # 友友输入法
 PROCESS-NAME,com.ninexiu.sixninexiu,{{ rule }} # 九秀直播
+PROCESS-NAME,com.nio.fy,{{ rule }} # firefly萤火虫-自在发光
 PROCESS-NAME,com.niuguwang.stock,{{ rule }} # 牛股王股票
 PROCESS-NAME,com.niwodai.universityloan,{{ rule }} # 你我贷借款
 PROCESS-NAME,com.nixwang.tinydecisions,{{ rule }} # 小决定
@@ -1714,19 +1713,17 @@ PROCESS-NAME,com.njxr.ftmfyl,{{ rule }} # 全免音乐听歌
 PROCESS-NAME,com.nl.aecg.heart.protect,{{ rule }} # 心阅心声
 PROCESS-NAME,com.nlife.hongbang,{{ rule }} # N生活
 PROCESS-NAME,com.nlyjjrc.calendar,{{ rule }} # 农历一键吉日查
-PROCESS-NAME,com.nnfggz.kdzsyjckd.dos,{{ rule }} # 快递助手一键查快递
 PROCESS-NAME,com.nongchuangyoupin.haoding,{{ rule }} # 农创优品
 PROCESS-NAME,com.nongkenxianggou.vtool,{{ rule }} # 农垦享购
 PROCESS-NAME,com.noonwake.allspirit,{{ rule }} # 万象有灵-聆听内心的回响
 PROCESS-NAME,com.norlong.daijimi,{{ rule }} # Daijimi
 PROCESS-NAME,com.novv.resshare,{{ rule }} # 彩蛋视频壁纸
 PROCESS-NAME,com.ntqc.ylxw,{{ rule }} # 渔乐新网
-PROCESS-NAME,com.num.kid,{{ rule }} # 数育帮孩子
 PROCESS-NAME,com.nuoyun.librestreaming.tool,{{ rule }} # 诺云
 PROCESS-NAME,com.nxy.sc,{{ rule }} # 四川农信手机银行
 PROCESS-NAME,com.nyxc.xingyuai,{{ rule }} # 星屿AI
-PROCESS-NAME,com.o819797486.qbn,{{ rule }} # 机机乐技师端
 PROCESS-NAME,com.ocj.oms.mobile,{{ rule }} # 东方购物
+PROCESS-NAME,com.ocpp,{{ rule }} # 乐充云
 PROCESS-NAME,com.octinn.birthdayplus,{{ rule }} # 生日管家
 PROCESS-NAME,com.ocwuyu.comics,{{ rule }} # OC物语
 PROCESS-NAME,com.oda_cad,{{ rule }} # CAD迷你看图
@@ -1738,7 +1735,6 @@ PROCESS-NAME,com.okmyapp.liuying,{{ rule }} # 留影音乐相册
 PROCESS-NAME,com.omnius.ps,{{ rule }} # PS图片映像工具-智能图片编辑
 PROCESS-NAME,com.One.WoodenLetter,{{ rule }} # 一个木函
 PROCESS-NAME,com.onesoft.app.Tiiku.Duia.KJZ,{{ rule }} # 会计随身学
-PROCESS-NAME,com.onespax.client,{{ rule }} # SPAX
 PROCESS-NAME,com.onlytongchengzh.com,{{ rule }} # 两性同城聊
 PROCESS-NAME,com.ophone.reader.ui,{{ rule }} # 咪咕悦看-免费小说免广告看短剧
 PROCESS-NAME,com.oppo.store,{{ rule }} # OPPO商城
@@ -1771,7 +1767,14 @@ PROCESS-NAME,com.pdmi.guangzhou.media,{{ rule }} # 广州日报
 PROCESS-NAME,com.pdmi.studio.newmedia.people.video,{{ rule }} # 人民视频
 PROCESS-NAME,com.pearcook.app,{{ rule }} # 梨厨房
 PROCESS-NAME,com.peggy_cat_hw.phonegt,{{ rule }} # 电子宠物机
+PROCESS-NAME,com.peinijieyan.cn,{{ rule }} # 陪你戒烟
 PROCESS-NAME,com.pek.printerD300,{{ rule }} # SignStudio
+PROCESS-NAME,com.pelbs.book1017,{{ rule }} # 四年级英语下册
+PROCESS-NAME,com.pelbs.book1018,{{ rule }} # 五年级英语点读
+PROCESS-NAME,com.pelbs.book1036,{{ rule }} # 二年级语文上册
+PROCESS-NAME,com.pelbs.book1037,{{ rule }} # 二年级语文下册
+PROCESS-NAME,com.pelbs.book1038,{{ rule }} # 三年级语文上册
+PROCESS-NAME,com.pelbs.book4000,{{ rule }} # 日语考级n1
 PROCESS-NAME,com.pengda.mobile.hhjz,{{ rule }} # 叨叨
 PROCESS-NAME,com.pengyuzephon.epubreader,{{ rule }} # 鹏宇阅读EpubReader
 PROCESS-NAME,com.pennycooking.penny_cooking_client,{{ rule }} # Penny私厨-记录菜谱灵感
@@ -1785,10 +1788,11 @@ PROCESS-NAME,com.piaopiao.idphoto,{{ rule }} # 证件照随拍
 PROCESS-NAME,com.piaoyou.piaoxingqiu,{{ rule }} # 票星球
 PROCESS-NAME,com.picc.vmeng,{{ rule }} # 人保V盟
 PROCESS-NAME,com.pindago.go,{{ rule }} # 频搭-找个搭子一起成长
-PROCESS-NAME,com.pinealglistener.app.pro,{{ rule }} # 松果倾诉倾听者-平台入驻
+PROCESS-NAME,com.pindou.pindou_app,{{ rule }} # 拼豆豆啦
 PROCESS-NAME,com.pingan.carowner,{{ rule }} # 平安好车主
 PROCESS-NAME,com.pingan.lifeinsurance,{{ rule }} # 平安金管家
 PROCESS-NAME,com.pingan.paces.ccms,{{ rule }} # 平安口袋银行
+PROCESS-NAME,com.pingbanche.renche,{{ rule }} # 仁车
 PROCESS-NAME,com.pingdiguo.tuner,{{ rule }} # 乐器调音器
 PROCESS-NAME,com.pinguo.edit.sdk,{{ rule }} # MIX滤镜大师
 PROCESS-NAME,com.pinming.ai.aigc,{{ rule }} # 品茗晓筑
@@ -1800,7 +1804,6 @@ PROCESS-NAME,com.pla.daily,{{ rule }} # 解放军报
 PROCESS-NAME,com.pointone.voca.cn,{{ rule }} # Voca AI-随时随地练口语
 PROCESS-NAME,com.polaroidoriginals.po1,{{ rule }} # 宝丽来
 PROCESS-NAME,com.popalm.duizhuang,{{ rule }} # 对庄翡翠
-PROCESS-NAME,com.poucuo.gkbd,{{ rule }} # 公考（2027宝典）
 PROCESS-NAME,com.ppdai.loan,{{ rule }} # 拍拍贷借款
 PROCESS-NAME,com.pplive.androidphone,{{ rule }} # PP视频
 PROCESS-NAME,com.pplive.androidphone.sport,{{ rule }} # PP体育
@@ -1849,6 +1852,7 @@ PROCESS-NAME,com.qimingzz.qm,{{ rule }} # 宝宝起名取名
 PROCESS-NAME,com.qingchao.jishiben.xmiii,{{ rule }} # 便签备忘录记事-好用便签
 PROCESS-NAME,com.qingchao.simi.miIiii,{{ rule }} # 免费私看影视播放器-高清播放
 PROCESS-NAME,com.qingfeng.zhugebazi,{{ rule }} # 诸葛八字排盘-八字紫微七政铁板
+PROCESS-NAME,com.qingfeng.zimuhu,{{ rule }} # 字幕狐
 PROCESS-NAME,com.qingniu.plus,{{ rule }} # 轻牛健康
 PROCESS-NAME,com.qingsai.app,{{ rule }} # 青赛体育
 PROCESS-NAME,com.qingyuo.lime,{{ rule }} # 青柠机
@@ -1897,7 +1901,6 @@ PROCESS-NAME,com.qwge.plat,{{ rule }} # 到了蛙
 PROCESS-NAME,com.qxdj.mall,{{ rule }} # 轻喜到家-直营家政保洁保姆
 PROCESS-NAME,com.qxnga.qjt,{{ rule }} # 黔警通
 PROCESS-NAME,com.qxzgroup.markettide,{{ rule }} # 晴蓄值
-PROCESS-NAME,com.qyapp.aimusic,{{ rule }} # AI音乐创作
 PROCESS-NAME,com.qyer.android.jinnang,{{ rule }} # 穷游
 PROCESS-NAME,com.qzd.playlet.mimi,{{ rule }} # 咪咪剧场-精彩短剧免费观看
 PROCESS-NAME,com.qzone,{{ rule }} # QQ空间
@@ -1919,9 +1922,9 @@ PROCESS-NAME,com.Resetvision.HubelPhone,{{ rule }} # 休伯尔眼球健身房
 PROCESS-NAME,com.rhythm.dance.gz,{{ rule }} # 古筝世界
 PROCESS-NAME,com.rlhc.clivia,{{ rule }} # i长春-iChangchun
 PROCESS-NAME,com.rltqt.toolsdg,{{ rule }} # 日历天气通
+PROCESS-NAME,com.rncik.zmbreq,{{ rule }} # RoastSpeak-1对1外教口语
 PROCESS-NAME,com.roamingsoft.manager,{{ rule }} # WiFi连接管理器
 PROCESS-NAME,com.rong.fastloan,{{ rule }} # 时光分期
-PROCESS-NAME,com.rong.Shure,{{ rule }} # 舒尔特方格
 PROCESS-NAME,com.rong360.app,{{ rule }} # 融360
 PROCESS-NAME,com.royalyze.uricacid.org,{{ rule }} # 乐尔一生
 PROCESS-NAME,com.rplushealth.app.patient,{{ rule }} # 术康Pro
@@ -1935,6 +1938,7 @@ PROCESS-NAME,com.runbey.ybjk,{{ rule }} # 元贝驾考
 PROCESS-NAME,com.rylyb.driver,{{ rule }} # 冷运宝司机版
 PROCESS-NAME,com.ryxx.smartattendancesystem,{{ rule }} # 员工智能管理系统
 PROCESS-NAME,com.ryzenrise.seffct,{{ rule }} # 玩效AR特效相机APP
+PROCESS-NAME,com.rziyuba.newconcepttopspeed,{{ rule }} # 新概念英语极速版
 PROCESS-NAME,com.sadj.yhzndhdt,{{ rule }} # 云衡智能导航地图
 PROCESS-NAME,com.saicmotor.tocapp,{{ rule }} # 上汽荣威
 PROCESS-NAME,com.sainti.eduread,{{ rule }} # 出口成章
@@ -1952,9 +1956,11 @@ PROCESS-NAME,com.sankuai.meituan.meituanwaimaibusiness,{{ rule }} # 美团外卖
 PROCESS-NAME,com.sankuai.meituan.merchant,{{ rule }} # 美团经营宝
 PROCESS-NAME,com.sankuai.meituan.takeoutnew,{{ rule }} # 美团外卖
 PROCESS-NAME,com.sankuai.movie,{{ rule }} # 猫眼
+PROCESS-NAME,com.sanmiaoji.app,{{ rule }} # 三喵记
 PROCESS-NAME,com.sanmu.liaoliaoba,{{ rule }} # 聊聊吧
 PROCESS-NAME,com.sanya.xinxiulive,{{ rule }} # Bei贝
 PROCESS-NAME,com.sanya.xinxiulive.lite,{{ rule }} # bei world
+PROCESS-NAME,com.sanytruck.tshop,{{ rule }} # 三一卡车商家版
 PROCESS-NAME,com.saoloubao.app,{{ rule }} # 名片宝
 PROCESS-NAME,com.sbds.miaoyin,{{ rule }} # 秒音
 PROCESS-NAME,com.scanning,{{ rule }} # 二维码与条形码
@@ -1976,7 +1982,6 @@ PROCESS-NAME,com.secoo,{{ rule }} # 寺库奢侈品
 PROCESS-NAME,com.secretfe10.songniao,{{ rule }} # 隐藏视频播放器-隐藏播放器
 PROCESS-NAME,com.seebaby,{{ rule }} # 掌通家园
 PROCESS-NAME,com.seetong.app.seetong,{{ rule }} # Seetong
-PROCESS-NAME,com.seewell.leasing.bclstarry,{{ rule }} # 首创和园
 PROCESS-NAME,com.seewo.easicare.pro,{{ rule }} # 班级优化大师
 PROCESS-NAME,com.seeworld.gps,{{ rule }} # 在这儿
 PROCESS-NAME,com.sender.yiwei,{{ rule }} # 一喂宠物托运
@@ -1988,7 +1993,6 @@ PROCESS-NAME,com.sevenmmobile,{{ rule }} # 7M足球实时比分
 PROCESS-NAME,com.sevenplus.chinascience,{{ rule }} # 科普中国
 PROCESS-NAME,com.sf.activity,{{ rule }} # 顺丰速运
 PROCESS-NAME,com.sfacg,{{ rule }} # 菠萝包轻小说
-PROCESS-NAME,com.sfd.smartbed,{{ rule }} # 去睡吧
 PROCESS-NAME,com.sgcc.wsgw.cn,{{ rule }} # 网上国网
 PROCESS-NAME,com.shabro.android.activity,{{ rule }} # 沙师弟司机
 PROCESS-NAME,com.shadow.mooncake,{{ rule }} # 月球兔-MOON
@@ -2002,10 +2006,10 @@ PROCESS-NAME,com.shangxueba.tiku,{{ rule }} # 上学吧题库-职业资格考试
 PROCESS-NAME,com.shanhaiji.client,{{ rule }} # 山海迹-旅游陪伴助手
 PROCESS-NAME,com.shanwan.yunyou,{{ rule }} # 闪玩云游
 PROCESS-NAME,com.shanxidaily.activity,{{ rule }} # 山西日报
-PROCESS-NAME,com.shark.crazyword,{{ rule }} # 疯狂背单词-高效抗遗忘学英语
 PROCESS-NAME,com.shark.jizhang,{{ rule }} # 鲨鱼记账
 PROCESS-NAME,com.sharkbookstore.shopapp,{{ rule }} # 鲨鱼书店
 PROCESS-NAME,com.shcifco.app,{{ rule }} # 上海中期期货掌上营业厅
+PROCESS-NAME,com.shengfeng.qrcodethree,{{ rule }} # 二维码扫码制作-扫码制作生成
 PROCESS-NAME,com.shenghuoquan,{{ rule }} # 生活圈
 PROCESS-NAME,com.shengmi.photo,{{ rule }} # 私密Key应用助手
 PROCESS-NAME,com.shengwanqihuo.pbmobile,{{ rule }} # 申万期货
@@ -2104,14 +2108,13 @@ PROCESS-NAME,com.site.maigoo,{{ rule }} # 买购十大品牌排行榜
 PROCESS-NAME,com.sitech.rhtx,{{ rule }} # 易信
 PROCESS-NAME,com.sixrpg.opalyer,{{ rule }} # 橙光阅读器
 PROCESS-NAME,com.sjz.cl.smspopup,{{ rule }} # 短信弹窗
+PROCESS-NAME,com.skg.health.app,{{ rule }} # SKG Health
 PROCESS-NAME,com.skp.adf.photopunch,{{ rule }} # 抠图神手
 PROCESS-NAME,com.sktq.weather,{{ rule }} # 实况天气预报
-PROCESS-NAME,com.skusoft.pcmaybecompany,{{ rule }} # 美碧收银台
 PROCESS-NAME,com.skyplatanus.crucio,{{ rule }} # 快点阅读
 PROCESS-NAME,com.slanissue.apps.mobile.erge,{{ rule }} # 贝瓦儿歌
 PROCESS-NAME,com.sleepone.smart,{{ rule }} # 舒是智能
 PROCESS-NAME,com.sloth.removelogo,{{ rule }} # 视频去水印全能王
-PROCESS-NAME,com.sma_aurafit,{{ rule }} # AuraFit
 PROCESS-NAME,com.smallyin.musiceditor,{{ rule }} # 音乐剪辑助手
 PROCESS-NAME,com.smart.app.jijia.xin.light.worldStory,{{ rule }} # 早闻天下事极速版
 PROCESS-NAME,com.smartlink.superapp,{{ rule }} # 鱼快运管理版
@@ -2134,7 +2137,6 @@ PROCESS-NAME,com.sohu.tv,{{ rule }} # 搜狐视频Pad
 PROCESS-NAME,com.somedev.magicpaint,{{ rule }} # 魔法兔-图片表情特效视频画画
 PROCESS-NAME,com.songduyun.app,{{ rule }} # 诵读云
 PROCESS-NAME,com.songguoyhqw,{{ rule }} # 赚钱联盟
-PROCESS-NAME,com.sonlan.travel,{{ rule }} # 壶芦有方-出境差旅家庭健康管理
 PROCESS-NAME,com.sony.store.china,{{ rule }} # 索尼中国
 PROCESS-NAME,com.soohoot.ptest,{{ rule }} # 普通话发音测试
 PROCESS-NAME,com.soufun.app,{{ rule }} # 房天下
@@ -2161,6 +2163,7 @@ PROCESS-NAME,com.startlink.bonjour,{{ rule }} # Bonjour-科技与艺术社区
 PROCESS-NAME,com.stcn.newmedia.activity,{{ rule }} # 证券时报
 PROCESS-NAME,com.storm.smart,{{ rule }} # 暴风影音
 PROCESS-NAME,com.student.yuwen.yimilan,{{ rule }} # 一米阅读
+PROCESS-NAME,com.studyapp.bailinglearn,{{ rule }} # 呱唧英语
 PROCESS-NAME,com.suchmoto.c,{{ rule }} # 79 云
 PROCESS-NAME,com.suddenfix.customer,{{ rule }} # 闪电修
 PROCESS-NAME,com.sun.quickpay,{{ rule }} # 神奇小部件
@@ -2183,7 +2186,6 @@ PROCESS-NAME,com.syc.qdhyk,{{ rule }} # 商用车之家
 PROCESS-NAME,com.syey.songshucd,{{ rule }} # 松鼠畅读极速版
 PROCESS-NAME,com.syg.sygapp.yunzhanxian,{{ rule }} # 生意港
 PROCESS-NAME,com.sykq.suishunjipaizhaoxiangji,{{ rule }} # 随瞬即拍照相机
-PROCESS-NAME,com.sypro.veriq,{{ rule }} # 悦悟-读有所悦，学有所悟
 PROCESS-NAME,com.syqywl.hb,{{ rule }} # 探秘昆仑-互动故事少儿数字读物
 PROCESS-NAME,com.sywg.stock,{{ rule }} # 申万宏源高端
 PROCESS-NAME,com.syxjy.qingshiruijingcamera,{{ rule }} # 轻时锐镜相机
@@ -2194,7 +2196,6 @@ PROCESS-NAME,com.szkingdom.mobilephone.gphone,{{ rule }} # 融通定投宝-融�
 PROCESS-NAME,com.szm.oneiromancy,{{ rule }} # 周公解梦免费原版宝典-解梦运势
 PROCESS-NAME,com.szmx.album,{{ rule }} # 小拾记
 PROCESS-NAME,com.szqd.dialer,{{ rule }} # 神指拨号
-PROCESS-NAME,com.szsoft.vv,{{ rule }} # 录音文字转换配音-文字语音助手
 PROCESS-NAME,com.szyingrukeji.deptplus,{{ rule }} # 慈恩PLUS门诊端-慈恩门诊端
 PROCESS-NAME,com.szyy2106.pdfscanner,{{ rule }} # 扫描王PDF
 PROCESS-NAME,com.szzc,{{ rule }} # 神州租车-全直营安心租
@@ -2204,7 +2205,6 @@ PROCESS-NAME,com.tadu.read,{{ rule }} # 塔读小说
 PROCESS-NAME,com.taihai.app2,{{ rule }} # 看厦门
 PROCESS-NAME,com.taihe.sjtvim,{{ rule }} # 云盛京
 PROCESS-NAME,com.taihe.vbvs_app,{{ rule }} # 太和e护
-PROCESS-NAME,com.taikang.tkdoctor,{{ rule }} # 泰康医生
 PROCESS-NAME,com.tal.epic,{{ rule }} # Epic Reading
 PROCESS-NAME,com.tal.kaoyan,{{ rule }} # 考研帮
 PROCESS-NAME,com.talicai.timiclient,{{ rule }} # Timi记账
@@ -2279,6 +2279,7 @@ PROCESS-NAME,com.tencent.zebra,{{ rule }} # 水印相机
 PROCESS-NAME,com.tenet.intellectualproperty,{{ rule }} # 德物管
 PROCESS-NAME,com.tengying.tengying,{{ rule }} # 咔么租赁
 PROCESS-NAME,com.tenma.ventures.bjhrhhhxvl,{{ rule }} # 北京怀柔
+PROCESS-NAME,com.tennismate.app,{{ rule }} # 网球伴侣
 PROCESS-NAME,com.tenryfancy.wording,{{ rule }} # 措辞-你的结构化表达专家
 PROCESS-NAME,com.tgelec.aqsh,{{ rule }} # 安全守护2
 PROCESS-NAME,com.themewallpaper.douping,{{ rule }} # 主题动态壁纸
@@ -2312,7 +2313,6 @@ PROCESS-NAME,com.tiqiaa.icontrol,{{ rule }} # 遥控精灵
 PROCESS-NAME,com.tj.farmerdaily,{{ rule }} # 农民日报
 PROCESS-NAME,com.tjhxyq.show.xuan,{{ rule }} # 炫来电
 PROCESS-NAME,com.tjntkj.litijiejing,{{ rule }} # 3D高清地图看世界
-PROCESS-NAME,com.tjrd.recordtime,{{ rule }} # 放心记工时
 PROCESS-NAME,com.tlogai.yunbao.driver,{{ rule }} # 运宝司机版-找货接单平台
 PROCESS-NAME,com.tlsyd.neet,{{ rule }} # 套路碎一地
 PROCESS-NAME,com.tmall.wireless,{{ rule }} # 天猫
@@ -2326,13 +2326,16 @@ PROCESS-NAME,com.tonyisland.scoremaker,{{ rule }} # 制谱大师
 PROCESS-NAME,com.tooe.walk,{{ rule }} # 召唤数字人
 PROCESS-NAME,com.tools.audioeditor,{{ rule }} # 音频提取器
 PROCESS-NAME,com.topgether.sixfoot,{{ rule }} # 六只脚
+PROCESS-NAME,com.toptechim.children_app,{{ rule }} # 优得护-居家养老陪伴机器人
 PROCESS-NAME,com.touchwise.tino,{{ rule }} # 幻之诺诺
 PROCESS-NAME,com.touhao.shenqi,{{ rule }} # 1号游戏神器
 PROCESS-NAME,com.toutiao.yangtse,{{ rule }} # 紫牛新闻
 PROCESS-NAME,com.towngas.towngas,{{ rule }} # 名气家
 PROCESS-NAME,com.towords,{{ rule }} # 拓词
+PROCESS-NAME,com.tqjrysyjc.tools,{{ rule }} # 天气吉日运势一键查
 PROCESS-NAME,com.trainnote.rn,{{ rule }} # 训记-训练计划专家
 PROCESS-NAME,com.trantor.genesis,{{ rule }} # 维迈通多多
+PROCESS-NAME,com.travel.daan,{{ rule }} # 大安智行
 PROCESS-NAME,com.tripadvisor.tripadvisor.daodao,{{ rule }} # Tripadvisor猫途鹰
 PROCESS-NAME,com.trs.jike,{{ rule }} # 吉刻新闻
 PROCESS-NAME,com.trtinternet.doctor,{{ rule }} # 同仁堂中医
@@ -2369,7 +2372,6 @@ PROCESS-NAME,com.ujigu.ytb,{{ rule }} # 优题宝
 PROCESS-NAME,com.umaman.laiyifen,{{ rule }} # 来伊份社区购
 PROCESS-NAME,com.ume.browser,{{ rule }} # 微米浏览器
 PROCESS-NAME,com.umetrip.android.msky.app,{{ rule }} # 航旅纵横
-PROCESS-NAME,com.UNI52D9C10,{{ rule }} # 丁震医学教育
 PROCESS-NAME,com.unicgames.garsync,{{ rule }} # 佳速通-35+运动平台同步专家
 PROCESS-NAME,com.unicom.wopay,{{ rule }} # 沃钱包
 PROCESS-NAME,com.unicom.zworeader.ui,{{ rule }} # 联通爱看
@@ -2399,7 +2401,6 @@ PROCESS-NAME,com.versa,{{ rule }} # 马卡龙玩图
 PROCESS-NAME,com.vessel.mercy.tcm,{{ rule }} # 慈航中医
 PROCESS-NAME,com.video.link.heart,{{ rule }} # 心心相印
 PROCESS-NAME,com.videogo,{{ rule }} # 萤石云视频
-PROCESS-NAME,com.vipshop.vswxk,{{ rule }} # 唯享客
 PROCESS-NAME,com.vistastory.news,{{ rule }} # 看天下-读写营
 PROCESS-NAME,com.vivo.browser,{{ rule }} # vivo浏览器
 PROCESS-NAME,com.vivo.easyshare,{{ rule }} # 互传
@@ -2442,9 +2443,9 @@ PROCESS-NAME,com.webank.wemoney,{{ rule }} # 微众银行
 PROCESS-NAME,com.weface.kksocialsecurity,{{ rule }} # 看看生活
 PROCESS-NAME,com.wehealth.thtest,{{ rule }} # 云心医
 PROCESS-NAME,com.weico.international,{{ rule }} # 微博轻享版
-PROCESS-NAME,com.weihaiqiaoyijiaopei.benben,{{ rule }} # VHi
 PROCESS-NAME,com.weimei168.hushi,{{ rule }} # 护师刷题宝-护师刷题
 PROCESS-NAME,com.weimu.remember.bookkeeping,{{ rule }} # 记得记账
+PROCESS-NAME,com.wekair.agent.app,{{ rule }} # 微关爱
 PROCESS-NAME,com.welo.pet,{{ rule }} # PetSpace
 PROCESS-NAME,com.welove520.welove,{{ rule }} # 微爱
 PROCESS-NAME,com.wemall.onlineshopping,{{ rule }} # WEMALL
@@ -2458,6 +2459,7 @@ PROCESS-NAME,com.whfyy.fannovel,{{ rule }} # 番瓜软件
 PROCESS-NAME,com.whizen.iptv.activity,{{ rule }} # 万视达
 PROCESS-NAME,com.whkln8.daily.ledger,{{ rule }} # ledger max
 PROCESS-NAME,com.whnyg.niceweather,{{ rule }} # 准心天气
+PROCESS-NAME,com.whoyx.health.app.device,{{ rule }} # 卫和健康
 PROCESS-NAME,com.whty.wicity.china,{{ rule }} # 和生活
 PROCESS-NAME,com.whym.wallpipo,{{ rule }} # CL美化壁纸
 PROCESS-NAME,com.wifi.reader,{{ rule }} # 连尚读书
@@ -2489,10 +2491,8 @@ PROCESS-NAME,com.wondertek.miguaikan,{{ rule }} # 咪咕视频爱看版
 PROCESS-NAME,com.wondertek.paper,{{ rule }} # 澎湃新闻
 PROCESS-NAME,com.wondertek.yuexi,{{ rule }} # 岳西通官方版
 PROCESS-NAME,com.woodleaves.read,{{ rule }} # 常读免费小说
-PROCESS-NAME,com.workreserve.admin,{{ rule }} # 动点预约-会员管理收银系统
+PROCESS-NAME,com.woqu.attendance,{{ rule }} # 喔趣
 PROCESS-NAME,com.workshop.virtuallover,{{ rule }} # 灵动次元-AI虚拟恋人聊天
-PROCESS-NAME,com.wqs.ygj.android,{{ rule }} # 有关家
-PROCESS-NAME,com.wrvmVKkiWX.shljapp,{{ rule }} # 乐工作待办事项
 PROCESS-NAME,com.ws.lovebank,{{ rule }} # 恋爱记账-情侣记账本
 PROCESS-NAME,com.wsecar.wsjc,{{ rule }} # 万顺叫车
 PROCESS-NAME,com.wshifu.app.jiedanyi,{{ rule }} # 万师傅师傅版
@@ -2509,8 +2509,8 @@ PROCESS-NAME,com.wukongyuntu.cargo,{{ rule }} # 悟空货源-全国智能牧运�
 PROCESS-NAME,com.wuliuxingacb.app,{{ rule }} # 屋六信
 PROCESS-NAME,com.wuntao.xingyue,{{ rule }} # 星月视界
 PROCESS-NAME,com.wuyan.zhenhaozu,{{ rule }} # 真好租
+PROCESS-NAME,com.wvsoon.qianjing,{{ rule }} # 千境
 PROCESS-NAME,com.www.ccoocity.ui,{{ rule }} # 城市通
-PROCESS-NAME,com.wyt.iexuetang.hd.iexuetang,{{ rule }} # 格灵课堂-小初高同步学习
 PROCESS-NAME,com.x6ygua.app,{{ rule }} # 六爻卦摊
 PROCESS-NAME,com.xarxzht.ybdc.app,{{ rule }} # 易背单词-小初高课本同步
 PROCESS-NAME,com.xbljhr.supervisor,{{ rule }} # 字舒展开
@@ -2527,6 +2527,7 @@ PROCESS-NAME,com.xfplay.play,{{ rule }} # 影音先锋
 PROCESS-NAME,com.xfusion.xlink,{{ rule }} # 超聚办移动App
 PROCESS-NAME,com.xhey.xcamera,{{ rule }} # 今日水印相机
 PROCESS-NAME,com.xhqb.app,{{ rule }} # 小花钱包
+PROCESS-NAME,com.xhs.xiaohei,{{ rule }} # 小黑记账-永久免费
 PROCESS-NAME,com.xhtek.mind,{{ rule }} # MindPPT
 PROCESS-NAME,com.xiachufang,{{ rule }} # 下厨房
 PROCESS-NAME,com.xiangbaishu.tianyinapp,{{ rule }} # 棠秀
@@ -2565,12 +2566,16 @@ PROCESS-NAME,com.xiaoying.cardloan,{{ rule }} # 小赢卡贷
 PROCESS-NAME,com.xiaoyun.change.photorepair,{{ rule }} # 图片处理
 PROCESS-NAME,com.xiaoyusan.android,{{ rule }} # 小雨伞
 PROCESS-NAME,com.xiaozhu.xzdz,{{ rule }} # 小猪民宿
+PROCESS-NAME,com.xiazhidian.suojian3d,{{ rule }} # 所见3D
+PROCESS-NAME,com.xieteng.suhuishou,{{ rule }} # 速回收-二手手机高价回收平台
 PROCESS-NAME,com.xiguakeji.bddh,{{ rule }} # 北斗侠导航
 PROCESS-NAME,com.xihang.editscore,{{ rule }} # 来音制谱-简谱 五线谱 打谱 扒谱
+PROCESS-NAME,com.xihang.ukulele,{{ rule }} # 来音尤克里里-调音器 弹唱 教学
 PROCESS-NAME,com.xihang.vocalmusic,{{ rule }} # 开嗓练声-声乐教学 唱歌音调仪
 PROCESS-NAME,com.ximalaya.ting.android,{{ rule }} # 喜马拉雅-听书听播客看漫剧
 PROCESS-NAME,com.xinan.globalweather,{{ rule }} # 讯天气
 PROCESS-NAME,com.xingbaoyun.xingyunshouhu,{{ rule }} # 星云守护
+PROCESS-NAME,com.xinghuo.xinghuoxue,{{ rule }} # 星火学
 PROCESS-NAME,com.xingin.xhs,{{ rule }} # 小红书
 PROCESS-NAME,com.xingluo.mpa,{{ rule }} # 魔力相册
 PROCESS-NAME,com.xingyuwanxiang.xingguo,{{ rule }} # 星果
@@ -2582,6 +2587,7 @@ PROCESS-NAME,com.xinli.fm,{{ rule }} # 心理Fm
 PROCESS-NAME,com.xinlian.live.viewer,{{ rule }} # 芯联视界-芯联直播用户端
 PROCESS-NAME,com.xinshuru.inputmethod,{{ rule }} # 手心输入法
 PROCESS-NAME,com.xinxuan.fanshuzhinengban,{{ rule }} # 帆书智能版-每天听点好书
+PROCESS-NAME,com.xinyi.lumingyun,{{ rule }} # 九局路桥云-智慧矿山管理云平台
 PROCESS-NAME,com.xinyongfei.xyf,{{ rule }} # 信用飞
 PROCESS-NAME,com.xinyongyuan.vi,{{ rule }} # 视觉盘点系统
 PROCESS-NAME,com.xinyu210.enchdictionary,{{ rule }} # 英汉词典
@@ -2589,21 +2595,21 @@ PROCESS-NAME,com.xinzhihuo.ggsportbusiness,{{ rule }} # 飞啾商家版-飞啾�
 PROCESS-NAME,com.xinzhihuo.sport,{{ rule }} # 飞啾
 PROCESS-NAME,com.xiongmaoqiming.quming,{{ rule }} # 真熊猫起名
 PROCESS-NAME,com.xiuyuan.phonelive,{{ rule }} # 秀员
-PROCESS-NAME,com.xiwang.zaixian,{{ rule }} # 希望学-好老师
 PROCESS-NAME,com.xiwei.logistics,{{ rule }} # 运满满司机-货运物流
 PROCESS-NAME,com.xiwei.logistics.consignor,{{ rule }} # 运满满货主
 PROCESS-NAME,com.xixitime.teleprompter,{{ rule }} # 提词器Pro-口播直播 提词拍摄
 PROCESS-NAME,com.xjmty.bozhourmt,{{ rule }} # 灵秀博州
 PROCESS-NAME,com.xjs.eterminal.controller,{{ rule }} # 电梯管家
 PROCESS-NAME,com.xk.span.zutuan,{{ rule }} # 美逛
-PROCESS-NAME,com.xkb.yykj,{{ rule }} # 英语考级帮-英语三级四级六级
 PROCESS-NAME,com.xkwl.gndtgqdh,{{ rule }} # 高能地图高清导航-实时语音
 PROCESS-NAME,com.xkzj.gtsjdh,{{ rule }} # 高图手机导航
+PROCESS-NAME,com.xlgx.assistant,{{ rule }} # 随身秘书-不止于服务，更懂照顾你
 PROCESS-NAME,com.xlpai.app,{{ rule }} # 享乐派
 PROCESS-NAME,com.xlxh.school.student,{{ rule }} # 京师星河
 PROCESS-NAME,com.xm.freader,{{ rule }} # 熊猫脑洞小说-原熊猫免费小说
 PROCESS-NAME,com.xmcy.hykb,{{ rule }} # 好游快爆
 PROCESS-NAME,com.xmexe.jianzhongbang,{{ rule }} # 建众帮Pro
+PROCESS-NAME,com.xmlh.bqxq,{{ rule }} # 步趣星球-步趣相伴，走好每一步
 PROCESS-NAME,com.xmsqapp.panda_savings,{{ rule }} # 熊猫省钱-购物省钱更省心
 PROCESS-NAME,com.xmtj.mkz,{{ rule }} # 漫客栈
 PROCESS-NAME,com.xpeak.xpeak,{{ rule }} # Xpeak-英语学习
@@ -2623,10 +2629,10 @@ PROCESS-NAME,com.xuanyou2022.bizhi,{{ rule }} # 好看手机壁纸
 PROCESS-NAME,com.xubei.shop,{{ rule }} # 虚贝-租号玩三角洲跑刀买卖号
 PROCESS-NAME,com.xue1010y.xueya9a01,{{ rule }} # 血压记录-记录血压管理血压
 PROCESS-NAME,com.xueersi.parentsmeeting,{{ rule }} # 学而思网校
-PROCESS-NAME,com.xueguo.erguo,{{ rule }} # 尔果英语
 PROCESS-NAME,com.xueqiu.android,{{ rule }} # 雪球
 PROCESS-NAME,com.xuesaieducation.jijin,{{ rule }} # 希赛基金从业资格考试-真题库
 PROCESS-NAME,com.xuesaieducation.qihuo,{{ rule }} # 期货从业资格考试-题库真题
+PROCESS-NAME,com.xuesaieducation.yinhang,{{ rule }} # 银行从业资格考试-真题题库
 PROCESS-NAME,com.xuesaieducation.zhengjuan,{{ rule }} # 希赛证券从业资格考试-真题库
 PROCESS-NAME,com.xueshijie.skiing,{{ rule }} # 雪哒
 PROCESS-NAME,com.xuexiang.myring,{{ rule }} # 炫铃声
@@ -2643,15 +2649,16 @@ PROCESS-NAME,com.xx.reader,{{ rule }} # 潇湘书院-无广告精品小说
 PROCESS-NAME,com.xxwolo.cc5,{{ rule }} # 测测
 PROCESS-NAME,com.xxyunyou.nativeclient,{{ rule }} # 小象云游
 PROCESS-NAME,com.xyhui,{{ rule }} # PU口袋校园
+PROCESS-NAME,com.xyseeker.zcfbusiness,{{ rule }} # 中充服管家
 PROCESS-NAME,com.xysm.xyjlyaos,{{ rule }} # 主管药师刷题狗-主管中药师
 PROCESS-NAME,com.xytik.yichong,{{ rule }} # 翌宠-3D虚拟宠物互动养成
-PROCESS-NAME,com.xyxtjczhushou.wbwzzt,{{ rule }} # 血压血糖检测助手-健康助手
 PROCESS-NAME,com.xyy.jxjc.shortplay.Android,{{ rule }} # 金象视界
 PROCESS-NAME,com.xzcare.android,{{ rule }} # 修正健康
 PROCESS-NAME,com.xzy.wxsjdldh,{{ rule }} # 卫星实景道路导航
 PROCESS-NAME,com.y2ff.wuxianpaopao,{{ rule }} # 无限泡泡
 PROCESS-NAME,com.yaloe.lvxiangxiang,{{ rule }} # 驴享享
 PROCESS-NAME,com.yangcong345.android.phone,{{ rule }} # 洋葱学园
+PROCESS-NAME,com.yangtianxia.wennuantx,{{ rule }} # 央天下
 PROCESS-NAME,com.yaofangwang.business,{{ rule }} # 药房网商城商家版
 PROCESS-NAME,com.yaoo.qlauncher,{{ rule }} # 如意老人桌面
 PROCESS-NAME,com.yaoyu.wanzhou,{{ rule }} # 看万州
@@ -2666,6 +2673,8 @@ PROCESS-NAME,com.yeahka.mach.android.openpos,{{ rule }} # 乐刷商务版
 PROCESS-NAME,com.yek.android.game5173,{{ rule }} # 5173
 PROCESS-NAME,com.yek.android.kfc.activitys,{{ rule }} # 肯德基
 PROCESS-NAME,com.yek.android.uniqlo,{{ rule }} # 优衣库
+PROCESS-NAME,com.yelizibg,{{ rule }} # 表格工坊-手机表格制作软件
+PROCESS-NAME,com.yemei.find.massage,{{ rule }} # 颜悦到家-上门按摩
 PROCESS-NAME,com.yf.smart.coros.dist,{{ rule }} # COROS
 PROCESS-NAME,com.yfkj.jieyi,{{ rule }} # 慧医通
 PROCESS-NAME,com.ygkj.chelaile.standard,{{ rule }} # 车来了
@@ -2693,6 +2702,7 @@ PROCESS-NAME,com.yihai.kpax,{{ rule }} # 康品安选
 PROCESS-NAME,com.yijiaren.photographer,{{ rule }} # 享像派-照片直播平台
 PROCESS-NAME,com.yikangzs.ykyunyi,{{ rule }} # 伊康云医
 PROCESS-NAME,com.yilesoft.app.beautifulimageshow,{{ rule }} # 图片文字美化
+PROCESS-NAME,com.yimai.eaimar,{{ rule }} # EAIMAR
 PROCESS-NAME,com.yingbojob.yaoxia,{{ rule }} # 药匣子
 PROCESS-NAME,com.yingshanji.nanjingsxsz,{{ rule }} # 益天天
 PROCESS-NAME,com.yingshibao.duanju,{{ rule }} # 盈视宝
@@ -2736,14 +2746,16 @@ PROCESS-NAME,com.youku.crazytogether,{{ rule }} # 来疯
 PROCESS-NAME,com.youku.phone,{{ rule }} # 优酷视频
 PROCESS-NAME,com.youloft.calendar,{{ rule }} # 万年历
 PROCESS-NAME,com.youlv.seize,{{ rule }} # 有旅约会圈
+PROCESS-NAME,com.youmileyuan.app,{{ rule }} # 优米乐园
 PROCESS-NAME,com.youngorigin.young,{{ rule }} # Young潮流平台
 PROCESS-NAME,com.youpei.kkqipei,{{ rule }} # KK汽配
 PROCESS-NAME,com.youqi.fjjf,{{ rule }} # 饭橘-懒人专属定制食谱
 PROCESS-NAME,com.youqi.miaomiao,{{ rule }} # 喵喵记账-萌宠记账app
 PROCESS-NAME,com.youxiang.soyoungapp,{{ rule }} # 新氧医美
+PROCESS-NAME,com.youzm.ltraining,{{ rule }} # 轻练-AI运动健康助手
 PROCESS-NAME,com.yoyo.you,{{ rule }} # 优友约伴交友
 PROCESS-NAME,com.ypkj.mbox,{{ rule }} # 药叮铃-智能药盒的用药提醒
-PROCESS-NAME,com.yscats.pet,{{ rule }} # 幺宠生活
+PROCESS-NAME,com.ysg.recorder,{{ rule }} # 录音转文档-语音备忘录
 PROCESS-NAME,com.ysy.ayy,{{ rule }} # 木鸟民宿
 PROCESS-NAME,com.yuancai.bling,{{ rule }} # 必灵-AI记账存钱助手
 PROCESS-NAME,com.yuanhe.core,{{ rule }} # 们知禾学伴
@@ -2759,8 +2771,8 @@ PROCESS-NAME,com.yuanyoumao.app,{{ rule }} # 元游猫
 PROCESS-NAME,com.yuanzai.world,{{ rule }} # 元仔世界-穿梭AI幻想世界
 PROCESS-NAME,com.yuedong.sport,{{ rule }} # 悦动圈
 PROCESS-NAME,com.yuelex.fxq,{{ rule }} # 恋爱情侣飞行棋-真心话大冒险
+PROCESS-NAME,com.yuelin.renrenbo,{{ rule }} # 悦邻人人播
 PROCESS-NAME,com.yueme.itv,{{ rule }} # 小翼管家
-PROCESS-NAME,com.yuetp.xrwl,{{ rule }} # 悦同频
 PROCESS-NAME,com.yuewen.cooperate.reader.free,{{ rule }} # 飞读小说
 PROCESS-NAME,com.yuewen.mcomicapp,{{ rule }} # 起点剧场
 PROCESS-NAME,com.yuexiu.beautyhome,{{ rule }} # 越秀美好家-美好生活创领者
@@ -2773,6 +2785,7 @@ PROCESS-NAME,com.yumei.game.engine.ui.client,{{ rule }} # 玩股成金
 PROCESS-NAME,com.yumfee.skate,{{ rule }} # 滑板圈-交流教学专业板正品配件
 PROCESS-NAME,com.yuncun.jiedanbao,{{ rule }} # 城际接单宝-顺风车平台
 PROCESS-NAME,com.yundongyunshenghuo.hnyf,{{ rule }} # 运动云生活
+PROCESS-NAME,com.yunduan.jingce,{{ rule }} # 精智健康-无创血糖仪
 PROCESS-NAME,com.yunji.setting,{{ rule }} # 云姬
 PROCESS-NAME,com.yunlan.unlock.dewdropunlock,{{ rule }} # 3D水滴-随变锁屏
 PROCESS-NAME,com.yunlian.wewe,{{ rule }} # 微微网络电话
@@ -2780,6 +2793,7 @@ PROCESS-NAME,com.yunxiao.haofenshu,{{ rule }} # 好分数
 PROCESS-NAME,com.yunxiao.hfs4p,{{ rule }} # 好分数家长版
 PROCESS-NAME,com.yunyi.smartcamera,{{ rule }} # 云蚁物联
 PROCESS-NAME,com.yunzhichu.main,{{ rule }} # 吉他谱
+PROCESS-NAME,com.yutong.vcontrol,{{ rule }} # 安睿通
 PROCESS-NAME,com.yuwell.wearable,{{ rule }} # 鱼跃健康穿戴
 PROCESS-NAME,com.yuyuesports.yuyue.android,{{ rule }} # 羽约运动
 PROCESS-NAME,com.ywallpaper.ddztbz,{{ rule }} # 多多主题壁纸
@@ -2803,15 +2817,12 @@ PROCESS-NAME,com.zaowantv.yj,{{ rule }} # 蚤玩体育
 PROCESS-NAME,com.zaxd.loan,{{ rule }} # 众安贷
 PROCESS-NAME,com.zcbl.bjjj_driving,{{ rule }} # 北京交警
 PROCESS-NAME,com.zcc.xymy,{{ rule }} # 星耀美颜助手-视频通话实时美颜
-PROCESS-NAME,com.zdu.zduaaab,{{ rule }} # 赵都惠
 PROCESS-NAME,com.zenmen.link,{{ rule }} # 微光剧场
 PROCESS-NAME,com.zenmen.palmchat,{{ rule }} # 连信
 PROCESS-NAME,com.zero2ipo.harlanhu.pedaily,{{ rule }} # 投资界
 PROCESS-NAME,com.zerone.hidesktop,{{ rule }} # 我的桌面iScreen
-PROCESS-NAME,com.zeroquadrant.motion.ski,{{ rule }} # SkiLoRa
 PROCESS-NAME,com.zezhon.heguangtc,{{ rule }} # 益行天下
 PROCESS-NAME,com.zfszjt.mryq,{{ rule }} # 问伴
-PROCESS-NAME,com.zggxgy.lecs,{{ rule }} # 供销工友-工友生活优选商城
 PROCESS-NAME,com.zgxjwlmq.cvrbr.atls,{{ rule }} # 奥莱数智城
 PROCESS-NAME,com.zhangaoyd.luob,{{ rule }} # 萝卜长高运动-运动增高助手
 PROCESS-NAME,com.zhangdan.app,{{ rule }} # 51信用卡管家
@@ -2831,21 +2842,19 @@ PROCESS-NAME,com.zhihu.android,{{ rule }} # 知乎
 PROCESS-NAME,com.zhihu.daily.android,{{ rule }} # 知乎日报
 PROCESS-NAME,com.zhihu.vip.android,{{ rule }} # 盐言故事
 PROCESS-NAME,com.zhihuiju.kupoo,{{ rule }} # KuPoo
+PROCESS-NAME,com.zhikongorigin.testedword,{{ rule }} # 考过单词
 PROCESS-NAME,com.zhinengremote.mohan,{{ rule }} # 空调智能遥控器+
 PROCESS-NAME,com.zhisheng.nok,{{ rule }} # 至省
 PROCESS-NAME,com.zhiwandianwan.zhiwan,{{ rule }} # 指玩电玩-电玩街机游戏厅
-PROCESS-NAME,com.zhixi.app,{{ rule }} # 知犀思维导图-AI脑图&amp;大纲笔记
 PROCESS-NAME,com.ZhiXingPai.PowerFunRower,{{ rule }} # 船道
 PROCESS-NAME,com.zhixue.gqjn,{{ rule }} # 事业单位工勤技能考试
 PROCESS-NAME,com.zhixue.jszg,{{ rule }} # 教师资格职称考试-教资刷题神器
 PROCESS-NAME,com.zhixue.ppst,{{ rule }} # 拍拍搜题-考试考证刷题神器
 PROCESS-NAME,com.zhixue.yxkgb,{{ rule }} # 医学考过吧-医考刷题神器
-PROCESS-NAME,com.zhixue.zyjnzgks,{{ rule }} # 职业技能资格考试-技能刷题神器
 PROCESS-NAME,com.zhiyaolai.playschool,{{ rule }} # 锦鲤宇宙
 PROCESS-NAME,com.zhongaikanghong.mutual_aid_station,{{ rule }} # 幸福互助站
 PROCESS-NAME,com.zhongan.insurance,{{ rule }} # 众安保险
 PROCESS-NAME,com.zhongyun.xdl,{{ rule }} # 享代练-专业游戏代练平台
-PROCESS-NAME,com.zhouchengkangyang.yfh,{{ rule }} # 舟程康养
 PROCESS-NAME,com.zhuanzhuan.zztong,{{ rule }} # 转转通
 PROCESS-NAME,com.zhubajie.client,{{ rule }} # 猪八戒
 PROCESS-NAME,com.zhunei.bfcm,{{ rule }} # 八福传媒
@@ -2861,7 +2870,7 @@ PROCESS-NAME,com.zjapp,{{ rule }} # 镇合意
 PROCESS-NAME,com.zjhl.pinzhe,{{ rule }} # 品浙-品浙消费
 PROCESS-NAME,com.zjioto.hsh,{{ rule }} # 好生活
 PROCESS-NAME,com.zjlm.rimo2,{{ rule }} # Rimo
-PROCESS-NAME,com.zjlyi.dzfpswy,{{ rule }} # 电子发票收纳管理
+PROCESS-NAME,com.zjxz.cqjkyckj,{{ rule }} # 超清监控远程看家
 PROCESS-NAME,com.zjzz.gjdt,{{ rule }} # 公交地铁一通行
 PROCESS-NAME,com.zkwg.cuipingnews,{{ rule }} # 三江翠屏
 PROCESS-NAME,com.zl.fqbao,{{ rule }} # 招联金融
@@ -2871,6 +2880,7 @@ PROCESS-NAME,com.zmlearn.course.am,{{ rule }} # 掌门1对1辅导
 PROCESS-NAME,com.znjpw.www,{{ rule }} # 宙农
 PROCESS-NAME,com.zol.android,{{ rule }} # 中关村在线
 PROCESS-NAME,com.zongheng.reader,{{ rule }} # 纵横小说-上纵横小说看大神之作
+PROCESS-NAME,com.zpf.oillogistics,{{ rule }} # 石化宝典
 PROCESS-NAME,com.zsjr.drtm.app,{{ rule }} # 洁柔智慧零售
 PROCESS-NAME,com.zssc,{{ rule }} # 中山证券
 PROCESS-NAME,com.zstv,{{ rule }} # 中山手机台
@@ -2882,7 +2892,6 @@ PROCESS-NAME,com.zuoweilj.myapp,{{ rule }} # 卓惟商城
 PROCESS-NAME,com.zuoyebang.knowledge,{{ rule }} # 作业帮家长版-家长辅导作业神器
 PROCESS-NAME,com.zx.watercameraop,{{ rule }} # 印记水印相机
 PROCESS-NAME,com.zxscnew,{{ rule }} # 中信证券
-PROCESS-NAME,com.zxxsjsqyi.lusem,{{ rule }} # 中小学生计算器-多功能单位换算
 PROCESS-NAME,com.zybang.parent,{{ rule }} # 作业帮口算
 PROCESS-NAME,com.zydh.lxzy,{{ rule }} # 乐享智运
 PROCESS-NAME,com.zydsoft.acuherb,{{ rule }} # 中医辨证云
@@ -2892,6 +2901,7 @@ PROCESS-NAME,com.zyosoft.babyschool,{{ rule }} # 园宝通教师
 PROCESS-NAME,com.zyydxs.likejz,{{ rule }} # Like记账
 PROCESS-NAME,com.zzgf.liuYaoPaiPan,{{ rule }} # 神谕六爻排盘-梅花奇门六壬太乙
 PROCESS-NAME,com.zzu.sxm.chemical,{{ rule }} # 化学方程式
+PROCESS-NAME,com.zzw.join,{{ rule }} # 中筑网
 PROCESS-NAME,com.zzw.october,{{ rule }} # 志愿汇
 PROCESS-NAME,com.zzxxcyjt.ghj,{{ rule }} # 顾好家APP
 PROCESS-NAME,com.zzxxcyjt.gs,{{ rule }} # 好服务
@@ -2926,7 +2936,9 @@ PROCESS-NAME,im.weshine.keyboard,{{ rule }} # KK键盘
 PROCESS-NAME,im.xingzhe,{{ rule }} # 行者
 PROCESS-NAME,im.yixin,{{ rule }} # 易信
 PROCESS-NAME,info.cd120.app.doctor,{{ rule }} # 华医通医生
+PROCESS-NAME,io.dcloud.DDcat,{{ rule }} # 叮叮猫快修
 PROCESS-NAME,io.dcloud.H554B8D4B,{{ rule }} # 大武汉
+PROCESS-NAME,io.dcloud.H556B6B22,{{ rule }} # 建设集团
 PROCESS-NAME,io.dcloud.H576E6CC7,{{ rule }} # 鱼泡直聘
 PROCESS-NAME,io.dcloud.H5999961F,{{ rule }} # 宝宝云
 PROCESS-NAME,io.dcloud.H5B892C49,{{ rule }} # 新华财经
@@ -2934,18 +2946,17 @@ PROCESS-NAME,io.dcloud.Pintui,{{ rule }} # 品推资讯
 PROCESS-NAME,io.dushu.fandengreader,{{ rule }} # 帆书-原樊登读书
 PROCESS-NAME,io.iftech.android.box,{{ rule }} # 小组件盒子
 PROCESS-NAME,io.ruogu.mobile,{{ rule }} # 慧金销
-PROCESS-NAME,jhb.gxl.jtb,{{ rule }} # 共享
 PROCESS-NAME,jiakaokeer.app.good,{{ rule }} # 驾考宝典科目二
 PROCESS-NAME,jiakaokesi.app.good,{{ rule }} # 驾考宝典极速版
 PROCESS-NAME,jiakaotong.app.good,{{ rule }} # 考试全能王
 PROCESS-NAME,jiakaozhushou.app.good,{{ rule }} # 驾考助手
 PROCESS-NAME,jiaxiao.app.good,{{ rule }} # 驾照宝典
+PROCESS-NAME,jiayue.yue,{{ rule }} # 嘉约-同城到家按摩推拿
 PROCESS-NAME,jiefenqi.debao.cn,{{ rule }} # 借分期
 PROCESS-NAME,jp.ne.neko.freewing.JapaneseKeyboard,{{ rule }} # 简易的日语输入 日文输入法 五十音图 虚拟键盘方式
 PROCESS-NAME,jyeoo.app.ystudy,{{ rule }} # 菁优网
 PROCESS-NAME,kbj.oiu.lqk,{{ rule }} # Cliff
 PROCESS-NAME,kehuo.app.good,{{ rule }} # 驾考宝典客货车
-PROCESS-NAME,ksdu.com,{{ rule }} # 克隆
 PROCESS-NAME,ld.guoyun,{{ rule }} # 国运奇经
 PROCESS-NAME,llbt.ccb.lnga,{{ rule }} # 辽事通
 PROCESS-NAME,lm.jizhang.feiyu,{{ rule }} # 飞鱼记账-不用每天记账的记账APP
@@ -2962,7 +2973,7 @@ PROCESS-NAME,me.ele,{{ rule }} # 淘宝闪购
 PROCESS-NAME,me.ele.napos,{{ rule }} # 淘宝闪购商家版
 PROCESS-NAME,me.iweek.rili,{{ rule }} # 生活日历
 PROCESS-NAME,me.mapleaf.calendar,{{ rule }} # 一叶日历
-PROCESS-NAME,me.niuke.app.gupiaozhitou,{{ rule }} # 阿牛智投-股票炒股
+PROCESS-NAME,me.niuke.app.gupiaozhitou,{{ rule }} # 阿牛智投
 PROCESS-NAME,me.piebridge.brevent,{{ rule }} # 黑阈
 PROCESS-NAME,me.suncloud.marrymemo,{{ rule }} # 婚礼纪
 PROCESS-NAME,me.xgmm.note,{{ rule }} # NoteMark-习惯打卡记录时间追踪
@@ -2984,7 +2995,6 @@ PROCESS-NAME,net.joydao.spring2011,{{ rule }} # 祝福短信
 PROCESS-NAME,net.kdnet.club,{{ rule }} # 凯迪网
 PROCESS-NAME,net.qihoo.launcher.widget.clockweather,{{ rule }} # 360天气
 PROCESS-NAME,net.qingzhihui.qingzhiyou,{{ rule }} # 轻智友
-PROCESS-NAME,net.qpzn.Android_App,{{ rule }} # 过程相机
 PROCESS-NAME,net.qsuo.qsuo_seller,{{ rule }} # 打球蛙商户版-运动场地、赛事管理
 PROCESS-NAME,net.tinyreader.app,{{ rule }} # 极简漫画-漫画阅读工具
 PROCESS-NAME,net.wangjiangyun,{{ rule }} # 望江云
@@ -3015,7 +3025,6 @@ PROCESS-NAME,org.zywx.wbpalmstar.widgetone.uexaaagg10013,{{ rule }} # 关爱守�
 PROCESS-NAME,paint.by.number.pixel.art.coloring.drawing.puzzle,{{ rule }} # 乐涂数字填色
 PROCESS-NAME,photo.editor.polarr,{{ rule }} # 泼辣修图
 PROCESS-NAME,pinkdiary.xiaoxiaotu.com,{{ rule }} # 粉粉日记
-PROCESS-NAME,plus.H51EC8D3F,{{ rule }} # 爱迪利达医学在线考试系统
 PROCESS-NAME,plus.H5A84F959,{{ rule }} # 粤苗
 PROCESS-NAME,plus.UNI__A40768C,{{ rule }} # 榕途商家-货车停车场
 PROCESS-NAME,protect.eye,{{ rule }} # 护眼宝
@@ -3024,12 +3033,11 @@ PROCESS-NAME,pw.skygy.app,{{ rule }} # 光遇乐谱
 PROCESS-NAME,qianlong.qlmobile,{{ rule }} # 钱龙
 PROCESS-NAME,qnahj.water.xianx,{{ rule }} # 水仙
 PROCESS-NAME,qssh.life.app,{{ rule }} # 爱潜山
-PROCESS-NAME,qxiaobanstore.cn,{{ rule }} # 趣小伴
 PROCESS-NAME,sanfeng9.boss,{{ rule }} # 飞飞门店宝
 PROCESS-NAME,sg.bigo.shrimp,{{ rule }} # 皮皮蟹
 PROCESS-NAME,shashiyue.app,{{ rule }} # 啥时约
 PROCESS-NAME,shengang.szkingdom.android.phone,{{ rule }} # 申港证券
-PROCESS-NAME,shop.sanlida.cn,{{ rule }} # 三利达弓箭行业电商平台
+PROCESS-NAME,shop.bitoasis.idolv2,{{ rule }} # 虚拟偶像
 PROCESS-NAME,sina.mobile.tianqitong,{{ rule }} # 天气通
 PROCESS-NAME,site.qunyu.app,{{ rule }} # 群屿
 PROCESS-NAME,sj.chongqing.webmobile,{{ rule }} # 重庆手机台
@@ -3047,9 +3055,8 @@ PROCESS-NAME,tech.echoing.kuril,{{ rule }} # 千岛
 PROCESS-NAME,tech.gwzx.live,{{ rule }} # 港湾智享生活
 PROCESS-NAME,tech.gwzx.live.biz,{{ rule }} # 港湾优客
 PROCESS-NAME,tech.linfeng.flower,{{ rule }} # 花见日记
-PROCESS-NAME,top.iine.android.client,{{ rule }} # 良值
+PROCESS-NAME,top.maitianwai.deepeng,{{ rule }} # 麦爸伴学
 PROCESS-NAME,top.s37softsi.anicontentclient,{{ rule }} # 蓝星精灵
-PROCESS-NAME,top.sanshengai.yiye.chuzhong,{{ rule }} # 一页初中
 PROCESS-NAME,ts.NetTraffic,{{ rule }} # 网速流量监测
 PROCESS-NAME,tt.lt.tt,{{ rule }} # 聊天漂流瓶
 PROCESS-NAME,tv.acfundanmaku.video,{{ rule }} # AcFun
@@ -3060,11 +3067,9 @@ PROCESS-NAME,tv.yilan.howto.app,{{ rule }} # 好兔视频
 PROCESS-NAME,tv.yixia.bobo,{{ rule }} # 波波视频
 PROCESS-NAME,uni.A11CB2F,{{ rule }} # 洁匠
 PROCESS-NAME,uni.app.UNI019B730,{{ rule }} # Pottalk
-PROCESS-NAME,uni.app.UNI0DDA839,{{ rule }} # 车托夫店管家
 PROCESS-NAME,uni.app.UNI10FF8B2,{{ rule }} # 安杰快帮师傅端
 PROCESS-NAME,uni.app.UNI148560C,{{ rule }} # 信得来
 PROCESS-NAME,uni.app.UNI34BDC24,{{ rule }} # Bulmak
-PROCESS-NAME,uni.app.UNI72D4A03,{{ rule }} # 灯苔同城
 PROCESS-NAME,uni.app.UNIDF948F1,{{ rule }} # Yovis AI
 PROCESS-NAME,uni.app.UNIE429FBA,{{ rule }} # 三分锐投
 PROCESS-NAME,uni.app.yzlmf,{{ rule }} # 医知恋-医知恋
@@ -3083,30 +3088,27 @@ PROCESS-NAME,uni.UNI70C3B71,{{ rule }} # tulunay
 PROCESS-NAME,uni.UNI85FD6A4,{{ rule }} # 职徒简历
 PROCESS-NAME,uni.UNI8EFADFE,{{ rule }} # 蚂蚁看看
 PROCESS-NAME,uni.UNI949F301,{{ rule }} # 筑招网
-PROCESS-NAME,uni.UNI97EF3B7,{{ rule }} # 钟无忧-武汉智客来
 PROCESS-NAME,uni.UNIB2E037B,{{ rule }} # 开店商管-商家收银好帮手
 PROCESS-NAME,uni.UNIBD16DA6,{{ rule }} # 共享技师联盟平台-上门按摩接单
 PROCESS-NAME,uni.UNID30E925,{{ rule }} # 智词侠-学英语
 PROCESS-NAME,uni.UNIDA52D84,{{ rule }} # 天纪排盘-倪海厦天纪紫微纪念版
 PROCESS-NAME,uni.UNIE9F2F20,{{ rule }} # 单词密码
 PROCESS-NAME,uni.UNIEFB21A2,{{ rule }} # 明镜六壬
+PROCESS-NAME,uni.UNIFC11240,{{ rule }} # 米乐协作办公智能化OA系统软件
 PROCESS-NAME,us.pinguo.april_collage,{{ rule }} # 拼图酱
 PROCESS-NAME,vStudio.Android.Camera360,{{ rule }} # 相机360-质感滤镜一键出片
 PROCESS-NAME,vz.com,{{ rule }} # 飞常准
 PROCESS-NAME,weicom.yi.wallpaper,{{ rule }} # 免费主题壁纸
 PROCESS-NAME,wellcee.dream,{{ rule }} # Wellcee-唯心所寓租房平台
 PROCESS-NAME,wiki.app.tophant,{{ rule }} # FreeBuf知识大陆
-PROCESS-NAME,win.moye.xiaofang,{{ rule }} # 跳绳运动助手
 PROCESS-NAME,wind.deposit,{{ rule }} # 万得基金
-PROCESS-NAME,winsome.app,{{ rule }} # 保护盾污水处理智能运维管理系统
 PROCESS-NAME,wshifu.app.android,{{ rule }} # 万师傅企业版
 PROCESS-NAME,wwhm.mxrjxjh.kjgxbm,{{ rule }} # 看面相
-PROCESS-NAME,xiaoqiankuaijie.longsheng.cn,{{ rule }} # 小钱快借
 PROCESS-NAME,yiqi.bazi,{{ rule }} # 易奇文化
 PROCESS-NAME,yjzlrjx.bxuyrf.tbssbx,{{ rule }} # 铁板神数
 PROCESS-NAME,ysykzheng.hotlauncher,{{ rule }} # 热门启动器
 PROCESS-NAME,yyc.xk,{{ rule }} # 星空视频壁纸
-PROCESS-NAME,zhenxiang.oa,{{ rule }} # 震翔OA
+PROCESS-NAME,zh.shop.ly,{{ rule }} # 立联
 PROCESS-NAME,zhongxinjiantou.szkingdom.android.newphone,{{ rule }} # 蜻蜓点金
 PROCESS-NAME,zpcig.xemte.woig,{{ rule }} # 我的壁纸
 PROCESS-NAME,zzss.myapp.apk,{{ rule }} # 中正数商-中正

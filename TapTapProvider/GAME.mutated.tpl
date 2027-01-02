@@ -5,15 +5,14 @@ PROCESS-NAME,air.ydk.lyl.game.HXJDT,{{ rule }} # 幻想进度条
 PROCESS-NAME,Atana.gamecreator.gc815728825158,{{ rule }} # Atana
 PROCESS-NAME,cedong.ifaction.rivercityceo,{{ rule }} # 江城创业记
 PROCESS-NAME,cn.aethergame.tanbeat,{{ rule }} # 万华律
-PROCESS-NAME,cn.axing.rusttrails,{{ rule }} # 锈野车队
 PROCESS-NAME,cn.baiye.yeban,{{ rule }} # 白夜事务所
-PROCESS-NAME,cn.bbmstudio.backrooms.extraction.t1087567,{{ rule }} # 我在后室搜打撤
 PROCESS-NAME,cn.beichenstudio.gravebound,{{ rule }} # 掘坟求财
+PROCESS-NAME,cn.budapp.biyoudideshijie,{{ rule }} # 碧优蒂的世界
 PROCESS-NAME,cn.canjuanjianghu.webshell,{{ rule }} # 残卷江湖
 PROCESS-NAME,cn.chaoshengzhou.echoes,{{ rule }} # 潮生守望
 PROCESS-NAME,cn.daodebt.playtest,{{ rule }} # 道友，该还钱了
+PROCESS-NAME,cn.dhy.longnight,{{ rule }} # 觉醒者：长夜六灾
 PROCESS-NAME,cn.diweibo.ranfulu,{{ rule }} # 燃符录
-PROCESS-NAME,cn.domesequence.ecology,{{ rule }} # 生态链之穹顶序列
 PROCESS-NAME,cn.dxyx.wangyueche,{{ rule }} # 开个网约车
 PROCESS-NAME,cn.embermanor.shelter.preview,{{ rule }} # 末日庄园：余烬未熄
 PROCESS-NAME,cn.gejing.atelier,{{ rule }} # 格境
@@ -21,6 +20,7 @@ PROCESS-NAME,cn.guimu.humingfan.lantern,{{ rule }} # 诡墓：呼名幡
 PROCESS-NAME,cn.huilu.hunt,{{ rule }} # 死因回收站
 PROCESS-NAME,cn.irondome.pawnshop.cartpreview,{{ rule }} # 铁穹余生
 PROCESS-NAME,cn.jj.log,{{ rule }} # 曙光英雄
+PROCESS-NAME,cn.laishilu.west,{{ rule }} # 西游寻圣记 · 来时路
 PROCESS-NAME,cn.lanlanlan.geometrypulse,{{ rule }} # 几何脉冲
 PROCESS-NAME,cn.lbwdhysj.gf,{{ rule }} # 我的花园世界
 PROCESS-NAME,cn.legendary.wushuang.offline,{{ rule }} # 传奇无双王
@@ -30,6 +30,8 @@ PROCESS-NAME,cn.meadow.triples,{{ rule }} # 咩谷叠叠乐
 PROCESS-NAME,cn.meowsplash.trial,{{ rule }} # 喵浪街区
 PROCESS-NAME,cn.milkday.homebook,{{ rule }} # 这家没我得散
 PROCESS-NAME,cn.mistarchive.case01,{{ rule }} # 雨夜窑火
+PROCESS-NAME,cn.mistarchive.case02,{{ rule }} # 夜车卧铺
+PROCESS-NAME,cn.mistarchive.case03,{{ rule }} # 金雀谢幕
 PROCESS-NAME,cn.mistarchive.case05,{{ rule }} # 水袖惊梦
 PROCESS-NAME,cn.mistarchive.case06,{{ rule }} # 答辩前夜
 PROCESS-NAME,cn.mistarchive.case07,{{ rule }} # 雪夜镖局
@@ -37,7 +39,7 @@ PROCESS-NAME,cn.mistarchive.case08,{{ rule }} # 断播之夜
 PROCESS-NAME,cn.mistarchive.case09,{{ rule }} # 石窟修复
 PROCESS-NAME,cn.moyun.swordarray.taptap,{{ rule }} # 墨韵剑阵
 PROCESS-NAME,cn.neigongjianghu.game,{{ rule }} # 内功江湖
-PROCESS-NAME,cn.nightsoup.detective.t1174596,{{ rule }} # 海龟汤 · 深夜推理社
+PROCESS-NAME,cn.pusen.yilubaogai,{{ rule }} # 一路爆改
 PROCESS-NAME,cn.qingwu.tiandao,{{ rule }} # 众生修仙，我即天道
 PROCESS-NAME,cn.qingyun.sanhe,{{ rule }} # 青云
 PROCESS-NAME,cn.randou.blockfighters,{{ rule }} # 燃斗街区
@@ -45,15 +47,19 @@ PROCESS-NAME,cn.randou.fightdistrict3d,{{ rule }} # 燃斗街区3D
 PROCESS-NAME,cn.rustfall.riftexpedition.mobile,{{ rule }} # 锈潮防线·裂隙远征
 PROCESS-NAME,cn.sanguo.mingjianglu.godotpreview,{{ rule }} # 列阵三国
 PROCESS-NAME,cn.shuyu.dawnbattle,{{ rule }} # 数域-破晓之战
+PROCESS-NAME,cn.snowrush.studio618747.ski,{{ rule }} # 雪境狂飙
 PROCESS-NAME,cn.studio1000xun.qitan,{{ rule }} # 这根本不是奇潭
 PROCESS-NAME,cn.sunline.gp,{{ rule }} # 逐日线
 PROCESS-NAME,cn.taptap.miwu.shelter,{{ rule }} # 余雾
 PROCESS-NAME,cn.tianhe.wuxianxiuxian.lite,{{ rule }} # 无限修真
 PROCESS-NAME,cn.vstudio.eel.ipay,{{ rule }} # 英雄别浪（Future Battle）
+PROCESS-NAME,cn.weistudio.chaohen,{{ rule }} # 潮痕·荒野求生
 PROCESS-NAME,cn.wuguang.nextdawn,{{ rule }} # 下一站，天亮
 PROCESS-NAME,cn.wuhairandeng.game,{{ rule }} # 雾灯航记
 PROCESS-NAME,cn.xianyue.soundwalker,{{ rule }} # 音波行者
 PROCESS-NAME,cn.xingwan.drive,{{ rule }} # 沙漠狂飙极速飞车
+PROCESS-NAME,cn.xixingxiaoji.game,{{ rule }} # 西行小记
+PROCESS-NAME,cn.xueshuai.wanfengmaishao,{{ rule }} # 晚风麦哨
 PROCESS-NAME,cn.zhanchao.guixu,{{ rule }} # 沧海烬
 PROCESS-NAME,cn.zhengru.sicut,{{ rule }} # 正如~捕获幸福的代价
 PROCESS-NAME,com.abyssallantern.survivor,{{ rule }} # 暗黑幻想：生还者
@@ -85,15 +91,12 @@ PROCESS-NAME,com.anzheng.game.xxx,{{ rule }} # 消消侠
 PROCESS-NAME,com.aomplr.cdcxox,{{ rule }} # 绒灯夜渡
 PROCESS-NAME,com.apexbay.racing,{{ rule }} # 急弯竞速-最后的自由
 PROCESS-NAME,com.apexgp.racing,{{ rule }} # 狂飙赛车
-PROCESS-NAME,com.apocalypseracer.lastdrive,{{ rule }} # 末日疾驰
 PROCESS-NAME,com.app.chinaHero,{{ rule }} # 华夏古战略
 PROCESS-NAME,com.arktools.famu,{{ rule }} # 伐木工大亨3D
 PROCESS-NAME,com.artiverse.geniustrader,{{ rule }} # 难不成我是天才交易员？
-PROCESS-NAME,com.ashenthrone.game,{{ rule }} # 星陨之地
 PROCESS-NAME,com.ashfall.dawn2031,{{ rule }} # 黎明：2031
 PROCESS-NAME,com.aurorapulse.game,{{ rule }} # 激光脉冲
 PROCESS-NAME,com.avgplus.g2749a1c3,{{ rule }} # 要来只小猫吗
-PROCESS-NAME,com.ayih.xiangsumaoganhai,{{ rule }} # 像素小猫赶海
 PROCESS-NAME,com.ayw.wltdtz.mmy,{{ rule }} # 无厘头脑洞大挑战
 PROCESS-NAME,com.babelnucleus.neverrealm,{{ rule }} # Never Realm
 PROCESS-NAME,com.bailing.frostvalley,{{ rule }} # 疯狂雪世界
@@ -107,6 +110,7 @@ PROCESS-NAME,com.BangBang.jsj.tt,{{ rule }} # 永不言弃：镜世界
 PROCESS-NAME,com.BangBang.yxfz_tt,{{ rule }} # 异星方舟
 PROCESS-NAME,com.bataguan.stingpop,{{ rule }} # 蜜刺星球
 PROCESS-NAME,com.battalionroyale.game,{{ rule }} # 修真大逃杀
+PROCESS-NAME,com.baxigui.shichaopinduan,{{ rule }} # 尸潮频段
 PROCESS-NAME,com.bazxgame.duola.android,{{ rule }} # 朵拉的露营餐车
 PROCESS-NAME,com.bearbunny.shaonianyou,{{ rule }} # 少年游之世外行纪
 PROCESS-NAME,com.bengbuzhu.paotuan,{{ rule }} # 奶娃严苛的训练
@@ -126,17 +130,15 @@ PROCESS-NAME,com.bmystu.peng.gw,{{ rule }} # 夜幕之下
 PROCESS-NAME,com.Boba.BobaCafeSimulator,{{ rule }} # 奶茶店模拟器 - 重生之我在冰堡甜城当店长
 PROCESS-NAME,com.bolingogames.sailingeratap,{{ rule }} # 风帆纪元
 PROCESS-NAME,com.boltfish.mthjdhkd.taptap,{{ rule }} # 如果可以回家早一点
-PROCESS-NAME,com.bombitall.zero.preview,{{ rule }} # Bomb It All！炸个痛快
-PROCESS-NAME,com.bonusoffice.yearend.trial,{{ rule }} # 年终奖我来发
 PROCESS-NAME,com.booboforest.ruky,{{ rule }} # 菜鸡梦想家
 PROCESS-NAME,com.boostrun.wushuxing,{{ rule }} # 极速狂奔
+PROCESS-NAME,com.bubblebloomgames.crosswords,{{ rule }} # 字字过招
 PROCESS-NAME,com.butterfly.game.official,{{ rule }} # 归藏现
 PROCESS-NAME,com.buyi.feisheng,{{ rule }} # 修仙生存指南
 PROCESS-NAME,com.BXZZ.MixProject11,{{ rule }} # 不朽之争
 PROCESS-NAME,com.caaaat.teamrpgidle,{{ rule }} # 秘境佣兵团
 PROCESS-NAME,com.caihongdao.xiaoyangaichicao,{{ rule }} # 小羊爱吃草
 PROCESS-NAME,com.campbound.godot,{{ rule }} # 方块物语：小小世界
-PROCESS-NAME,com.campusnight.mobile,{{ rule }} # 最后一次点名
 PROCESS-NAME,com.candlemangames.wuxingyou.taptap,{{ rule }} # 五行游
 PROCESS-NAME,com.candytd.game,{{ rule }} # 糖果塔防战记
 PROCESS-NAME,com.canglan.jiange,{{ rule }} # 沧澜剑歌
@@ -156,6 +158,7 @@ PROCESS-NAME,com.chanyi.dawulin,{{ rule }} # 大武林
 PROCESS-NAME,com.chaoaixue.android.roadking,{{ rule }} # 公路之王游戏
 PROCESS-NAME,com.chaoti.cityhero,{{ rule }} # 超级都市英雄
 PROCESS-NAME,com.chaowu.jianghu,{{ rule }} # 超武江湖
+PROCESS-NAME,com.chaoxishaiyanchang.game,{{ rule }} # 潮汐晒盐场
 PROCESS-NAME,com.chcstudio.neonzerorampage,{{ rule }} # 霓虹：零界暴走
 PROCESS-NAME,com.chenchen.wasteland,{{ rule }} # 末世据点
 PROCESS-NAME,com.cheng.hechengmaomao,{{ rule }} # 抹茶猫猫大王
@@ -181,16 +184,16 @@ PROCESS-NAME,com.cityafterlight.survival,{{ rule }} # 城中余生
 PROCESS-NAME,com.ckwy.yf,{{ rule }} # 苍空物语
 PROCESS-NAME,com.cloudisle.meowtower,{{ rule }} # 云岛喵塔
 PROCESS-NAME,com.cloudpass.yicheng,{{ rule }} # 一城起三国
+PROCESS-NAME,com.cloudwing.squadron,{{ rule }} # 云海飞队
 PROCESS-NAME,com.coachonline.game,{{ rule }} # 教练请上线
 PROCESS-NAME,com.coco.chukong.llcy,{{ rule }} # 料理次元
 PROCESS-NAME,com.computegirls.offduty,{{ rule }} # 算力少女-今天不加班
 PROCESS-NAME,com.cottongame.isoland.TapTap,{{ rule }} # 迷失岛
 PROCESS-NAME,com.cottongame.isoland3.taptap,{{ rule }} # 迷失岛3宇宙的尘埃
-PROCESS-NAME,com.cove.iridescentcompound,{{ rule }} # 虹彩化合物
 PROCESS-NAME,com.crazybeetle.game,{{ rule }} # 疯狂甲壳虫
+PROCESS-NAME,com.cuixiaoming.neonvanguard,{{ rule }} # 霓虹先锋
 PROCESS-NAME,com.cupid.intern,{{ rule }} # 实习丘比特
 PROCESS-NAME,com.currentgames.gaiaadventure,{{ rule }} # 盖娅大冒险
-PROCESS-NAME,com.cutepets.game2048,{{ rule }} # 2048：萌宠出击
 PROCESS-NAME,com.cxyx.dszpjl.yjjx,{{ rule }} # 转世成为异界剑仙
 PROCESS-NAME,com.cxyx.hymxrj,{{ rule }} # 荒野冒险日记
 PROCESS-NAME,com.cxyx.ksgl,{{ rule }} # 狂少归来
@@ -201,11 +204,11 @@ PROCESS-NAME,com.cykj.ndhzw.game.tp,{{ rule }} # 脑洞汉字王
 PROCESS-NAME,com.cyou.projectr.cyou,{{ rule }} # 特工小队
 PROCESS-NAME,com.cytx.td,{{ rule }} # 部落命运
 PROCESS-NAME,com.cyzr.fight,{{ rule }} # 终极对决
-PROCESS-NAME,com.D2Game.PGE.AA,{{ rule }} # 聚沙成桶
 PROCESS-NAME,com.d7gd.Fusion,{{ rule }} # 融合暴走
 PROCESS-NAME,com.dafeiyu.pinballabyss,{{ rule }} # 大肥鱼：弹珠深渊
 PROCESS-NAME,com.dagoujiao.bark,{{ rule }} # 大狗大狗叫叫叫
 PROCESS-NAME,com.danji.mud,{{ rule }} # 侠客志MUD
+PROCESS-NAME,com.danta.jiuzhoumingjianglu.offline,{{ rule }} # 汉末点将策
 PROCESS-NAME,com.daoyou.qingliubao,{{ rule }} # 道友请留包
 PROCESS-NAME,com.darkcorner.cube,{{ rule }} # 暗角立方
 PROCESS-NAME,com.dawnwatch.fortress,{{ rule }} # 要塞守望
@@ -220,17 +223,19 @@ PROCESS-NAME,com.dianhun.remeberM3G,{{ rule }} # 梦三国
 PROCESS-NAME,com.dianshaxiuxian.game,{{ rule }} # 点杀修仙
 PROCESS-NAME,com.dibiaozhixia.game,{{ rule }} # 地表之下
 PROCESS-NAME,com.dicetower.mosswood,{{ rule }} # 骰灵塔
+PROCESS-NAME,com.digworld.pixel.trial,{{ rule }} # 挖穿异世界：奇袭魔王城
 PROCESS-NAME,com.dingdingyu.fangcun,{{ rule }} # 方寸山水志
 PROCESS-NAME,com.dinohunt.abyss,{{ rule }} # 恐龙猎场
 PROCESS-NAME,com.dldl.dshh.dldldshhggsb37taptap2.ahlh,{{ rule }} # 斗罗大陆：第十魂环
 PROCESS-NAME,com.dlxmz.zmsl.zmslggsbtt13.ggsb,{{ rule }} # 织梦森林
 PROCESS-NAME,com.doodlefire.game,{{ rule }} # 涂鸦火线
 PROCESS-NAME,com.doubao.fenghuoling,{{ rule }} # 烽烟令
-PROCESS-NAME,com.doubao.nightgunner,{{ rule }} # 夜班枪手
 PROCESS-NAME,com.douxu.pindou,{{ rule }} # 小猫拼豆
 PROCESS-NAME,com.doveflowers.fairycomedy1,{{ rule }} # 精灵戏剧：复读机不会获得幸福
+PROCESS-NAME,com.downhill.ride,{{ rule }} # 极速坠野
 PROCESS-NAME,com.dpcq.ddzl.dpcqddzltapggsb37zgx2.ddzltap,{{ rule }} # 斗破苍穹：斗帝之路
 PROCESS-NAME,com.drew.zaopendaolao,{{ rule }} # 澡盆打捞队
+PROCESS-NAME,com.dsh.greyzone,{{ rule }} # 灰区协议
 PROCESS-NAME,com.dsh.hoshifurizaka,{{ rule }} # 星降坂夜想曲
 PROCESS-NAME,com.dsh.train,{{ rule }} # 列车求生
 PROCESS-NAME,com.dshx.game.yiwang,{{ rule }} # 迷雾降临之地
@@ -240,6 +245,7 @@ PROCESS-NAME,com.duoqu.sshxzcc.duoqu,{{ rule }} # 蜀山幻想志
 PROCESS-NAME,com.duskbellkeep.game,{{ rule }} # 暮钟孤堡
 PROCESS-NAME,com.dustglobal.dust.xiuxian,{{ rule }} # 三界修仙志
 PROCESS-NAME,com.east2west.theescapists2.TapTap,{{ rule }} # 逃脱者：困境突围（付费下载版）
+PROCESS-NAME,com.eastwest.monsters,{{ rule }} # 东西方怪兽大战
 PROCESS-NAME,com.echo.lunhuiwendao,{{ rule }} # 轮回问道
 PROCESS-NAME,com.echopostgame.echo,{{ rule }} # 星鲸邮差
 PROCESS-NAME,com.elderwastes.game,{{ rule }} # 天行健
@@ -265,6 +271,7 @@ PROCESS-NAME,com.fangkuai.xingyu,{{ rule }} # 方块星屿
 PROCESS-NAME,com.fanren.poshanmen,{{ rule }} # 宗门经营模拟器·破山门
 PROCESS-NAME,com.fantablade.icey,{{ rule }} # 艾希
 PROCESS-NAME,com.fcxx.duck.qgdyz,{{ rule }} # 奇怪的鸭子
+PROCESS-NAME,com.feiyu.feiyupai,{{ rule }} # 肥鱼牌
 PROCESS-NAME,com.ffi.sjzg,{{ rule }} # 世界之光
 PROCESS-NAME,com.fgs.saibo,{{ rule }} # 赛博100天
 PROCESS-NAME,com.fhdt.xw,{{ rule }} # 烽火大唐
@@ -319,6 +326,7 @@ PROCESS-NAME,com.gf.p2ph5cncn.hwyad.hwy,{{ rule }} # 宫廷风云
 PROCESS-NAME,com.ghostspot.anomaly,{{ rule }} # 诡影档案
 PROCESS-NAME,com.glee.yibochaoren,{{ rule }} # 一波超人
 PROCESS-NAME,com.glowpiano.app,{{ rule }} # 光键钢琴
+PROCESS-NAME,com.greycity.survival,{{ rule }} # 灰城生存
 PROCESS-NAME,com.greyharbor.extraction.gem37,{{ rule }} # 灰港撤离·新港
 PROCESS-NAME,com.greytide.greytide1944,{{ rule }} # 灰潮1944
 PROCESS-NAME,com.gridshift.pxgp,{{ rule }} # PX GP
@@ -329,6 +337,7 @@ PROCESS-NAME,com.gugugu.heavyfront,{{ rule }} # 雷霆炮火：重装前线
 PROCESS-NAME,com.GUIDumCenalCompany.TurtrstoRE,{{ rule }} # TurtrstoRE
 PROCESS-NAME,com.guijia.lasthearth.landscape,{{ rule }} # 短剧末日求生模拟器
 PROCESS-NAME,com.guiye.tuihuoju,{{ rule }} # 进击的诡异
+PROCESS-NAME,com.gunicangtian.shanhai,{{ rule }} # 蛊逆苍天
 PROCESS-NAME,com.guyungame.tt,{{ rule }} # 古云传奇
 PROCESS-NAME,com.gymc.dd,{{ rule }} # 诡域迷城
 PROCESS-NAME,com.gzll.gj.tp,{{ rule }} # 够僵
@@ -340,7 +349,6 @@ PROCESS-NAME,com.h7culture.vesta,{{ rule }} # 维斯塔的餐桌
 PROCESS-NAME,com.haizi.feitu,{{ rule }} # 废土孤岛
 PROCESS-NAME,com.hakimi.nanbeiluduo,{{ rule }} # 哈基米南北路躲
 PROCESS-NAME,com.halloweenpoppp.game,{{ rule }} # 万圣夜砰砰砰
-PROCESS-NAME,com.hanfeng.zhuanqiaofengyunlu,{{ rule }} # 瑞桥风云录
 PROCESS-NAME,com.hanque.sanguo.mi,{{ rule }} # 免疫细胞：觉醒
 PROCESS-NAME,com.hanzichuangqianguan.game,{{ rule }} # 汉字闯千关游戏软件
 PROCESS-NAME,com.haodimi.koushan,{{ rule }} # 叩山
@@ -356,9 +364,9 @@ PROCESS-NAME,com.hd.xxdkhb.and,{{ rule }} # 弹壳特攻队
 PROCESS-NAME,com.hechaoguo.escapeapt,{{ rule }} # 逃离公寓
 PROCESS-NAME,com.hechihuanxin.chuangguozhongzhongkan,{{ rule }} # 闯过重重坎
 PROCESS-NAME,com.hejibei.game,{{ rule }} # 喝几杯
+PROCESS-NAME,com.helloandword.beyond100floors,{{ rule }} # 地牢：百层之外
 PROCESS-NAME,com.herbhouse.fruitsort,{{ rule }} # 萌果排序
 PROCESS-NAME,com.hermes.h1game,{{ rule }} # 航海王热血航线
-PROCESS-NAME,com.hgtq.mingbo.cn.android,{{ rule }} # 艾乌之光
 PROCESS-NAME,com.hh.hcrzgl,{{ rule }} # 火柴忍者归来
 PROCESS-NAME,com.hi4fun.ldsgjlyq,{{ rule }} # 零度曙光
 PROCESS-NAME,com.hjgzs.dqsj2,{{ rule }} # 大千世界2
@@ -377,13 +385,13 @@ PROCESS-NAME,com.horusgame,{{ rule }} # Horus
 PROCESS-NAME,com.hottagames.yh.laohu,{{ rule }} # 异环
 PROCESS-NAME,com.hp.yyqy.gn,{{ rule }} # 永夜起源
 PROCESS-NAME,com.hpgs.afterinc,{{ rule }} # 劫后公司
+PROCESS-NAME,com.hsh.threeeyedcard,{{ rule }} # 三眼牌
 PROCESS-NAME,com.HuaGame.TheTongueofDoge,{{ rule }} # 舔狗之路
 PROCESS-NAME,com.hualu.twentyone.offline,{{ rule }} # 最后一张
 PROCESS-NAME,com.huancai.qianskej,{{ rule }} # 幻彩播放器
 PROCESS-NAME,com.huanqistudio.neonfantasy,{{ rule }} # 霓虹幻想
 PROCESS-NAME,com.huanyinggqin.qshunkejyx,{{ rule }} # 幻音钢琴
 PROCESS-NAME,com.HuanZhen.MobileEmpire.taptap,{{ rule }} # 手机帝国
-PROCESS-NAME,com.huifeng.apexrush,{{ rule }} # Sunset Coast Sprint
 PROCESS-NAME,com.huijuan.qibing,{{ rule }} # 绘卷奇兵
 PROCESS-NAME,com.huiqi.blcq,{{ rule }} # 部落传奇
 PROCESS-NAME,com.hundunjie.app,{{ rule }} # 末日：天启大陆
@@ -403,6 +411,7 @@ PROCESS-NAME,com.infinityvalley.iva,{{ rule }} # 无限谷
 PROCESS-NAME,com.inkbeat.tingzhao,{{ rule }} # 听招 · 第三声
 PROCESS-NAME,com.inkblade.crimsoneclipse,{{ rule }} # 墨烬斩
 PROCESS-NAME,com.inkblade.game,{{ rule }} # 墨刃：听风
+PROCESS-NAME,com.inkfairytale.storybook,{{ rule }} # 暗色童话
 PROCESS-NAME,com.inkrush.koiharbor,{{ rule }} # 音浪飞驰
 PROCESS-NAME,com.intiny.hd7.android,{{ rule }} # 盛夏离与合
 PROCESS-NAME,com.itaotuo.wodima,{{ rule }} # 我在地府打麻将
@@ -422,6 +431,7 @@ PROCESS-NAME,com.jianghumeng.game,{{ rule }} # 今日宜仗剑
 PROCESS-NAME,com.jiezhao.copyrpg,{{ rule }} # 你的招式我能复制
 PROCESS-NAME,com.jifeng.rogue,{{ rule }} # 技锋
 PROCESS-NAME,com.jijicity.taptap,{{ rule }} # 座对发车
+PROCESS-NAME,com.jimiwuyiba.game,{{ rule }} # 基米吴一把
 PROCESS-NAME,com.jingxiu.fusion,{{ rule }} # 静修仙途
 PROCESS-NAME,com.jingyijingli.antiquesshop,{{ rule }} # 景裔景璃的古董铺
 PROCESS-NAME,com.jinsaina.auditionsgo.gw,{{ rule }} # 鹦鹉团
@@ -448,6 +458,7 @@ PROCESS-NAME,com.kaiyuanstudio.merge2048,{{ rule }} # 无限2048
 PROCESS-NAME,com.kakayan485.crazyorganizer,{{ rule }} # 疯狂整理师
 PROCESS-NAME,com.KaleidZenith.Diffusion,{{ rule }} # 扩散模型：Diffusion
 PROCESS-NAME,com.kangparty.islandparty,{{ rule }} # 梦幻派对
+PROCESS-NAME,com.kaodigua.starmine,{{ rule }} # 一镐见星
 PROCESS-NAME,com.kelaite.stardemo,{{ rule }} # 克拉特星
 PROCESS-NAME,com.kelechaoren.donghanzhengba,{{ rule }} # 东汉争霸
 PROCESS-NAME,com.kelechaoren.maomaokaochuan,{{ rule }} # 猫猫烤串
@@ -467,7 +478,7 @@ PROCESS-NAME,com.laolin.bidking,{{ rule }} # 竞拍之王
 PROCESS-NAME,com.laotyouxi.zizhou,{{ rule }} # 字咒
 PROCESS-NAME,com.laoxianyu.mistwatch,{{ rule }} # 雾夜守灯
 PROCESS-NAME,com.lastdefense.game,{{ rule }} # 末日清除
-PROCESS-NAME,com.lastlift.survival,{{ rule }} # 最后一座电梯
+PROCESS-NAME,com.lastlight.offline,{{ rule }} # 雾海归航
 PROCESS-NAME,com.LastLoveSong.BallHero,{{ rule }} # 爆丸召唤
 PROCESS-NAME,com.lastweek.game,{{ rule }} # 这道题上周讲过
 PROCESS-NAME,com.laughingbang.abyss,{{ rule }} # 霓虹城后的废土末日
@@ -489,6 +500,7 @@ PROCESS-NAME,com.leniu.zhxxtap,{{ rule }} # 真魂修仙
 PROCESS-NAME,com.lewanaidashi.xiaochudashi,{{ rule }} # 乐玩星空·消除大师
 PROCESS-NAME,com.lfdl.tap,{{ rule }} # 流放地牢
 PROCESS-NAME,com.lgwx.game,{{ rule }} # 积木都市-洛杉矶
+PROCESS-NAME,com.lhtg.cn,{{ rule }} # 浪花特攻
 PROCESS-NAME,com.libii.march.cn,{{ rule }} # 瞬搭
 PROCESS-NAME,com.lifeng.lishantou,{{ rule }} # 立山头
 PROCESS-NAME,com.lightspire.towerglow,{{ rule }} # 辉光之塔
@@ -506,6 +518,7 @@ PROCESS-NAME,com.linjiang.wudao,{{ rule }} # 武者浮生物语
 PROCESS-NAME,com.LiquidMeowGames.MessyUp,{{ rule }} # 萌宠拆拆乐
 PROCESS-NAME,com.lishuangshuang.chuangguanbiekake,{{ rule }} # 闯关别卡壳
 PROCESS-NAME,com.liujingchang.naturemerge2048,{{ rule }} # 万象合成2048
+PROCESS-NAME,com.liuming.bewithyou,{{ rule }} # Be with you
 PROCESS-NAME,com.liuming.yongzhuixiazhi,{{ rule }} # 永追之夏
 PROCESS-NAME,com.liunamespace.rainshadowyesterday,{{ rule }} # 雨痕
 PROCESS-NAME,com.liuxingyu.gujin,{{ rule }} # 孤烬：三十天
@@ -542,10 +555,10 @@ PROCESS-NAME,com.mengpotang.mistsurvival,{{ rule }} # 迷雾岛屿求生
 PROCESS-NAME,com.mengpotang.ZombieTide,{{ rule }} # 尸潮如水：生存
 PROCESS-NAME,com.mengyousanjie.offline,{{ rule }} # 梦游三界
 PROCESS-NAME,com.meowsoft.hbemerald,{{ rule }} # 隐匿按钮：绿宝石
-PROCESS-NAME,com.merlin.gudaoqibing,{{ rule }} # 孤岛奇兵
 PROCESS-NAME,com.meta.box.party,{{ rule }} # 233派对
 PROCESS-NAME,com.mfxz.jzt.taptap,{{ rule }} # 魔法星座
 PROCESS-NAME,com.mhxcz.mhxc,{{ rule }} # 梦幻消除战
+PROCESS-NAME,com.mianbaozl.cn,{{ rule }} # 面包专列
 PROCESS-NAME,com.mianfeisha.game,{{ rule }} # 免费杀
 PROCESS-NAME,com.miaoda.appe5i7cybbmiv5,{{ rule }} # 寻宝修仙录
 PROCESS-NAME,com.micro.car,{{ rule }} # 公路火箭车
@@ -554,14 +567,15 @@ PROCESS-NAME,com.miHoYo.Planet,{{ rule }} # 星布谷地
 PROCESS-NAME,com.mijing.paihun,{{ rule }} # 秘境牌魂：黄金之卡
 PROCESS-NAME,com.mineblade.game,{{ rule }} # 中世纪之战
 PROCESS-NAME,com.miniarcade.collection,{{ rule }} # 掌上游戏匣
-PROCESS-NAME,com.mj.punchearth,{{ rule }} # 一拳砸穿地球
 PROCESS-NAME,com.MJCC.MasterMa,{{ rule }} # MMA大师拯救世界
 PROCESS-NAME,com.mjhwd.tt.sdk01,{{ rule }} # 梦境护卫队
-PROCESS-NAME,com.mlb.game.laozu,{{ rule }} # 再刷一千关
+PROCESS-NAME,com.mlb.game.laozu,{{ rule }} # 传奇刷宝世界
 PROCESS-NAME,com.mobile.sgame,{{ rule }} # 头号禁区
 PROCESS-NAME,com.mocheng.jdxy.tp1001,{{ rule }} # 决斗学院
 PROCESS-NAME,com.mojiang.wangchuan,{{ rule }} # 忘川行
+PROCESS-NAME,com.mojieguitu.game,{{ rule }} # 魔界归途
 PROCESS-NAME,com.momo.catjournal,{{ rule }} # 猫娘记账本
+PROCESS-NAME,com.moqing.xiuxianbuchi,{{ rule }} # 修仙不吃饭
 PROCESS-NAME,com.moumoubin.pengpengpeng,{{ rule }} # 碰碰碰：再孵亿只！
 PROCESS-NAME,com.moutai.heartecho,{{ rule }} # 我爱消消呀
 PROCESS-NAME,com.moxian.xianchao,{{ rule }} # 墨色仙朝
@@ -603,6 +617,7 @@ PROCESS-NAME,com.neverland.moranjianghu,{{ rule }} # 墨染江湖志
 PROCESS-NAME,com.niannian.guard,{{ rule }} # 年兽夜袭
 PROCESS-NAME,com.nianyi.yanyu,{{ rule }} # 廿一日·烟雨
 PROCESS-NAME,com.nightfallrails.game,{{ rule }} # 夜轨拾城
+PROCESS-NAME,com.nightgate.ysjg,{{ rule }} # 夜守九关
 PROCESS-NAME,com.nightrampart.game,{{ rule }} # 夜垒：天象
 PROCESS-NAME,com.nightwatch.survival,{{ rule }} # 诡夜：开局一个保安亭
 PROCESS-NAME,com.nineyou.lwdr.cn,{{ rule }} # 龙王大人
@@ -623,10 +638,12 @@ PROCESS-NAME,com.paiyufun.sectgame.taptap,{{ rule }} # 开派大祖师
 PROCESS-NAME,com.paofan25.saltplumbflip,{{ rule }} # 盐锤倒悬：60分钟海塔
 PROCESS-NAME,com.papabox.zl.tt,{{ rule }} # 纸楼
 PROCESS-NAME,com.papegames.infinitynikki,{{ rule }} # 无限暖暖
+PROCESS-NAME,com.pathea.portia.TapTap,{{ rule }} # 波西亚时光
 PROCESS-NAME,com.pdgames.BloomingVerses,{{ rule }} # 诗韵生花
 PROCESS-NAME,com.PeacockStudio.KongfuPunchLite,{{ rule }} # 功夫之拳2
 PROCESS-NAME,com.pengpeng.motoh5,{{ rule }} # 碰碰摩托
 PROCESS-NAME,com.perconuwent.shadowtroupe,{{ rule }} # 借影戏班
+PROCESS-NAME,com.perterzhang.biggly,{{ rule }} # 星际缠斗
 PROCESS-NAME,com.pgs.promptarena,{{ rule }} # 算力竞技场：枪火地牢
 PROCESS-NAME,com.phoebe.memorycafe,{{ rule }} # Memory Café
 PROCESS-NAME,com.phxh.taptap.nld,{{ rule }} # 雪松
@@ -638,7 +655,6 @@ PROCESS-NAME,com.pixelevolution.game,{{ rule }} # 像素进化
 PROCESS-NAME,com.pixelrally.game,{{ rule }} # 漂移像素
 PROCESS-NAME,com.playdigious.chantsofsennaar.gamet,{{ rule }} # 高塔旅人
 PROCESS-NAME,com.playwithfurcifer.bpbcn.android,{{ rule }} # 背包乱斗
-PROCESS-NAME,com.polang.chuangkoushiyun,{{ rule }} # 窗口食运
 PROCESS-NAME,com.potatoflower.mycatisamaid,{{ rule }} # 我家猫猫是女仆！
 PROCESS-NAME,com.Project45.Doc,{{ rule }} # 重制十七岁资料片：圣诞夜
 PROCESS-NAME,com.prpr.musedash.TapTap,{{ rule }} # 喵斯快跑
@@ -659,16 +675,17 @@ PROCESS-NAME,com.qiuqiu.sandousanjie,{{ rule }} # 三斗三界
 PROCESS-NAME,com.qiyuan.fangzhou,{{ rule }} # 启元星舰方舟
 PROCESS-NAME,com.qiyuan.qingyunwendao,{{ rule }} # 启元清云问道
 PROCESS-NAME,com.qiyuanzhishi.demo,{{ rule }} # 起源之诗与终焉之章
+PROCESS-NAME,com.qiyue.seventh,{{ rule }} # 第七验收日
 PROCESS-NAME,com.qmkj.gzdzwxygame.fkdcs,{{ rule }} # 疯狂单车手
 PROCESS-NAME,com.qmkj.gzdzwxygame.hcr,{{ rule }} # 火柴人：一拳封神
 PROCESS-NAME,com.quad.lqzj,{{ rule }} # 零启战纪
 PROCESS-NAME,com.quanyuwangluo.quanyu,{{ rule }} # 泉愈
 PROCESS-NAME,com.quarkgenesis.game,{{ rule }} # 创世：从夸克开始
-PROCESS-NAME,com.qujing.jiujiujie,{{ rule }} # 取经九九劫
 PROCESS-NAME,com.qunhei.jhxsj2,{{ rule }} # 江湖小世界
 PROCESS-NAME,com.qunhei.xxmt,{{ rule }} # 小小喵田
 PROCESS-NAME,com.qunxia.survivor,{{ rule }} # 九派武经
 PROCESS-NAME,com.rabiribi.gamet,{{ rule }} # 战斗吧！艾莉娜
+PROCESS-NAME,com.rainchime.nightwalk,{{ rule }} # 月樱夜行
 PROCESS-NAME,com.ran.candy,{{ rule }} # 糖果消一消
 PROCESS-NAME,com.ran.program,{{ rule }} # 饲养染的30 DAYS
 PROCESS-NAME,com.ranzi2.yexiaopu,{{ rule }} # 干饭了干饭人
@@ -680,6 +697,7 @@ PROCESS-NAME,com.ren9xin.copycatcafe,{{ rule }} # 分身猫咖
 PROCESS-NAME,com.retire7days.game,{{ rule }} # 退休头七天
 PROCESS-NAME,com.revival.dachang,{{ rule }} # 诡异复苏：大昌市
 PROCESS-NAME,com.rhythmcubelab.rhythmcube,{{ rule }} # ResonCube
+PROCESS-NAME,com.ridgeline.mtb.realv5,{{ rule }} # 逐岭速降
 PROCESS-NAME,com.riftbureau.app,{{ rule }} # 卡牌潜入
 PROCESS-NAME,com.rimblade.bambooduel,{{ rule }} # 竹雨刀决
 PROCESS-NAME,com.riverlight.hundredchoices,{{ rule }} # 人生的一百次选择
@@ -714,7 +732,6 @@ PROCESS-NAME,com.shandagames.shelter,{{ rule }} # 辐射：避难所Online
 PROCESS-NAME,com.shanhaiqiyu.game,{{ rule }} # 山海奇遇
 PROCESS-NAME,com.shanhaiwendao.game,{{ rule }} # 山海问道：残卷
 PROCESS-NAME,com.shanhewenxian.pixelxiantu,{{ rule }} # 山河问仙录
-PROCESS-NAME,com.shanshan.qikan.demo,{{ rule }} # 边境骑砍
 PROCESS-NAME,com.shbq.gyzw.ppyx,{{ rule }} # 光阴之外
 PROCESS-NAME,com.shenchao200.game,{{ rule }} # 深潮200天
 PROCESS-NAME,com.shenfan.hundao,{{ rule }} # 魂导纪元
@@ -723,14 +740,11 @@ PROCESS-NAME,com.shengleigame.yjxnh,{{ rule }} # 营救小女孩
 PROCESS-NAME,com.shengmiao.cqzy.ywwl,{{ rule }} # 传奇之业
 PROCESS-NAME,com.shengtian.FJH,{{ rule }} # 赴江湖
 PROCESS-NAME,com.shgygame.wawuworld,{{ rule }} # 哇呜世界
-PROCESS-NAME,com.shichao.yusheng,{{ rule }} # 尸潮余生
 PROCESS-NAME,com.shihuanggame.zombiehunter,{{ rule }} # 像素尸潮：末日猎人
-PROCESS-NAME,com.shijie.fangxian,{{ rule }} # 蚀界防线
 PROCESS-NAME,com.shikonglieren.juexingaz9,{{ rule }} # 时空猎人·觉醒
 PROCESS-NAME,com.shimmerharbor.yingwan,{{ rule }} # 拾光港·萤湾
 PROCESS-NAME,com.shjy.ysjh,{{ rule }} # 山海经之异兽进化
 PROCESS-NAME,com.shop2359.game,{{ rule }} # 23:59 便利店
-PROCESS-NAME,com.shoresofhalfsleep.demo,{{ rule }} # 浅眠之岸
 PROCESS-NAME,com.shuguang.alliance,{{ rule }} # 曙光联盟
 PROCESS-NAME,com.sigono.heaven01.TapTap,{{ rule }} # 灵魂之桥
 PROCESS-NAME,com.silentward.game,{{ rule }} # 怨灵病栋
@@ -756,12 +770,15 @@ PROCESS-NAME,com.ssgame.wujin,{{ rule }} # 无尽纷争
 PROCESS-NAME,com.ssjj.shx.gf,{{ rule }} # 侍魂 晓
 PROCESS-NAME,com.starbooomgames.pocketflippertaptap,{{ rule }} # 口袋欢乐派
 PROCESS-NAME,com.stardream.infinitecombo,{{ rule }} # 连连特工队
-PROCESS-NAME,com.stardust.bulletrain,{{ rule }} # 夹缝求生
+PROCESS-NAME,com.stardust.girl,{{ rule }} # 星光少女：星屑地牢
 PROCESS-NAME,com.stardustpost.office,{{ rule }} # 星屑邮局
 PROCESS-NAME,com.starfall.empire,{{ rule }} # 闪耀星途-明星养成
+PROCESS-NAME,com.starlightmanor.farm,{{ rule }} # 星穗守夜人
 PROCESS-NAME,com.starlitserenade.app,{{ rule }} # 星耀小夜曲
 PROCESS-NAME,com.starnucleus.survival,{{ rule }} # 星尘机甲防线
+PROCESS-NAME,com.starsvoice.migou7,{{ rule }} # 迷构工坊
 PROCESS-NAME,com.steampower.game,{{ rule }} # 蒸汽P
+PROCESS-NAME,com.stella.feihong,{{ rule }} # 绯红乐谱
 PROCESS-NAME,com.stickspire.game,{{ rule }} # 火柴尖塔
 PROCESS-NAME,com.Stonefish_Studio.Heartwriting,{{ rule }} # 心画
 PROCESS-NAME,com.stormocean.wirencampus,{{ rule }} # 伪人校园
@@ -775,7 +792,6 @@ PROCESS-NAME,com.sxyz.igame.quickgame,{{ rule }} # 上行勇者
 PROCESS-NAME,com.syx.ckhy,{{ rule }} # 抽卡荒野
 PROCESS-NAME,com.syx.cssfl,{{ rule }} # 长生刷符箓
 PROCESS-NAME,com.syx.mjgjyz,{{ rule }} # 秘境挂机勇者
-PROCESS-NAME,com.syx.sydclz,{{ rule }} # 深渊地城领主
 PROCESS-NAME,com.syx.tsqb,{{ rule }} # 弹射奇兵
 PROCESS-NAME,com.syyx.nuoya.idle,{{ rule }} # 诺亚传说口袋版
 PROCESS-NAME,com.szml.fzgsj,{{ rule }} # 风之国世界
@@ -858,20 +874,21 @@ PROCESS-NAME,com.uwocn.aos,{{ rule }} # 大航海时代：起源
 PROCESS-NAME,com.uzjce.kquh1,{{ rule }} # 小岛日记
 PROCESS-NAME,com.vanitas.shouyexiaocun61,{{ rule }} # 守夜小村
 PROCESS-NAME,com.veewo.neonabyss2,{{ rule }} # 霓虹深渊2
+PROCESS-NAME,com.vesperrecoil.dawn,{{ rule }} # 逆钟之誓
 PROCESS-NAME,com.villagegame.wuxi,{{ rule }} # 村庄：边境
-PROCESS-NAME,com.w2a.aps2,{{ rule }} # 像素沙盒
-PROCESS-NAME,com.wanbao.app,{{ rule }} # 商道修仙录
+PROCESS-NAME,com.vnstudio.mobile,{{ rule }} # 车间
 PROCESS-NAME,com.wanda.sf3.wd,{{ rule }} # 暗影格斗3
 PROCESS-NAME,com.wandou.yuexiarenzhe,{{ rule }} # 月下忍者
 PROCESS-NAME,com.wangmin.chuangguandaka.xiaozhan,{{ rule }} # 闯关打卡小站啊
 PROCESS-NAME,com.wangmin.yiluchuangguanyilugea,{{ rule }} # 一路闯关一路歌啊游戏软件
-PROCESS-NAME,com.wangsidi.sanguo,{{ rule }} # 三国纪元
 PROCESS-NAME,com.wangtengli.mistharbor.demo,{{ rule }} # 雾港撤离
+PROCESS-NAME,com.wangzhijun.pixelhighschool,{{ rule }} # 像素高中
 PROCESS-NAME,com.wanjie.simulator,{{ rule }} # 万界模拟器
 PROCESS-NAME,com.wanjun.guard,{{ rule }} # 万军守关
 PROCESS-NAME,com.wanshijianzhong.app,{{ rule }} # 万世剑冢
 PROCESS-NAME,com.wanwan.yunhaiwendao,{{ rule }} # 云海修仙录
-PROCESS-NAME,com.wanwu.gongchang,{{ rule }} # 万物工场
+PROCESS-NAME,com.wanwu.gongchang,{{ rule }} # 万物制造局
+PROCESS-NAME,com.wanxinhe.games,{{ rule }} # 玩心盒
 PROCESS-NAME,com.wanxiu.cn.yaocuotu.andriod,{{ rule }} # 妖错图
 PROCESS-NAME,com.wasteland.lone4,{{ rule }} # 新废土孤旅
 PROCESS-NAME,com.wasteland.overclock,{{ rule }} # 废土超频
@@ -886,6 +903,7 @@ PROCESS-NAME,com.weixunjie.yijianyouxi,{{ rule }} # 一箭游戏
 PROCESS-NAME,com.weiyou.jieyaxiaoyouxi,{{ rule }} # 解压小游戏
 PROCESS-NAME,com.welove.threekingdoms,{{ rule }} # 皇城三国
 PROCESS-NAME,com.wemadechina.mirm,{{ rule }} # 暮光双龙
+PROCESS-NAME,com.wemind.yudengzhita,{{ rule }} # 余灯之塔
 PROCESS-NAME,com.wenxin.danmu,{{ rule }} # 弹幕之地
 PROCESS-NAME,com.wereviz.inlchina.gbt,{{ rule }} # 村落人生
 PROCESS-NAME,com.wetrace.cat,{{ rule }} # 喵喵生态园
@@ -906,7 +924,6 @@ PROCESS-NAME,com.workbuddy.thelastwilderness,{{ rule }} # The Last Wilderness �
 PROCESS-NAME,com.wrgame.douzhenqishi,{{ rule }} # 斗阵骑士
 PROCESS-NAME,com.wudemao.naodonglianyilian,{{ rule }} # 脑洞连一连
 PROCESS-NAME,com.wudexiong.woaixiaochuya,{{ rule }} # 我爱消除呀
-PROCESS-NAME,com.wugang.guaitan,{{ rule }} # 雾港：怪谈都市
 PROCESS-NAME,com.wujieliandong.dead_night,{{ rule }} # 黎明之前
 PROCESS-NAME,com.wuxingmijing.game,{{ rule }} # 五行剑炉
 PROCESS-NAME,com.wuyue.yizhixiaochutiaozhanya,{{ rule }} # 益智消除挑战呀
@@ -929,7 +946,6 @@ PROCESS-NAME,com.xiandi.qyzs.android.offical,{{ rule }} # 卿云之上
 PROCESS-NAME,com.xianfanren.xiuxianlu,{{ rule }} # 仙·凡人修仙录
 PROCESS-NAME,com.xianzhannetwork.tiantianxiaochuchuangnanguan,{{ rule }} # 天天消除闯难关
 PROCESS-NAME,com.xianzhannetwork.zuinanxiaochutiaozhan,{{ rule }} # 最难消除挑战
-PROCESS-NAME,com.xiao.xinghefengyin,{{ rule }} # 星核封印
 PROCESS-NAME,com.xiaodai.menghuanxswy,{{ rule }} # 梦幻：像素物语
 PROCESS-NAME,com.xiaojin.yuemianshilian,{{ rule }} # 月冕试炼
 PROCESS-NAME,com.xiaojizi.islandrush.mobile,{{ rule }} # 士兵勋章
@@ -938,7 +954,6 @@ PROCESS-NAME,com.xiaowang.streamertycoon.zz,{{ rule }} # 核电老板模拟器
 PROCESS-NAME,com.XiaoWuxian.AnimalFriend,{{ rule }} # 动物密友
 PROCESS-NAME,com.xiaoyao.darkmaze,{{ rule }} # 黑暗迷宫
 PROCESS-NAME,com.ximumu.loophero,{{ rule }} # 循环勇士
-PROCESS-NAME,com.xinchengstudio.polanche,{{ rule }} # 落魄车神再就业
 PROCESS-NAME,com.xinghang.wastelandfarm,{{ rule }} # 废土农场
 PROCESS-NAME,com.xinghui.lifepage,{{ rule }} # 浮生一页·星回
 PROCESS-NAME,com.xingnang.jianghu,{{ rule }} # 行囊江湖
@@ -975,8 +990,8 @@ PROCESS-NAME,com.xzgame.atm.toufang,{{ rule }} # 奥特曼：超时空英雄
 PROCESS-NAME,com.xzy.styx,{{ rule }} # 星之翼
 PROCESS-NAME,com.yanbo.diaosou,{{ rule }} # 钓鱼入宋
 PROCESS-NAME,com.yanyin.lianghuai,{{ rule }} # 盐引·两淮
-PROCESS-NAME,com.yaopo.game,{{ rule }} # 妖魄
 PROCESS-NAME,com.yby.nirvana1,{{ rule }} # 镇魂街王者归来
+PROCESS-NAME,com.yclhgzs.firstheat,{{ rule }} # 请勿开门
 PROCESS-NAME,com.ycorb.zichengdaxia,{{ rule }} # 字成大侠
 PROCESS-NAME,com.yes.xxgame.zkmp,{{ rule }} # 孟婆你等着
 PROCESS-NAME,com.yeshi.guard,{{ rule }} # 夜市守关
@@ -993,9 +1008,7 @@ PROCESS-NAME,com.yingluo.xiantu,{{ rule }} # 樱落仙途
 PROCESS-NAME,com.yinhan.skzh.yinhan,{{ rule }} # 时空召唤
 PROCESS-NAME,com.yisheng.wenshanjian,{{ rule }} # 问山剑
 PROCESS-NAME,com.yishigutu.app,{{ rule }} # 异世蛊途
-PROCESS-NAME,com.yixiangpai.heroduel,{{ rule }} # 决战英雄牌
 PROCESS-NAME,com.yixin.islanddiary,{{ rule }} # 荒岛日记
-PROCESS-NAME,com.yizichengzhen.game,{{ rule }} # 一字成阵
 PROCESS-NAME,com.yl.wpdz.jyhc,{{ rule }} # 王牌店长
 PROCESS-NAME,com.ylf.jxxtsw,{{ rule }} # 机械玄铁守卫
 PROCESS-NAME,com.ylhd.bibots.gbt,{{ rule }} # 超能机器人
@@ -1003,7 +1016,6 @@ PROCESS-NAME,com.ylhd.yxzs.gb,{{ rule }} # 英雄之时
 PROCESS-NAME,com.yojoy.sheepfarm.android,{{ rule }} # 牧场秃了
 PROCESS-NAME,com.yongchang.shouwang,{{ rule }} # 守城望海志
 PROCESS-NAME,com.you.yuansusanxiongmei,{{ rule }} # 元素三兄妹
-PROCESS-NAME,com.youdian.qqppx,{{ rule }} # 球球排排序
 PROCESS-NAME,com.youdian.saoleijd,{{ rule }} # 扫雷A
 PROCESS-NAME,com.youdian.srhdsctz,{{ rule }} # 双人海岛生存挑战
 PROCESS-NAME,com.youdianxiangfa.lingyou,{{ rule }} # 灵幽日记
@@ -1025,6 +1037,7 @@ PROCESS-NAME,com.yunhaitianlong.shifang,{{ rule }} # 十方数阵
 PROCESS-NAME,com.yunque.wendao.endless,{{ rule }} # 云阙问道：幸存者
 PROCESS-NAME,com.yunshi.darklord,{{ rule }} # 长夜守卫者
 PROCESS-NAME,com.yunxiu.wengu,{{ rule }} # 云岫问蛊
+PROCESS-NAME,com.yunxiuguideng.wendao,{{ rule }} # 云岫归灯·问道
 PROCESS-NAME,com.yunxu.trader,{{ rule }} # 云墟行商
 PROCESS-NAME,com.yunying.qgfzmnq,{{ rule }} # 情感反诈模拟器
 PROCESS-NAME,com.yusheng.diary,{{ rule }} # 屿生：荒岛漂流日记
@@ -1043,6 +1056,7 @@ PROCESS-NAME,com.zhangshuzhen.xiaochujiantou,{{ rule }} # 消除箭头
 PROCESS-NAME,com.zhangyu.jtjyxc,{{ rule }} # 箭头解压消除
 PROCESS-NAME,com.zhcj.xzjh,{{ rule }} # 侠战江湖
 PROCESS-NAME,com.zhengxing.paperfrog,{{ rule }} # 下课！纸蛙擂台
+PROCESS-NAME,com.zhensha.game,{{ rule }} # 镇煞
 PROCESS-NAME,com.zhenxingwendao.game,{{ rule }} # 枕星问道
 PROCESS-NAME,com.zhicheng.patrol,{{ rule }} # 纸城夜巡
 PROCESS-NAME,com.zhiwuxiuxian.qinglan8,{{ rule }} # 植物修仙传
@@ -1055,7 +1069,6 @@ PROCESS-NAME,com.zhutianworld.jianghu7f3c,{{ rule }} # 武侠开始的诸天大�
 PROCESS-NAME,com.zhuziplay.lvmengnew.op,{{ rule }} # 绿梦：时空之声
 PROCESS-NAME,com.zichen.hlxxx.official,{{ rule }} # 欢乐消消消
 PROCESS-NAME,com.zihua.LineageRedDragon.gf,{{ rule }} # 梦想与征程
-PROCESS-NAME,com.ziling.guard,{{ rule }} # 字灵守卫
 PROCESS-NAME,com.zizai.jianghu,{{ rule }} # 烟云江湖
 PROCESS-NAME,com.zjw11398925.emotionplayground,{{ rule }} # 声之廊
 PROCESS-NAME,com.zlongame.mhmnz,{{ rule }} # 梦幻模拟战
@@ -1072,17 +1085,16 @@ PROCESS-NAME,com.zzbwsz.taiyiguiyun,{{ rule }} # 太一归云
 PROCESS-NAME,com.zzfy.ahwjfz,{{ rule }} # 暗黑无尽罚罪
 PROCESS-NAME,de.ilililab.penguin,{{ rule }} # 企鹅拍陨石
 PROCESS-NAME,fans.chocola.foxshooter,{{ rule }} # Fox Shooter
-PROCESS-NAME,fun.lxhb.aerialace,{{ rule }} # 空中王牌
-PROCESS-NAME,fun.meawyo.tidalapartment,{{ rule }} # 单身公寓的潮汐与幽灵
 PROCESS-NAME,game.afeica.tun,{{ rule }} # 龙傲天模拟器
+PROCESS-NAME,game.anvil17.daybreak,{{ rule }} # 砧山17
 PROCESS-NAME,game.car.twelve,{{ rule }} # 极速竖道
 PROCESS-NAME,game.hzfestudio.nodesescape,{{ rule }} # 文字密室逃脱
 PROCESS-NAME,game.loopheist.pocket,{{ rule }} # 时间劫匪
 PROCESS-NAME,game.mini.rogue.td,{{ rule }} # 极简肉鸽塔防
 PROCESS-NAME,game.NapGames.OmniGambit,{{ rule }} # 万象奇局
+PROCESS-NAME,game.sangxi.jiemingdao,{{ rule }} # 文字武侠：借名刀
 PROCESS-NAME,game.snowline.summit.west,{{ rule }} # 巅峰计划:西部秘境
 PROCESS-NAME,game.starterkitracing,{{ rule }} # 潮港漂移
-PROCESS-NAME,game.taptap.com.eggcomeon.game,{{ rule }} # 蛋来（TapTap 测试版）
 PROCESS-NAME,game.taptap.com.GhostLoongGame.SlimeBattle,{{ rule }} # 史莱姆大作战（TapTap测试版）
 PROCESS-NAME,game.taptap.com.oldboy.dbxj.android.worldwave,{{ rule }} # 篮球你太美 (TapTap测试版)
 PROCESS-NAME,game.taptap.delta.rpg_lost_zone,{{ rule }} # 失落秘境（TapTap 测试版）
@@ -1093,16 +1105,14 @@ PROCESS-NAME,game.taptap.mailang.mhxj,{{ rule }} # 魔法仙境（TapTap 测试�
 PROCESS-NAME,game.taptap.NanMing.TheNamelessRealm,{{ rule }} # 无名之域（TapTap 测试版）
 PROCESS-NAME,game.taptap.xieyingengyouxi,{{ rule }} # 谐音梗游戏
 PROCESS-NAME,game.taptap.xmfunny.gr,{{ rule }} # 夺金联盟（TapTap测试版）
+PROCESS-NAME,game.verantia.chronicle,{{ rule }} # 维兰蒂亚纪事·停摆的钟
 PROCESS-NAME,game.vesperroad.dusk,{{ rule }} # 暮钟遗境
 PROCESS-NAME,game.windmill.pixelquest,{{ rule }} # 肉鸽勇者
 PROCESS-NAME,game.zhuyu.d1,{{ rule }} # 超越自我
 PROCESS-NAME,games.jadepine.wuguan,{{ rule }} # 武馆风云
-PROCESS-NAME,games.little.monarch,{{ rule }} # 魔王开包中
 PROCESS-NAME,games.neonapex.offline,{{ rule }} # 霓虹极限：自由之境
-PROCESS-NAME,games.pawescape.catsiege.solo,{{ rule }} # 喵命狂奔
+PROCESS-NAME,games.tideember.voyage,{{ rule }} # 风帆海战·卡牌远征
 PROCESS-NAME,games.wickpost.night,{{ rule }} # 烛火夜邮
-PROCESS-NAME,games.yuqiao.offlinesport,{{ rule }} # 热血运动
-PROCESS-NAME,games.zhaofeng.cityinalantern.demo,{{ rule }} # 灯里有座城
 PROCESS-NAME,ink.tingxue.duel,{{ rule }} # 听雪·无相
 PROCESS-NAME,io.cordova.pojia,{{ rule }} # 破枷
 PROCESS-NAME,io.starbloom.duel,{{ rule }} # 星轨格斗
@@ -1116,21 +1126,22 @@ PROCESS-NAME,org.jinmo.duanjianxing.beta,{{ rule }} # 刀下留名
 PROCESS-NAME,org.liewu.wanshen,{{ rule }} # 墨刃无双
 PROCESS-NAME,org.minijvm.wushuang,{{ rule }} # 无双战意
 PROCESS-NAME,org.pixelpocket.changyuan,{{ rule }} # 长渊无尽大冒险
-PROCESS-NAME,org.ruralextraction.village,{{ rule }} # 我在农村搜打撤
 PROCESS-NAME,org.sanguoqizhanlu.qa196,{{ rule }} # 三国骑战录
 PROCESS-NAME,org.shoubaidu.shanhai.local50,{{ rule }} # 守白渡·山海
 PROCESS-NAME,org.zmovo.guyanshanhe,{{ rule }} # 蛊衍山河
 PROCESS-NAME,sleepfly.nowood,{{ rule }} # 偷袭武林老同志
 PROCESS-NAME,studio.borrowedwhite.paper.preview,{{ rule }} # 借白
 PROCESS-NAME,studio.cloudkeep.skyisles,{{ rule }} # 云海筑城
+PROCESS-NAME,studio.driftbureau.monster,{{ rule }} # 史上最强怪兽
+PROCESS-NAME,studio.dusk.jadecrypt,{{ rule }} # 摸金诡录
 PROCESS-NAME,studio.echo.swordcycle,{{ rule }} # 轮回剑阵
 PROCESS-NAME,studio.ember07.radio.cn,{{ rule }} # 雾港七号台
-PROCESS-NAME,studio.embercast.jinhuofashi,{{ rule }} # 烬火法师
 PROCESS-NAME,studio.fm917.encore,{{ rule }} # 尸潮返场
 PROCESS-NAME,studio.fogport.deadair,{{ rule }} # 零点失声
 PROCESS-NAME,studio.gemen.fire,{{ rule }} # 不是鸽们
 PROCESS-NAME,studio.misthearth.wildember,{{ rule }} # 雾野拾火
 PROCESS-NAME,studio.mistline.trail,{{ rule }} # 山脊: 山地速降
+PROCESS-NAME,studio.moonbyte.savefile,{{ rule }} # 我是一块存档
 PROCESS-NAME,studio.qinghuang.guidenglu.trial,{{ rule }} # 青篁谷·归灯录
 PROCESS-NAME,studio.westlake.ringworkshop,{{ rule }} # 喵喵解环
 PROCESS-NAME,sxdt.skdvideo.app,{{ rule }} # 硕钦达泰
